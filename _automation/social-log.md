@@ -96,3 +96,11 @@ Format: `| scheduled (America/Chicago) | cycle | file | Buffer post ID | first w
 | 2026-11-28 13:00 | 1 | stock-split-explained.html | 6b0ab953039273f88fc5324c | Myth: a stock split makes your shares worth more... |
 | 2026-11-28 14:00 | 1 | fdic-insurance-explained.html | 6b0ab954669c22f85dea0585 | FDIC insurance covers at least $250,000 per depositor, per ownership category... |
 | 2026-11-28 15:00 | 1 | credit-union-vs-bank.html | 6b0ab9548cbf0dfe50d4cfcb | In NCUA's Q4 2025 data, 60-month new car loans averaged 5.44%... |
+| 2026-11-28 16:00 | 1 | balance-transfer-credit-card-explained.html | 6b0b29cd64285fb3372eb00a | Moving a $5,000 card balance isn't free... |
+| 2026-11-28 17:00 | 1 | heloc-vs-home-equity-loan.html | 6b0b29cd5e276ead9fc9984a | HELOC or home equity loan? One pays a lump sum... |
+| 2026-11-28 18:00 | 1 | what-is-pmi.html | 6b0b29ce5d4376bde3d0c912 | PMI typically costs $30 to $70 a month for every $100,000... |
+| 2026-11-28 19:00 | 1 | best-free-budgeting-apps.html | 6b0b29ce6deb644351d1e11e | Still missing Mint? Empower offers automatic transaction tracking... |
+| 2026-11-28 20:00 | 1 | best-app-track-net-worth.html | 6b0b29ce6deb644351d1e151 | Empower, Monarch Money, Copilot, Kubera, YNAB, Tiller, Wealthfront: 7 apps... |
+| 2026-11-28 21:00 | 1 | monarch-money-review.html | 6b0b29cfc2c05b6cf496457e | Thinking about Monarch Money? This 2026 review covers... |
+| 2026-11-28 22:00 | 1 | unest-review.html | 6b0b29cf5d4376bde3d0c978 | UNest lets parents open a custodial (UTMA) investment account... |
+| 2026-11-28 23:00 | 1 | kashkick-review.html | 6b0b29d05d4376bde3d0ca14 | KashKick pays cash for surveys, mobile games and offers... |
