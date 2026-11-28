@@ -118,11 +118,11 @@ described neutrally from its own site: no score or rank, it is not in scores.jso
 - [x] balance-transfer-credit-card-explained — How Balance Transfers Work — explainer — money-guides (credit)
 - [x] heloc-vs-home-equity-loan — HELOC vs. Home Equity Loan — explainer — money-guides (housing)
 - [x] what-is-pmi — What Is PMI and How to Get Rid of It — explainer — money-guides (housing)
-- [ ] 15-vs-30-year-mortgage — 15-Year vs. 30-Year Mortgage — explainer — money-guides (housing)
-- [ ] average-homeowners-insurance-cost-2026 — Average Homeowners Insurance Cost by State — stats — stats
-- [ ] average-renters-insurance-cost-2026 — Average Renters Insurance Cost — stats — stats
-- [ ] federal-poverty-level-2026 — Federal Poverty Guidelines for 2026 — explainer — money-guides (planning)
-- [ ] unemployment-benefits-by-state-2026 — Maximum Unemployment Benefits by State — stats — stats
+- [x] 15-vs-30-year-mortgage — 15-Year vs. 30-Year Mortgage — explainer — money-guides (housing)
+- [ ] average-homeowners-insurance-cost-2026 — Average Homeowners Insurance Cost by State — stats — stats — needs Mike (2026-11-28): only primary 50-state source (NAIC homeowners report, 2023 data, July 2026) prohibits reproduction without NAIC permission
+- [ ] average-renters-insurance-cost-2026 — Average Renters Insurance Cost — stats — stats — needs Mike (2026-11-28): primary source is the same NAIC report with the same reprint restriction
+- [x] federal-poverty-level-2026 — Federal Poverty Guidelines for 2026 — explainer — money-guides (planning)
+- [x] unemployment-benefits-by-state-2026 — Maximum Unemployment Benefits by State — stats — stats
 - [ ] inflation-rate-by-year — U.S. Inflation Rate by Year — stats — stats
 
 ## Added 2026-11-28 (check overlap with existing pages before claiming)
@@ -166,7 +166,7 @@ described neutrally from its own site: no score or rank, it is not in scores.jso
 - [ ] what-is-a-bond — What Is a Bond? How Bonds Pay and Their Risks — explainer — investing-guides (getting started)
 - [ ] target-date-funds-explained — Target-Date Funds Explained — explainer — investing-guides (retirement)
 - [ ] pension-vs-401k — Pension vs. 401(k): How They Differ — explainer — investing-guides (retirement)
-- [ ] average-homeowners-insurance-cost-2026 — Average Homeowners Insurance Cost by State — stats — stats
+- [ ] average-homeowners-insurance-cost-2026 — Average Homeowners Insurance Cost by State — stats — stats — needs Mike (2026-11-28): only primary 50-state source (NAIC homeowners report, 2023 data, July 2026) prohibits reproduction without NAIC permission
 - [ ] inflation-rate-by-year — U.S. Inflation Rate by Year (CPI) — stats — stats (check overlap with cost-of-being-alive-1970-2026.html)
 - [ ] renters-insurance-explained — Renters Insurance: What It Covers and Costs — explainer — money-guides (insurance)
 - [ ] umbrella-insurance-explained — Umbrella Insurance Explained — explainer — money-guides (insurance)

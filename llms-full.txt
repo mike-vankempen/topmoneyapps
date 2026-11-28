@@ -1812,3 +1812,36 @@ Updated: November 2026
 Summary: What private mortgage insurance costs, the 80% and 78% rules for removing it, FHA MIP terms and the 2026 tax deduction.
 Key facts: PMI protects the lender; typically required on conventional loans with less than 20% down. Freddie Mac: about $30-$70 a month per $100,000 borrowed. Homeowners Protection Act (loans closed on or after July 29, 1999): request cancellation at 80% of original value; automatic termination at scheduled 78% if current; final termination at loan midpoint. Fannie Mae also allows removal on current value at 75% LTV after 2-5 years or 80% after 5 years. FHA: 1.75% upfront MIP plus annual MIP of 0.55% for most borrowers (since March 20, 2023), lasting 11 years with at least 10% down, otherwise the loan term. IRS: premium deduction expired for 2025; draft 2026 Pub 936 says it is reinstated for 2026, phasing out between $100,000 and $109,000 AGI.
 Key FAQs: What is PMI and who does it protect? How much does PMI cost? When does PMI go away? Can I remove PMI early if my home value goes up? Is PMI tax deductible?
+
+---
+
+### 15-Year vs. 30-Year Mortgage: Rates, Payments and Trade-Offs
+URL: https://topmoneyapps.com/15-vs-30-year-mortgage.html
+Title: 15-Year vs. 30-Year Mortgage: Rates, Payments and Trade-Offs | TopMoneyApps
+Author: Mike Van Kempen
+Updated: November 2026
+Summary: How 15-year and 30-year fixed mortgages compare on rate, monthly payment, total interest and equity, with current Freddie Mac rates.
+Key facts: Freddie Mac PMMS as of November 25, 2026: 30-year fixed 7.21%, 15-year fixed 6.54% (a year earlier 6.23% and 5.51%). On a $300,000 loan at those rates: about $2,038/month and $433,823 total interest (30-year) vs. about $2,620/month and $171,586 (15-year). Balance after 5 years: $283,019 vs. $230,320. Paying $2,620/month on the 30-year loan pays it off in about 16 years 3 months. CFPB: shorter terms usually have rates lower by as much as a full percentage point and lower total cost but higher payments. Reg Z limits prepayment penalties to the first 3 years (2% max in years 1-2, 1% in year 3). IRS: mortgage interest deductible on first $750,000 of debt if you itemize; 2026 standard deduction $16,100 single, $32,200 married filing jointly.
+Key FAQs: Is a 15-year or 30-year mortgage better? How much lower are 15-year mortgage rates? How much more is the monthly payment on a 15-year mortgage? Can I pay off a 30-year mortgage in 15 years? Does a 15-year mortgage build equity faster?
+
+---
+
+### 2026 Federal Poverty Guidelines: Amounts by Household Size
+URL: https://topmoneyapps.com/federal-poverty-level-2026.html
+Title: 2026 Federal Poverty Guidelines: Amounts by Household Size | TopMoneyApps
+Author: Mike Van Kempen
+Updated: November 2026
+Summary: The 2026 HHS poverty guidelines for every household size, Alaska and Hawaii, and how programs use percentages such as 138% and 400%.
+Key facts: 2026 HHS guidelines (Federal Register, January 15, 2026; effective January 13, 2026), 48 states and D.C.: 1 person $15,960, 2 $21,640, 3 $27,320, 4 $33,000, 8 $55,720, plus $5,680 per extra person. Alaska: $19,950 for 1, $41,250 for 4 (+$7,100). Hawaii: $18,360 for 1, $37,950 for 4 (+$6,530). Reflects 2.63% price increase 2024-2025. 2025 guideline was $15,650 for 1 and $32,150 for 4. HealthCare.gov: below 138% may qualify for Medicaid in expansion states; premium tax credit generally 100%-400%. IRS: 2027 marketplace coverage uses the 2026 guidelines. SNAP FY2027 gross monthly limit (130%): $1,729 for 1, $3,575 for 4. Census official poverty rate 10.2% in 2025 (34.5 million people).
+Key FAQs: What is the federal poverty level for 2026? What is 138% of the federal poverty level in 2026? Which poverty guidelines are used for 2027 marketplace health insurance? What is the difference between poverty guidelines and poverty thresholds? Is the federal poverty level based on gross or net income?
+
+---
+
+### Maximum Unemployment Benefits by State (2026)
+URL: https://topmoneyapps.com/unemployment-benefits-by-state-2026.html
+Title: Maximum Unemployment Benefits by State (2026) | TopMoneyApps
+Author: Mike Van Kempen
+Updated: November 2026
+Summary: Maximum and minimum weekly unemployment benefits and maximum weeks for all 50 states and D.C., from U.S. Department of Labor data.
+Key facts: U.S. DOL Significant Provisions of State UI Laws, effective July 1, 2026. Highest flat maximum: Washington $1,208/week. Massachusetts base maximum $1,154 from October 4, 2026, plus uncapped dependents' allowance; Maine up to $1,135 with dependents. Lowest: Mississippi $235, Alabama and Florida $275, Louisiana $282. U.S. average weekly benefit $491.33 in Q3 2026 ($496.22 past 12 months). Most states pay up to 26 weeks; Arkansas and Florida 9-12; Massachusetts up to 30. IRS: unemployment compensation is generally taxable; optional 10% federal withholding via Form W-4V.
+Key FAQs: Which state has the highest unemployment benefits? Which state has the lowest unemployment benefits? What is the average weekly unemployment benefit? How many weeks of unemployment can you get? Are unemployment benefits taxable?
