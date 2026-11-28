@@ -1779,3 +1779,36 @@ Updated: November 2026
 Summary: A neutral comparison of credit unions and banks: ownership, membership, NCUA vs. FDIC insurance, NCUA Q4 2025 rate averages, the 18% loan rate ceiling, PALs and tax status.
 Key facts: Credit unions: not-for-profit, member-owned, volunteer board; field of membership required. NCUA share insurance $250,000 via NCUSIF, full faith and credit; FDIC $250,000. Q2 2026: 4,214 federally insured credit unions, 146.1M members, $2.50T assets (NCUA); 4,238 FDIC-insured institutions (FDIC QBP). NCUA Q4 2025 averages (Dec 26, 2025), CU vs bank: 1-yr CD 2.95% vs 2.29%; 5-yr CD 2.83% vs 2.11%; savings 0.19% vs 0.32%; 60-mo new car 5.44% vs 7.41%; 48-mo used car 5.53% vs 7.73%; 36-mo unsecured 10.64% vs 12.00%; classic card 12.58% vs 15.27%; 30-yr mortgage 6.26% vs 6.50%. FCU loan ceiling 18% extended Feb 6, 2026 through Sept 10, 2027 (statutory 15%). PALs I $200-$1,000, 1-6 months; PALs II up to $2,000, 1-12 months; $20 max fee; 3 per rolling 6 months. FCUs exempt from federal and state income tax (NCUA legal opinion). CO-OP: 5,600+ shared branches, 30,000+ ATMs.
 Key FAQs: What is the main difference between a credit union and a bank? Is money safer in a credit union or a bank? Do credit unions have better rates than banks? Can anyone join a credit union? What is the maximum interest rate a federal credit union can charge?
+
+---
+
+### Balance Transfer Credit Cards: How They Work, Fees and Math
+URL: https://topmoneyapps.com/balance-transfer-credit-card-explained.html
+Title: Balance Transfer Credit Cards: How They Work, Fees and Math | TopMoneyApps
+Author: Mike Van Kempen
+Updated: November 2026
+Summary: How balance transfers work: 0% intro APR periods, 3%–5% transfer fees, transfer deadlines, payment allocation rules, credit score effects and a worked interest-vs-fee example.
+Key facts: Balance transfers move card debt to a new card, usually with a 0% intro APR. Fees typically 3%-5% of the amount moved (Experian, NerdWallet). Intro rate must last at least 6 months unless you are more than 60 days late (CFPB). Transfer windows usually 30-120 days after account opening; transfers between cards from the same issuer generally not allowed. Reg Z 12 CFR 1026.53: payments above the minimum go to the highest-APR balance first. Deferred-interest offers charge interest back to the purchase date if not paid in full. Worked example ($5,000, $350/month): keeping it at the Fed's Q3 2026 average card APR of 21.19% costs about $813 interest over 17 months vs. a $150-$250 fee to clear it in 15 months at 0%.
+Key FAQs: How much does a balance transfer cost? How long does a 0% balance transfer rate last? Can I transfer a balance between two cards from the same bank? Does a balance transfer hurt your credit score? What happens to the balance when the 0% period ends?
+
+---
+
+### HELOC vs. Home Equity Loan: Differences, Rates and Risks
+URL: https://topmoneyapps.com/heloc-vs-home-equity-loan.html
+Title: HELOC vs. Home Equity Loan: Differences, Rates and Risks | TopMoneyApps
+Author: Mike Van Kempen
+Updated: November 2026
+Summary: Lump sum vs. credit line, fixed vs. variable rates, November 2026 average rates, fees, HELOC freeze rules, the 3-day right to cancel and tax rules.
+Key facts: Home equity loan: lump sum, usually fixed APR, equal monthly payments. HELOC: revolving line with a draw period then a repayment period (or balloon), usually variable (index such as prime plus a margin). Bankrate national averages as of Nov 24, 2026: HELOC 7.48%; home equity loan 8.67% (5-yr), 8.74% (10-yr), 8.75% (15-yr), based on $30,000 at 80% combined LTV. Prime rate 7.00% on Nov 26, 2026 (Fed H.15). Lenders typically allow up to 80% of home value minus the mortgage; some 85-90%. Reg Z 1026.40(f)(3)(vi): lender may freeze or reduce a HELOC if home value falls significantly or finances change materially. Right to cancel on a main home until midnight of the third business day (FTC). Interest deductible only if used to buy, build or substantially improve the home, within the $750,000 limit (IRS Pub 936).
+Key FAQs: What is the main difference between a HELOC and a home equity loan? Which has a lower rate, a HELOC or a home equity loan? Can a lender freeze or lower my HELOC? Is HELOC or home equity loan interest tax deductible? Can I cancel a HELOC or home equity loan after signing?
+
+---
+
+### What Is PMI? Cost, How to Remove It and FHA MIP Rules
+URL: https://topmoneyapps.com/what-is-pmi.html
+Title: What Is PMI? Cost, How to Remove It and FHA MIP Rules | TopMoneyApps
+Author: Mike Van Kempen
+Updated: November 2026
+Summary: What private mortgage insurance costs, the 80% and 78% rules for removing it, FHA MIP terms and the 2026 tax deduction.
+Key facts: PMI protects the lender; typically required on conventional loans with less than 20% down. Freddie Mac: about $30-$70 a month per $100,000 borrowed. Homeowners Protection Act (loans closed on or after July 29, 1999): request cancellation at 80% of original value; automatic termination at scheduled 78% if current; final termination at loan midpoint. Fannie Mae also allows removal on current value at 75% LTV after 2-5 years or 80% after 5 years. FHA: 1.75% upfront MIP plus annual MIP of 0.55% for most borrowers (since March 20, 2023), lasting 11 years with at least 10% down, otherwise the loan term. IRS: premium deduction expired for 2025; draft 2026 Pub 936 says it is reinstated for 2026, phasing out between $100,000 and $109,000 AGI.
+Key FAQs: What is PMI and who does it protect? How much does PMI cost? When does PMI go away? Can I remove PMI early if my home value goes up? Is PMI tax deductible?

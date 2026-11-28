@@ -115,9 +115,9 @@ described neutrally from its own site: no score or rank, it is not in scores.jso
 - [-] cd-ladder — How to Build a CD Ladder — how-to — money-guides (saving) — skipped 2026-11-28: overlaps best-cd-rates.html ("The CD Ladder Strategy" section and "What is a CD ladder?" FAQ)
 - [x] fdic-insurance-explained — FDIC Insurance: What It Covers and the $250,000 Limit — explainer — money-guides (saving)
 - [x] credit-union-vs-bank — Credit Union vs. Bank — explainer — money-guides (saving)
-- [ ] balance-transfer-credit-card-explained — How Balance Transfers Work — explainer — money-guides (credit)
-- [ ] heloc-vs-home-equity-loan — HELOC vs. Home Equity Loan — explainer — money-guides (housing)
-- [ ] what-is-pmi — What Is PMI and How to Get Rid of It — explainer — money-guides (housing)
+- [x] balance-transfer-credit-card-explained — How Balance Transfers Work — explainer — money-guides (credit)
+- [x] heloc-vs-home-equity-loan — HELOC vs. Home Equity Loan — explainer — money-guides (housing)
+- [x] what-is-pmi — What Is PMI and How to Get Rid of It — explainer — money-guides (housing)
 - [ ] 15-vs-30-year-mortgage — 15-Year vs. 30-Year Mortgage — explainer — money-guides (housing)
 - [ ] average-homeowners-insurance-cost-2026 — Average Homeowners Insurance Cost by State — stats — stats
 - [ ] average-renters-insurance-cost-2026 — Average Renters Insurance Cost — stats — stats
@@ -147,3 +147,26 @@ described neutrally from its own site: no score or rank, it is not in scores.jso
 - [ ] coinbase-vs-crypto-com — Coinbase vs. Crypto.com — comparison — comparisons
 - [ ] fundrise-vs-realtymogul — Fundrise vs. RealtyMogul — comparison — comparisons
 - [ ] betterment-vs-vanguard — Betterment vs. Vanguard Digital Advisor — comparison — comparisons
+
+## Added 2026-11-28 (check overlap with existing pages before claiming)
+
+- [ ] personal-loan-explained — How Personal Loans Work: Rates, Fees and Terms — explainer — money-guides (credit)
+- [ ] buy-now-pay-later-explained — Buy Now, Pay Later: How It Works and the Risks — explainer — money-guides (credit)
+- [ ] credit-card-grace-period — How Credit Card Grace Periods Work — explainer — money-guides (credit)
+- [ ] credit-card-minimum-payment — What Happens If You Only Pay the Minimum — explainer — money-guides (credit)
+- [ ] cash-out-refinance — Cash-Out Refinance Explained — explainer — money-guides (housing) (check overlap with heloc-vs-home-equity-loan.html alternatives section)
+- [ ] how-to-refinance-a-mortgage — How to Refinance a Mortgage, Step by Step — how-to — money-guides (housing)
+- [ ] mortgage-closing-costs — What Are Closing Costs on a Mortgage? — explainer — money-guides (housing)
+- [ ] mortgage-escrow-account — How a Mortgage Escrow Account Works — explainer — money-guides (housing)
+- [ ] fha-vs-conventional-loan — FHA vs. Conventional Loan — explainer — money-guides (housing) (check overlap with what-is-pmi.html FHA MIP section)
+- [ ] earned-income-tax-credit-2026 — Earned Income Tax Credit (EITC) for 2026 — explainer — money-guides (taxes)
+- [ ] child-tax-credit-2026 — Child Tax Credit for 2026: Amount and Rules — explainer — money-guides (taxes)
+- [ ] savers-credit — The Saver's Credit: Who Qualifies and How Much — explainer — money-guides (taxes)
+- [ ] how-to-read-a-pay-stub — How to Read Your Pay Stub — how-to — money-guides (taxes)
+- [ ] what-is-a-bond — What Is a Bond? How Bonds Pay and Their Risks — explainer — investing-guides (getting started)
+- [ ] target-date-funds-explained — Target-Date Funds Explained — explainer — investing-guides (retirement)
+- [ ] pension-vs-401k — Pension vs. 401(k): How They Differ — explainer — investing-guides (retirement)
+- [ ] average-homeowners-insurance-cost-2026 — Average Homeowners Insurance Cost by State — stats — stats
+- [ ] inflation-rate-by-year — U.S. Inflation Rate by Year (CPI) — stats — stats (check overlap with cost-of-being-alive-1970-2026.html)
+- [ ] renters-insurance-explained — Renters Insurance: What It Covers and Costs — explainer — money-guides (insurance)
+- [ ] umbrella-insurance-explained — Umbrella Insurance Explained — explainer — money-guides (insurance)
