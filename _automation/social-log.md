@@ -112,3 +112,11 @@ Format: `| scheduled (America/Chicago) | cycle | file | Buffer post ID | first w
 | 2026-11-29 05:00 | 1 | 403b-vs-401k.html | 6b0b9a891a50ad40508ce71b | 403(b) and 401(k) plans share one deferral limit: $24,500 for 2026 and... |
 | 2026-11-29 06:00 | 1 | retirement-calculator.html | 6b0b9a89c2c05b6cf4c39368 | [fact] A common retirement savings target is 25 times your yearly spending in... |
 | 2026-11-29 07:00 | 1 | coinbase-vs-robinhood.html | 6b0b9a8a6deb644351fee802 | Coinbase lists 250+ cryptocurrencies and charges 0.40% maker / 0.60% taker fees... |
+| 2026-11-29 08:00 | 1 | inherited-ira-rules.html | 6b0c0b326bb6589bea6dbd57 | [fact] Inherited an IRA? For owners who died after 2019, most non-spouse beneficiaries must empty... |
+| 2026-11-29 09:00 | pool:life | life-insurance-calculator.html | 6b0c0b337efd61abd32f76ca | How much life insurance do you need? This free calculator asks 4 quick questions... |
+| 2026-11-29 10:00 | pool:monarch | finance-app-quiz.html | 6b0c0b33b0c89c1e6022e83f | Not sure which finance app fits your goals? Answer 5 quick questions... |
+| 2026-11-29 11:00 | 1 | what-is-a-bond.html | 6b0c0b33c0909a5106107f12 | [fact] Bond prices and interest rates move in opposite directions. In an SEC example... |
+| 2026-11-29 12:00 | 1 | expense-ratio-explained.html | 6b0c0b346bb6589bea6dbdb3 | Fees compound too. In an SEC example, $100,000 growing 4% a year for 20 years... |
+| 2026-11-29 13:00 | 1 | dividend-tax-rates-2026.html | 6b0c0b34c0909a5106107fb2 | [fact] The 0% tax rate on qualified dividends covers taxable income up to $49,450... |
+| 2026-11-29 14:00 | 1 | gift-tax-limit-2026.html | 6b0c0b35ddde5ee10f1eac82 | The 2026 annual gift tax exclusion is $19,000 per recipient, unchanged from 2025... |
+| 2026-11-29 15:00 | 1 | estate-tax-exemption-2026.html | 6b0c0b35c0909a5106107fe0 | [fact] The federal estate tax exemption is $15,000,000 for people who die in 2026... |

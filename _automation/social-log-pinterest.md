@@ -10,3 +10,7 @@ Format: `| scheduled (America/Chicago) | cycle | file | Buffer post ID | first w
 | 2026-11-29 12:00 | pool:monarch | monarch-vs-empower.html | 6b0b94a0c2c05b6cf4c10142 | Monarch Money includes two users in its base subscription... |
 | 2026-11-29 16:00 | 1 | tax-brackets-2026.html | 6b0b94a01a50ad40508a423d | The 2026 federal income tax rates are 10%, 12%, 22%... |
 | 2026-11-29 20:00 | 1 | standard-deduction-2026.html | 6b0b94a1c2c05b6cf4c102e3 | The 2026 standard deduction is $16,100 for single filers... |
+| 2026-11-30 09:00 | pool:life | life-insurance-calculator.html | 6b0c0b5fc0909a51061094bd | How much life insurance do you need? This free life insurance calculator asks 4 quick questions... |
+| 2026-11-30 12:00 | pool:monarch | best-budgeting-apps.html | 6b0c0b5f7efd61abd32f9211 | The 7 best budgeting apps of 2026, ranked by the TopMoneyApps published score... |
+| 2026-11-30 16:00 | 1 | capital-gains-tax-rates-2026.html | 6b0c0b60b0c89c1e6022fb8b | For 2026, long-term capital gains are taxed at 0%, 15% or 20%... |
+| 2026-11-30 20:00 | 1 | social-security-cola-2027.html | 6b0c0b607efd61abd32f924c | The Social Security cost-of-living adjustment (COLA) for 2027 is 3.6%... |
