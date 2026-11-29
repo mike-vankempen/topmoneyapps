@@ -1861,6 +1861,39 @@ Key FAQs: What was the U.S. inflation rate in 2025? What is the current U.S. inf
 
 ---
 
+### U.S. Personal Saving Rate by Year: BEA Data 1960 to 2026
+URL: https://topmoneyapps.com/personal-saving-rate.html
+Title: U.S. Personal Saving Rate by Year: BEA Data 1960 to 2026 | TopMoneyApps
+Author: Mike Van Kempen
+Updated: November 2026
+Summary: Annual U.S. personal saving rates from 1960 to 2025 and monthly 2026 rates from the Bureau of Economic Analysis, with the 2020 record, the 2005 low and how the rate is calculated.
+Key facts: BEA personal saving rate October 2026 4.1% (released Nov 25, 2026; September revised to 3.6% from 3.8%). Annual: 2025 5.4%, 2024 6.3%, 2023 6.1%, 2022 3.5%, 2021 11.6%, 2020 15.3% (highest since 1960), 2019 7.3%, 2005 2.2% (lowest since 1934). 1960-1984 annual range 10.1%-13.5%. Monthly record high 31.8% April 2020; record low 1.4% July 2005 (series since 1959). October 2026 personal saving about $1.0 trillion SAAR; disposable personal income $24.5 trillion. Fed estimate: about $2.3 trillion excess savings 2020 through summer 2021. Rate = personal saving / disposable personal income.
+Key FAQs: What is the current U.S. personal saving rate? What was the personal saving rate in 2025? What was the highest personal saving rate ever? What is a normal personal saving rate? How is the personal saving rate calculated?
+
+---
+
+### Average Hourly Wage in the U.S. (2026): $38.00, by Industry
+URL: https://topmoneyapps.com/average-hourly-wage-2026.html
+Title: Average Hourly Wage in the U.S. (2026): $38.00, by Industry | TopMoneyApps
+Author: Mike Van Kempen
+Updated: November 2026
+Summary: U.S. average hourly earnings from BLS for October 2026, by industry, the OEWS median wage, history since 2007, real earnings and the federal minimum wage.
+Key facts: BLS average hourly earnings, all private employees, October 2026 $38.00 (preliminary, released Nov 6, 2026), up 3.1% from $36.85. Production and nonsupervisory $32.75. By industry Oct 2026: utilities $56.33 (highest), information $55.70, financial activities $49.74, professional and business services $46.25, construction $42.03, manufacturing $37.24, retail trade $26.55, leisure and hospitality $23.90 (lowest). OEWS May 2025: median hourly $24.51, mean $33.54, mean annual $69,770. Series began March 2006 at $20.04; December 2025 $37.02. Real AHE unchanged Oct 2026; no 12-month real change published (October 2025 CPI not collected). Federal minimum wage $7.25 since July 24, 2009. $38 x 2,080 hours = $79,040 (TopMoneyApps calculation).
+Key FAQs: What is the average hourly wage in the U.S. in 2026? What is the median hourly wage in the U.S.? Which industry has the highest average hourly wage? How much is $38 an hour per year? What is the federal minimum wage in 2026?
+
+---
+
+### Average New Car Price in 2026: $51,109 Record High
+URL: https://topmoneyapps.com/average-new-car-price-2026.html
+Title: Average New Car Price in 2026: $51,109 Record High | TopMoneyApps
+Author: Mike Van Kempen
+Updated: November 2026
+Summary: Kelley Blue Book average new-vehicle transaction prices for October 2026, by segment and brand, EV prices, December averages since 2019, and new-car loan costs.
+Key facts: Kelley Blue Book (Cox Automotive) average transaction price October 2026 $51,109, record, +2.1% YoY (released Nov 10, 2026); average MSRP $52,933; incentives $3,490 (6.8% of ATP); EV $56,220 (-2.7% YoY), Tesla $54,194. Segments: compact car $28,030, subcompact SUV $31,333, compact SUV $37,895, mid-size SUV $50,570 (top-selling), full-size pickup $67,912, full-size SUV $80,957. Brands: Mitsubishi $33,579 lowest, Porsche $125,270 highest. December ATP: 2019 $38,948, 2020 $41,335, 2021 $47,077 (+13.9%), 2022 $49,507 (later revised $49,958), 2023 $48,759, 2024 $49,740, 2025 $50,326. BLS CPI new vehicles +0.7% 12 months to Oct 2026. Nissan Versa ended Dec 2025; four models at $25,000 or less. Experian Q2 2026 new loan $43,610, $765/month, 6.35% APR; Fed G.19 60-month new car loan 7.54% Q3 2026.
+Key FAQs: What is the average price of a new car in 2026? What is the average price of a new electric car? What type of new car is cheapest on average? How much were new cars in 2019? What is the average new car loan payment?
+
+---
+
 ### SIMPLE IRA: How It Works, Limits and Rules for 2026
 URL: https://topmoneyapps.com/simple-ira-explained.html
 Title: SIMPLE IRA: How It Works, Limits and Rules for 2026 | TopMoneyApps

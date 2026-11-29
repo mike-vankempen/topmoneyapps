@@ -138,9 +138,9 @@ described neutrally from its own site: no score or rank, it is not in scores.jso
 - [x] earned-income-tax-credit-2026 — Earned Income Tax Credit (EITC) 2026: Amounts and Limits — explainer — money-guides (taxes)
 - [x] child-tax-credit-2026 — Child Tax Credit 2026: Amount and Who Qualifies — explainer — money-guides (taxes)
 - [x] how-to-check-your-credit-report — How to Check Your Credit Report for Free — how-to — money-guides (credit) (check how-to-dispute-a-credit-report-error.html first)
-- [ ] average-new-car-price-2026 — Average New Car Price in 2026 — stats — stats
-- [ ] personal-saving-rate — U.S. Personal Saving Rate by Year — stats — stats
-- [ ] average-hourly-wage-2026 — Average Hourly Wage in the U.S. — stats — stats
+- [x] average-new-car-price-2026 — Average New Car Price in 2026 — stats — stats
+- [x] personal-saving-rate — U.S. Personal Saving Rate by Year — stats — stats
+- [x] average-hourly-wage-2026 — Average Hourly Wage in the U.S. — stats — stats
 - [ ] unemployment-rate-by-state-2026 — Unemployment Rate by State — stats — stats
 - [ ] webull-vs-fidelity — Webull vs. Fidelity — comparison — comparisons
 - [ ] rocket-money-vs-monarch-money — Rocket Money vs. Monarch Money — comparison — comparisons
