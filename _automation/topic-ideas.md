@@ -129,9 +129,9 @@ described neutrally from its own site: no score or rank, it is not in scores.jso
 
 - [x] simple-ira-explained — SIMPLE IRA: How It Works, Limits and Rules — explainer — investing-guides (retirement)
 - [x] 403b-vs-401k — 403(b) vs. 401(k): What's the Difference? — explainer — investing-guides (retirement)
-- [ ] inherited-ira-rules — Inherited IRA Rules: The 10-Year Rule and Who Is Exempt — explainer — investing-guides (retirement)
-- [ ] what-is-a-bond — What Is a Bond? How Bonds Work and Pay — explainer — investing-guides (getting started)
-- [ ] expense-ratio-explained — What Is an Expense Ratio? — explainer — investing-guides (getting started)
+- [x] inherited-ira-rules — Inherited IRA Rules: The 10-Year Rule and Who Is Exempt — explainer — investing-guides (retirement)
+- [x] what-is-a-bond — What Is a Bond? How Bonds Work and Pay — explainer — investing-guides (getting started)
+- [x] expense-ratio-explained — What Is an Expense Ratio? — explainer — investing-guides (getting started)
 - [ ] dividend-tax-rates-2026 — Qualified vs. Ordinary Dividends: 2026 Tax Rates — explainer — investing-guides (check capital-gains-tax-rates-2026.html first)
 - [ ] gift-tax-limit-2026 — Gift Tax Annual Exclusion for 2026 — explainer — money-guides (planning) (check year-end-tax-moves-2026.html first)
 - [ ] estate-tax-exemption-2026 — Federal Estate Tax Exemption for 2026 — explainer — money-guides (planning)
@@ -163,7 +163,7 @@ described neutrally from its own site: no score or rank, it is not in scores.jso
 - [ ] child-tax-credit-2026 — Child Tax Credit for 2026: Amount and Rules — explainer — money-guides (taxes)
 - [ ] savers-credit — The Saver's Credit: Who Qualifies and How Much — explainer — money-guides (taxes)
 - [ ] how-to-read-a-pay-stub — How to Read Your Pay Stub — how-to — money-guides (taxes)
-- [ ] what-is-a-bond — What Is a Bond? How Bonds Pay and Their Risks — explainer — investing-guides (getting started)
+- [x] what-is-a-bond — What Is a Bond? How Bonds Pay and Their Risks — explainer — investing-guides (getting started) (duplicate of line above; published 2026-11-29)
 - [ ] target-date-funds-explained — Target-Date Funds Explained — explainer — investing-guides (retirement)
 - [ ] pension-vs-401k — Pension vs. 401(k): How They Differ — explainer — investing-guides (retirement)
 - [ ] average-homeowners-insurance-cost-2026 — Average Homeowners Insurance Cost by State — stats — stats — needs Mike (2026-11-28): only primary 50-state source (NAIC homeowners report, 2023 data, July 2026) prohibits reproduction without NAIC permission
