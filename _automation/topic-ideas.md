@@ -123,12 +123,12 @@ described neutrally from its own site: no score or rank, it is not in scores.jso
 - [ ] average-renters-insurance-cost-2026 — Average Renters Insurance Cost — stats — stats — needs Mike (2026-11-28): primary source is the same NAIC report with the same reprint restriction
 - [x] federal-poverty-level-2026 — Federal Poverty Guidelines for 2026 — explainer — money-guides (planning)
 - [x] unemployment-benefits-by-state-2026 — Maximum Unemployment Benefits by State — stats — stats
-- [ ] inflation-rate-by-year — U.S. Inflation Rate by Year — stats — stats
+- [x] inflation-rate-by-year — U.S. Inflation Rate by Year — stats — stats
 
 ## Added 2026-11-28 (check overlap with existing pages before claiming)
 
-- [ ] simple-ira-explained — SIMPLE IRA: How It Works, Limits and Rules — explainer — investing-guides (retirement)
-- [ ] 403b-vs-401k — 403(b) vs. 401(k): What's the Difference? — explainer — investing-guides (retirement)
+- [x] simple-ira-explained — SIMPLE IRA: How It Works, Limits and Rules — explainer — investing-guides (retirement)
+- [x] 403b-vs-401k — 403(b) vs. 401(k): What's the Difference? — explainer — investing-guides (retirement)
 - [ ] inherited-ira-rules — Inherited IRA Rules: The 10-Year Rule and Who Is Exempt — explainer — investing-guides (retirement)
 - [ ] what-is-a-bond — What Is a Bond? How Bonds Work and Pay — explainer — investing-guides (getting started)
 - [ ] expense-ratio-explained — What Is an Expense Ratio? — explainer — investing-guides (getting started)
@@ -167,6 +167,6 @@ described neutrally from its own site: no score or rank, it is not in scores.jso
 - [ ] target-date-funds-explained — Target-Date Funds Explained — explainer — investing-guides (retirement)
 - [ ] pension-vs-401k — Pension vs. 401(k): How They Differ — explainer — investing-guides (retirement)
 - [ ] average-homeowners-insurance-cost-2026 — Average Homeowners Insurance Cost by State — stats — stats — needs Mike (2026-11-28): only primary 50-state source (NAIC homeowners report, 2023 data, July 2026) prohibits reproduction without NAIC permission
-- [ ] inflation-rate-by-year — U.S. Inflation Rate by Year (CPI) — stats — stats (check overlap with cost-of-being-alive-1970-2026.html)
+- [x] inflation-rate-by-year — U.S. Inflation Rate by Year (CPI) — stats — stats (duplicate of line above; published 2026-11-29; cost-of-being-alive-1970-2026.html is an item-price tool with no inflation-rate content, no overlap)
 - [ ] renters-insurance-explained — Renters Insurance: What It Covers and Costs — explainer — money-guides (insurance)
 - [ ] umbrella-insurance-explained — Umbrella Insurance Explained — explainer — money-guides (insurance)
