@@ -1913,3 +1913,36 @@ Updated: November 2026
 Summary: How mutual fund and ETF expense ratios work: the SEC definition, what is included and excluded, how the fee is charged, gross vs. net, the long-run cost, 2025 industry averages, example S&P 500 fund fees and how to compare funds.
 Key facts: Expense ratio = percentage of a fund's average net assets used each year for operating expenses (management fees, 12b-1 fees, acquired fund fees, other expenses) (SEC). Excludes sales loads, redemption fees and brokerage commissions. 0.40% = about $40 a year per $10,000. SEC example: $100,000 at 4% for 20 years ends at about $208,000 (0.25% fee), $198,000 (0.50%), $179,000 (1.00%). ICI 2025 asset-weighted averages: equity mutual funds 0.40%, hybrid 0.57%, bond mutual funds 0.36%, money market 0.24%, index equity mutual funds 0.05%, index equity ETFs 0.14%, index bond ETFs 0.09%; equity fund average 1.04% in 1996. Morningstar 2025 overall average 0.32% (0.34% in 2024), active 0.57%. Examples: VFIAX 0.04% (Apr 28, 2026), IVV 0.03% and SPY 0.0945% (Sept 30, 2026), Fidelity ZERO funds 0% (Feb 1, 2026, Fidelity accounts only). FINRA Rule 2341: asset-based sales charge max 0.75%, service fee max 0.25%; "no load" only if sales-related and service fees are 0.25% or less.
 Key FAQs: What is an expense ratio? How is an expense ratio paid? What is a good expense ratio? Does the expense ratio include trading commissions? What is the difference between gross and net expense ratio? Do ETFs have lower expense ratios than mutual funds?
+
+---
+
+### Qualified vs. Ordinary Dividends: 2026 Tax Rates
+URL: https://topmoneyapps.com/dividend-tax-rates-2026.html
+Title: Qualified vs. Ordinary Dividends: 2026 Tax Rates | TopMoneyApps
+Author: Mike Van Kempen
+Updated: November 2026
+Summary: How the IRS taxes qualified and ordinary dividends in 2026: the 0%, 15% and 20% thresholds, the holding-period rule, dividends that do not qualify, REIT and Section 199A dividends, return of capital, capital gain distributions, Form 1099-DIV, Schedule B and the 3.8% NIIT.
+Key facts: All taxable dividends are ordinary income; qualified dividends are taxed at capital gain rates (IRS Topic 404). 2026 0% rate up to $49,450 single/MFS, $98,900 MFJ, $66,200 HOH; 15% up to $545,500 single, $613,700 MFJ, $306,850 MFS, $579,600 HOH; 20% above; estates/trusts $3,300/$16,250 (Rev. Proc. 2025-32 sec. 4.03). Top ordinary rate 37% above $640,600 single, $768,700 MFJ (IR-2025-103). Holding period: common stock held less than 61 days in the 121-day period starting 60 days before the ex-dividend date is not qualified; preferred 91 of 181 days for dividends attributable to more than 366 days (Form 1099-DIV instructions). Not qualified: REIT dividends unless treated as qualified under sec. 857(c), deductible ESOP dividends (sec. 404(k)), hedged positions, PFICs; credit union 'dividends' reported as interest on 1099-INT. Return of capital reduces basis; capital gain distributions always long-term. 1099-DIV for $10+; Schedule B over $1,500. NIIT 3.8% above MAGI $200,000 single/HOH, $250,000 MFJ, $125,000 MFS (Topic 559).
+Key FAQs: What is the difference between qualified and ordinary dividends? What is the tax rate on qualified dividends in 2026? How long do I have to hold a stock for the dividend to be qualified? Are REIT dividends qualified? Do I pay tax on dividends under $10?
+
+---
+
+### Gift Tax Limit 2026: The $19,000 Annual Exclusion Explained
+URL: https://topmoneyapps.com/gift-tax-limit-2026.html
+Title: Gift Tax Limit 2026: The $19,000 Annual Exclusion Explained | TopMoneyApps
+Author: Mike Van Kempen
+Updated: November 2026
+Summary: How the 2026 federal gift tax works: the $19,000 annual exclusion, $38,000 split gifts for married couples, the $194,000 non-citizen spouse limit, the $15,000,000 lifetime exclusion, tuition and medical exclusions, the 529 five-year election and Form 709 filing and deadlines.
+Key facts: 2026 annual exclusion $19,000 per recipient (2025 $19,000, 2024 $18,000, 2023 $17,000, 2022 $16,000); split gifts $38,000 (IRS gift tax FAQs; Rev. Proc. 2025-32 sec. 4.42). Non-citizen spouse $194,000 in 2026 ($190,000 in 2025). Basic exclusion $15,000,000 for 2026 (P.L. 119-21); top gift tax rate 40% (Form 709 instructions). Donor generally pays. Not taxable: gifts within the annual exclusion, tuition paid directly to the school, medical expenses paid directly to the provider, gifts to a spouse, gifts to political organizations; charitable gifts deductible. 529 contributions do not qualify for the tuition exclusion; 5-year election ($95,000 cap for 2025; same five-times math gives $95,000 for 2026, TopMoneyApps calculation). Form 709 required for gifts over the exclusion, future-interest gifts or gift splitting; due April 15 of the following year (April 15, 2027 for 2026 gifts); income tax extension or Form 8892 extends filing, not payment; no joint 709.
+Key FAQs: What is the gift tax limit for 2026? Do I pay tax if I give more than $19,000? Who pays the gift tax, the giver or the receiver? Is paying someone's tuition or medical bills a gift? When is Form 709 due for 2026 gifts?
+
+---
+
+### Federal Estate Tax Exemption 2026: $15 Million Explained
+URL: https://topmoneyapps.com/estate-tax-exemption-2026.html
+Title: Federal Estate Tax Exemption 2026: $15 Million Explained | TopMoneyApps
+Author: Mike Van Kempen
+Updated: November 2026
+Summary: How the 2026 federal estate tax works: the $15,000,000 basic exclusion and its history, Public Law 119-21, the 40% top rate, the gross estate and deductions, portability for married couples, Form 706 filing rules and deadlines, and 2026 state estate and inheritance taxes.
+Key facts: Basic exclusion $15,000,000 for 2026 deaths (2025 $13,990,000; 2024 $13,610,000; 2023 $12,920,000; 2018 $11,180,000) (IRS IR-2025-103, estate tax FAQs). P.L. 119-21 (July 4, 2025) made it permanent and indexed for inflation (CRS IF12846), indexing from 2027 (Tax Foundation); married couples $30 million with portability (Morgan Lewis). Table A tops out at 40% over $1,000,000; 2026 basic credit $5,945,800 (Form 706 instructions). Example (TopMoneyApps math): $16M taxable estate -> about $400,000 tax. Form 706 required if gross estate plus adjusted taxable gifts exceeds $15,000,000; due 9 months after death; Form 4768 gives 6-month extension to file. Portability (DSUE) needs a timely Form 706; Rev. Proc. 2022-32 allows up to 5 years if no filing requirement. 2019: 2,129 taxable estates, 0.07% of deaths (CRS). 12 states + DC have estate taxes, 5 inheritance taxes, Maryland both (Tax Foundation, Oct 2026); Oregon $1M, Massachusetts $2M, Connecticut $15M exemptions.
+Key FAQs: What is the federal estate tax exemption for 2026? What is the estate tax rate? Will the estate tax exemption go down after 2026? When is the estate tax return due? Which states have an estate tax in 2026?
