@@ -106,6 +106,9 @@ expense-ratio-explained.html
 dividend-tax-rates-2026.html
 gift-tax-limit-2026.html
 estate-tax-exemption-2026.html
+earned-income-tax-credit-2026.html
+child-tax-credit-2026.html
+how-to-check-your-credit-report.html
 ynab-vs-copilot.html
 webull-vs-tastytrade.html
 sofi-vs-robinhood.html

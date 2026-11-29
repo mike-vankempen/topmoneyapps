@@ -25,3 +25,11 @@ Format: `| scheduled (America/Chicago) | cycle | file | Buffer post ID | first w
 | 2026-11-29 13:00 | 1 | dividend-tax-rates-2026.html | 6b0c0b496bb6589bea6dcadc | [fact] Did you know a dividend can lose its lower tax rate because of how long you held... |
 | 2026-11-29 14:00 | 1 | gift-tax-limit-2026.html | 6b0c0b49c0909a5106108890 | Giving money to family? Gift tax is owed only after your lifetime taxable gifts pass... |
 | 2026-11-29 15:00 | 1 | estate-tax-exemption-2026.html | 6b0c0b4addde5ee10f1ebb22 | [fact] Did you know 12 states and the District of Columbia levy their own estate taxes... |
+| 2026-11-29 16:00 | 1 | earned-income-tax-credit-2026.html | 6b0c7b65f3fb6202565dae93 | Got two qualifying children? The maximum 2026 earned income tax credit is $7,316... |
+| 2026-11-29 17:00 | 1 | child-tax-credit-2026.html | 6b0c7b65fdca5b4894f73185 | [fact] Did you know the full child tax credit, up to $2,200 per qualifying child, is available if... |
+| 2026-11-29 18:00 | 1 | how-to-check-your-credit-report.html | 6b0c7b66f3fb6202565daec1 | Your free credit report doesn't have to be ordered online. You can call 1-877-322-8228... |
+| 2026-11-29 19:00 | 1 | ynab-vs-copilot.html | 6b0c7b66ccd886702821e0db | [fact] Weighing YNAB against Copilot? Copilot's design makes it easier to learn visually... |
+| 2026-11-29 20:00 | 1 | webull-vs-tastytrade.html | 6b0c7b6f3e3c740122dc5111 | Webull or tastytrade? Webull's strength is advanced charting with 50+ technical indicators... |
+| 2026-11-29 21:00 | 1 | sofi-vs-robinhood.html | 6b0c7b6f3e3c740122dc5149 | [fact] Comparing SoFi and Robinhood for investing? One gap worth knowing up front... |
+| 2026-11-29 22:00 | 1 | monarch-vs-empower.html | 6b0c7b707409e3e862a57cd0 | Is Monarch Money worth paying for? It can be if you value a polished interface... |
+| 2026-11-29 23:00 | 1 | best-finance-app-college-students.html | 6b0c7b70fdca5b4894f733a6 | [fact] Did you know students can get a lot of money tools for free? YNAB offers a full year free... |

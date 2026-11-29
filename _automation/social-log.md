@@ -120,3 +120,11 @@ Format: `| scheduled (America/Chicago) | cycle | file | Buffer post ID | first w
 | 2026-11-29 13:00 | 1 | dividend-tax-rates-2026.html | 6b0c0b34c0909a5106107fb2 | [fact] The 0% tax rate on qualified dividends covers taxable income up to $49,450... |
 | 2026-11-29 14:00 | 1 | gift-tax-limit-2026.html | 6b0c0b35ddde5ee10f1eac82 | The 2026 annual gift tax exclusion is $19,000 per recipient, unchanged from 2025... |
 | 2026-11-29 15:00 | 1 | estate-tax-exemption-2026.html | 6b0c0b35c0909a5106107fe0 | [fact] The federal estate tax exemption is $15,000,000 for people who die in 2026... |
+| 2026-11-29 16:00 | 1 | earned-income-tax-credit-2026.html | 6b0c7b50ccd886702821d0f8 | The maximum 2026 earned income tax credit is $8,231 with three or more qualifying children... |
+| 2026-11-29 17:00 | 1 | child-tax-credit-2026.html | 6b0c7b513e3c740122dc47e5 | [fact] Did you know up to $1,700 per child of the child tax credit is refundable?... |
+| 2026-11-29 18:00 | 1 | how-to-check-your-credit-report.html | 6b0c7b513e3c740122dc483e | You can check your credit report from Equifax, Experian and TransUnion once a week for free... |
+| 2026-11-29 19:00 | 1 | ynab-vs-copilot.html | 6b0c7b5229c771e720cd905a | [fact] Did you know YNAB's free trial lasts 34 days, with no credit card required?... |
+| 2026-11-29 20:00 | 1 | webull-vs-tastytrade.html | 6b0c7b5accd886702821d629 | Trading options? tastytrade caps commissions at $10 per leg... |
+| 2026-11-29 21:00 | 1 | sofi-vs-robinhood.html | 6b0c7b5b29c771e720cd9319 | [fact] Did you know SoFi does not currently offer options trading?... |
+| 2026-11-29 22:00 | 1 | monarch-vs-empower.html | 6b0c7b5bf3fb6202565dab52 | Why is Monarch Money so often called the best Mint replacement?... |
+| 2026-11-29 23:00 | 1 | best-finance-app-college-students.html | 6b0c7b5c29c771e720cd937b | [fact] Did you know YNAB offers a full year free for students with a .edu email address?... |
