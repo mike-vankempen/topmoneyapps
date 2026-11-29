@@ -107,3 +107,27 @@ Every other post is a "fact post" with no link, to improve reach on X.
 - Legal pages, hubs, redirect stubs, the homepage or the author page.
 - Anything during a breaking news event that would make the post look tone-deaf;
   if in doubt, skip that hour and note it.
+
+## Threads (@top.money.apps), added 2026-11-28
+
+Buffer channel "top.money.apps", service Threads, channel ID `6b0b92ba8541f09ecbddae78`
+(same organization as X). Threads mirrors X with its own wording.
+
+- Every X post scheduled in a refill run gets a Threads twin at the same time: same
+  article, same type (link post or `[fact]` post), same pool/cycle value. So the
+  daily mix and the link/fact alternation carry over automatically. Also top up any
+  X slot already scheduled in Buffer that has no Threads twin yet.
+- The caption must be different text from the X caption (and from every earlier
+  Threads post): a different hook or a different takeaway from the same page. All
+  the rules under "Writing each post", "Alternating..." and "Never post" apply.
+- Length: at most 500 characters. Threads allows only one tag per post: put no
+  hashtags in the text; set `metadata.threads.topic` to one broad topic instead
+  (e.g. "Personal Finance", "Investing", "Budgeting", "Retirement", "Credit").
+- Link posts end with the link, using
+  `https://topmoneyapps.com/<file>?utm_source=threads&utm_medium=social&utm_campaign=article_cycle`.
+  Fact posts have no link, no domain, no call to visit the site.
+- Log Threads posts in `_automation/social-log-threads.md` (same columns as
+  `social-log.md`). The X log stays the source of truth for the queue pointer.
+- Buffer's plan caps scheduled posts (limit 10). If Buffer refuses a Threads post
+  because of the cap, schedule the X posts first, then as many Threads twins as fit
+  (soonest first), and report the shortfall in the summary.
