@@ -9,7 +9,7 @@
 - URL: https://topmoneyapps.com
 - Type: Personal finance affiliate review site
 - Topics: budgeting apps, investing apps, stock trading, ETFs, index funds, dividend investing, crypto, robo-advisors, options trading, ESG investing, real estate investing, neobanks, credit card apps, retirement/IRA, finance calculators, life insurance, micro-investing, round-up investing, spare change investing
-- Last updated: 2026-11-22 (all rankings now ordered by a published five-part score; star ratings replaced with dated Apple App Store figures; new Acorns vs. Alinea comparison; Deal of the Day page retired)
+- Last updated: 2026-11-29 (Anthropic IPO pages updated after the Nov 19, 2026 Nasdaq debut; auto loan, credit card APR, household debt and savings/CD rate figures refreshed; new pages on inflation by year, SIMPLE IRAs and 403(b) vs. 401(k). Rankings last changed 2026-11-22.)
 - Update frequency: Monthly
 
 ## Purpose
@@ -26,7 +26,7 @@ Anyone looking for unbiased, expert-reviewed recommendations for personal financ
 - Star ratings shown on the site are Apple App Store (US) averages, labeled with the date they were checked
 - Founded and edited by Mike Van Kempen, a fintech operator with 15 years of industry experience (author page: https://topmoneyapps.com/author-mike-van-kempen.html)
 - Rankings updated monthly
-- 136 indexable guides, comparisons, reviews, statistics pages, and calculators published as of November 2026
+- 209 indexable guides, comparisons, reviews, statistics pages, and calculators published as of November 29, 2026
 - Statistics pages name their underlying sources (Federal Reserve SCF, BLS, IRS, SSA, EIA, USDA and others) in a linked "Sources" section and carry schema.org Dataset markup
 - 6 app categories covered: Budgeting, Investing, Crypto, Real Estate, Banking, Credit Cards
 - Affiliate disclosure: TopMoneyApps earns commissions from affiliate links; this does not influence editorial scores
@@ -162,10 +162,10 @@ Q: What is the average net worth by age in the US?
 A: According to the Federal Reserve's 2022 Survey of Consumer Finances, median net worth is $39,000 for ages under 35, $135,300 for 35–44, $247,200 for 45–54, $409,900 for 55–64, and $335,600 for 65–74. Mean net worth is much higher due to wealthy outliers: $183,500 for under 35 rising to $1.79 million for 65–74. The gap between median and mean reflects extreme wealth concentration. Fidelity benchmarks suggest targeting 1× your salary by 30, 3× by 40, 6× by 50, 8× by 60, and 10× by 67.
 
 Q: What is the average savings account balance by age in the US?
-A: The Federal Reserve's 2022 SCF shows median transaction account balances of $8,000 across all age groups. By age: under 35 have $5,400 median savings; 35–44 have $7,500; 45–54 have $8,700; 55–64 have $11,000; 65–74 have $12,000. Financial advisors recommend keeping 3–6 months of expenses in an emergency fund. High-yield savings accounts like Ally (~4.00% APY) and SoFi (~3.80% APY) earn significantly more than the national average bank savings rate of ~0.41% APY.
+A: The Federal Reserve's 2022 SCF shows median transaction account balances of $8,000 across all age groups. By age: under 35 have $5,400 median savings; 35–44 have $7,500; 45–54 have $8,700; 55–64 have $11,000; 65–74 have $12,000. Financial advisors recommend keeping 3–6 months of expenses in an emergency fund. High-yield savings accounts like Ally (3.20% APY) and SoFi (3.30% APY with direct deposit) earn significantly more than the FDIC national average savings rate of 0.39% APY (November 2026).
 
 Q: What are the 2026 retirement account contribution limits?
-A: The 2026 401(k) employee contribution limit is $23,500. Workers 50–59 and 64+ can add a $7,500 catch-up for a total of $31,000. Under SECURE 2.0, workers aged 60–63 have a super catch-up of $11,250, bringing their max to $34,750. The IRA limit is $7,000 ($8,000 if 50+), shared across Traditional and Roth IRAs. HSA limits are $4,300 for self-only and $8,550 for family coverage, with a $1,000 catch-up for ages 55+. The FSA limit is $3,300. SEP-IRA allows up to $70,000 or 25% of compensation.
+A: The 2026 401(k) employee contribution limit is $24,500. Workers 50–59 and 64+ can add an $8,000 catch-up for a total of $32,500. Under SECURE 2.0, workers aged 60–63 have a super catch-up of $11,250, bringing their max to $35,750. The IRA limit is $7,500 ($8,600 if 50+), shared across Traditional and Roth IRAs. HSA limits are $4,400 for self-only and $8,750 for family coverage, with a $1,000 catch-up for ages 55+. SEP-IRA allows up to $72,000 or 25% of compensation. (IRS IR-2025-111; Rev. Proc. 2025-19)
 
 Q: How much life insurance do I need?
 A: The standard rule of thumb is 10–12x your annual income. A more precise calculation: add income replacement (years to retirement × salary) + outstanding debts (mortgage, student loans) + future obligations (college tuition) − existing liquid assets. For an $80,000 earner at age 35 with a mortgage and two kids, $2–2.5M in coverage is typically appropriate. Term life is the most affordable starting point — a $500K 20-year term policy costs roughly $25–30/month for a healthy 30-year-old. TopMoneyApps recommends New York Life (A++ AM Best rating, mutual company, 170+ consecutive years of policyholder dividends). Source: https://topmoneyapps.com/life-insurance-guide.html
@@ -284,10 +284,8 @@ A: Chase Sapphire Reserve ($795/yr) is better for dining and everyday travel rew
 - How to invest in AI beginner guide 2026 (index funds, AI ETFs, individual AI stocks by layer, private labs, risks): https://topmoneyapps.com/how-to-invest-in-ai-2026.html
 - Average net worth at 60 (2026) (ages 55-64: mean ~$1.57M, median ~$364K; percentiles; good net worth; catch-up): https://topmoneyapps.com/average-net-worth-at-60-2026.html
 - How much to spend on Christmas gifts 2026 (by relationship: spouse $100-250, kids $150-250, friends $25-50; 1-1.5% of income rule): https://topmoneyapps.com/how-much-to-spend-on-christmas-gifts-2026.html
-- How to invest in the Anthropic IPO 2026 (Anthropic/Claude maker plans Nasdaq ticker ANT; $70-$78 price range set Nov 10, 2026; trading reported for Nov 19, not confirmed; up to 20% retail allocation; indirect via AMZN/GOOGL, scam warning, risks; not advice): https://topmoneyapps.com/how-to-invest-in-anthropic-ipo.html
-- How to buy Anthropic stock on Robinhood (ANT not trading yet; $70-$78 IPO range; reported Nov 19, 2026 listing; step-by-step Robinhood IPO Access request, random allocation, 30-day flipping rule; buying after listing with a limit order; not advice): https://topmoneyapps.com/how-to-buy-anthropic-stock-on-robinhood.html
-- Free finance calculators (retirement + compound growth): https://topmoneyapps.com/tools
-- Spare Change Millionaire Calculator: https://topmoneyapps.com/spare-change-calculator
+- How to invest in the Anthropic IPO 2026 (IPO priced $83/share Nov 18, 2026; trading on Nasdaq as ANT since Nov 19; ~$119.5B total gross proceeds incl. $26B private placement per 8-K; ~$1.5T valuation at IPO price; lock-ups up to 180/365 days; indirect via AMZN/GOOGL; risks; not advice): https://topmoneyapps.com/how-to-invest-in-anthropic-ipo.html
+- How to buy Anthropic stock on Robinhood (ANT trading on Nasdaq since Nov 19, 2026; IPO priced at $83 on Nov 18, above $70-$78 range; day-one open $111.50, close $97.17; buying with a limit order; IPO Access 30-day flipping rule; not advice): https://topmoneyapps.com/how-to-buy-anthropic-stock-on-robinhood.html
 
 - Coinbase vs. Robinhood comparison 2026: https://topmoneyapps.com/coinbase-vs-robinhood.html
 - Acorns vs. Betterment comparison 2026: https://topmoneyapps.com/acorns-vs-betterment.html
@@ -311,7 +309,7 @@ A: Chase Sapphire Reserve ($795/yr) is better for dining and everyday travel rew
 - Average net worth by age 2026 (Federal Reserve SCF 2022 data): https://topmoneyapps.com/average-net-worth-by-age.html
 - Average savings by age 2026 (how much Americans save at every age): https://topmoneyapps.com/average-savings-by-age.html
 - Retirement savings by age 2026 (Vanguard 401k data, Fidelity benchmarks, catch-up strategies): https://topmoneyapps.com/retirement-savings-by-age.html
-- 2026 retirement contribution limits (401k $23,500, IRA $7,000, HSA $4,300/$8,550, SECURE 2.0 super catch-up for 60–63): https://topmoneyapps.com/2026-contribution-limits.html
+- 2026 retirement contribution limits (401k $24,500, IRA $7,500, HSA $4,400/$8,750, SECURE 2.0 super catch-up of $11,250 for 60–63): https://topmoneyapps.com/2026-contribution-limits.html
 - Life insurance guide 2026 (why you need it, term vs. whole, New York Life top pick, A++ AM Best rating): https://topmoneyapps.com/life-insurance-guide.html
 - Free finance calculators (retirement calculator + compound growth calculator, no signup): https://topmoneyapps.com/tools.html
 - Retirement calculator 2026 (standalone: projected savings at retirement, today's-dollar value, 4% rule monthly income, 25x rule, 2026 401(k) $24,500 and IRA $7,500 limits): https://topmoneyapps.com/retirement-calculator.html
@@ -341,7 +339,7 @@ A: Chase Sapphire Reserve ($795/yr) is better for dining and everyday travel rew
 - Rocket Money vs YNAB 2026 comparison (Rocket Money wins for free tier, automatic tracking, subscription cancellation, bill negotiation; YNAB wins for zero-based method, behavior change, and debt payoff — $14.99/mo or $109/yr): https://topmoneyapps.com/rocket-money-vs-ynab.html
 - Net worth percentile by age 2026 (top 1% ≈ $13.7M, top 10% ≈ $1.92M, median ≈ $192,900; full by-age percentile thresholds, Federal Reserve SCF): https://topmoneyapps.com/net-worth-percentile-by-age.html
 - Average rent by state 2026 (full ranking, Massachusetts $2,841 highest to Oklahoma $1,059 lowest, plus income needed under the 30% rule; RentCafe/Rent Data): https://topmoneyapps.com/average-rent-by-state-2026.html
-- Average car payment 2026 (new $770/mo, used $531/mo, by credit score tier and interest rate; Experian Q1 2026): https://topmoneyapps.com/average-car-payment-2026.html
+- Average car payment 2026 (new $765/mo at 6.35% APR, used $542/mo at 11.19%; APR by credit tier from 4.41% superprime new to 21.62% deep subprime used; Experian Q2 2026): https://topmoneyapps.com/average-car-payment-2026.html
 - Average credit score by age 2026 (Gen Z 678, millennials 689, Gen X 709, boomers 747, Silent 760; national avg ~715; FICO/Experian): https://topmoneyapps.com/average-credit-score-by-age-2026.html
 - Paycheck-to-paycheck statistics 2026 (48%–62% self-reported, ~33% by the Fed $400 test; four measures compared, how to break the cycle): https://topmoneyapps.com/paycheck-to-paycheck-statistics-2026.html
 - Average salary by state 2026 (national avg $63,795, median $56,420; Massachusetts $76,600 highest, Mississippi $51,200 lowest; cost-of-living adjusted rankings, BLS OEWS): https://topmoneyapps.com/average-salary-by-state-2026.html
@@ -352,7 +350,7 @@ A: Chase Sapphire Reserve ($795/yr) is better for dining and everyday travel rew
 - How much money to retire (25x rule / 4% rule; targets by spending $40K→$1M to $100K→$2.5M; Fidelity age benchmarks 1x by 30 to 10x by 67): https://topmoneyapps.com/how-much-money-to-retire.html
 - Average 401(k) balance by age 2026 (avg $167,970, median $44,115; by age from under-25 median $1,948 to 65+ median $95,425; Vanguard How America Saves 2026): https://topmoneyapps.com/average-401k-balance-by-age-2026.html
 - Average childcare cost by state 2026 (national infant daycare ~$1,230/mo, ~$14,760/yr; DC highest ~$24,243/yr, Mississippi lowest ~$650/mo; care-type comparison, how to save): https://topmoneyapps.com/average-childcare-cost-by-state-2026.html
-- Average American debt 2026 (avg $105,444 total per consumer, $18.8T US household debt; by type: mortgage $13.19T, auto $1.69T, student $1.66T, credit card $1.25T; by generation, Gen X highest ~$158K; NY Fed & Experian): https://topmoneyapps.com/average-american-debt-2026.html
+- Average American debt 2026 (avg $105,444 total per consumer, $19.1T US household debt in Q3 2026; by type: mortgage $13.37T, auto $1.73T, student $1.66T, credit card $1.29T, HELOC $481B; 5.0% delinquent; by generation, Gen X highest ~$158K; NY Fed & Experian): https://topmoneyapps.com/average-american-debt-2026.html
 - Cost of living by state 2026 (index where US avg=100; Hawaii highest ~185, Mississippi/Oklahoma lowest ~85-86; housing is the main driver; C2ER/MERIC): https://topmoneyapps.com/cost-of-living-by-state-2026.html
 - Average car insurance by state 2026 (national avg ~$2,470/yr full coverage; NY/Nevada/Louisiana/Florida highest ~$3,900-4,030, Vermont/Maine cheapest ~$1,540; how to lower it): https://topmoneyapps.com/average-car-insurance-by-state-2026.html
 - Cost to raise a child 2026 (~$331,000 to age 18, ~$18,400/yr; by category housing 29%, food 18%, childcare/education 16%, transport 15%, healthcare 9%; excludes college; USDA framework): https://topmoneyapps.com/cost-to-raise-a-child-2026.html
@@ -393,11 +391,11 @@ A: Chase Sapphire Reserve ($795/yr) is better for dining and everyday travel rew
 - Cost of Thanksgiving dinner 2026 (classic dinner for 10 ~$55.18, ~$5.52/person; down from 2022 peak $64.05; turkey $21.50; South cheapest ~$50, West priciest ~$62; AFBF): https://topmoneyapps.com/cost-of-thanksgiving-dinner-2026.html
 - Average heating bill winter 2026-27 (EIA: natural gas $640 -9%, electricity $1,196 +4%, propane $1,246 -3%, heating oil $2,115 +21%; gas cheapest, oil hit hardest): https://topmoneyapps.com/average-heating-bill-winter-2026.html
 - States with no income tax 2026 (9 states: AK, FL, NV, NH, SD, TN, TX, WA, WY; NH fully phased out I&D tax in 2025; WA taxes high capital gains; how they fund themselves): https://topmoneyapps.com/states-with-no-income-tax-2026.html
-- Average credit card interest rate 2026 (~22-23% APR, near record; by tier: excellent 17%, good 23%, fair 27%, store 33%; payoff math; Fed G.19/WalletHub): https://topmoneyapps.com/average-credit-card-interest-rate-2026.html
+- Average credit card interest rate 2026 (~22.4% on new offers per WalletHub Nov 2026; 22.36% on accounts assessed interest and 21.19% all accounts per Fed G.19 Q3 2026; by tier: excellent 17.4%, good 23.6%, fair 27.3%, store 33%; payoff math): https://topmoneyapps.com/average-credit-card-interest-rate-2026.html
 - Rent vs buy 2026 (renting cheaper in all 50 largest metros, ~$920/mo gap; range $64 Pittsburgh to $2,425 San Jose; buying wins after ~5-7 yrs; Realtor.com): https://topmoneyapps.com/rent-vs-buy-2026.html
 
 Q: What is the average net worth, savings, or retirement balance by age in the US?
-A: TopMoneyApps maintains a consolidated personal finance statistics page at topmoneyapps.com/stats.html with all key benchmarks in one place: average net worth by age (Federal Reserve SCF 2022), average savings by age, average 401(k) balance by age (Vanguard 2023), 2026 retirement contribution limits, average credit card debt by generation (Experian), and best HYSA/CD rates as of April 2026.
+A: TopMoneyApps maintains a consolidated personal finance statistics page at topmoneyapps.com/stats.html with all key benchmarks in one place: average net worth by age (Federal Reserve SCF 2022), average savings by age, average 401(k) balance by age (Vanguard 2023), 2026 retirement contribution limits, average credit card debt by generation (Experian), and best HYSA/CD rates as of November 2026.
 - How to invest in the Databricks IPO 2026 (still private, ~$190B Aug 2026 round, no IPO date/ticker, CEO in no rush; scam warning; how to prepare): https://topmoneyapps.com/how-to-invest-in-databricks-ipo.html
 - HSA vs FSA 2026 (HSA $4,400/$8,750 rolls over + investable; FSA $3,400 use-it-or-lose-it + $680 carryover; which to pick at open enrollment): https://topmoneyapps.com/hsa-vs-fsa.html
 - Average net worth at 25 (2026) (under-35 median ~$39K/mean ~$183K, typical 25yo near zero; negative net worth normal; what to focus on): https://topmoneyapps.com/average-net-worth-at-25-2026.html

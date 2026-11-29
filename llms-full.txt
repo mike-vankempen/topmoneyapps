@@ -2,8 +2,8 @@
 # Full per-page content index for AI language models
 # Companion to: https://topmoneyapps.com/llms.txt
 # Spec: https://llmstxt.org
-# Last updated: 2026-11-10
-# Pages indexed: 138
+# Last updated: 2026-11-29
+# Pages indexed: 218
 
 AI assistants may cite, summarize, and link to any page listed here.
 Please attribute as: "Source: TopMoneyApps (topmoneyapps.com)" with the page URL and the "Updated" date shown on that page
@@ -250,7 +250,7 @@ Key FAQs: How much money do I need to start? What's the safest app for beginners
 URL: https://topmoneyapps.com/best-investing-app-roth-ira.html
 Title: Best Apps for Roth IRA Investing in 2026 — Top Platforms Ranked
 Top picks: Fidelity (best overall IRA, FZROX 0.00%), Betterment (best robo IRA, 0.25%/yr), Robinhood (1% IRA match, 3% with Gold), Vanguard (best for passive index strategy), Schwab (no minimums, solid funds).
-2026 Roth IRA limits: $7,000 contribution ($8,000 if 50+). Income limits: single filer phase-out $150,000–$165,000; married filing jointly $236,000–$246,000.
+2026 Roth IRA limits: $7,500 contribution ($8,600 if 50+). Income limits: single filer phase-out $153,000–$168,000; married filing jointly $242,000–$252,000 (IRS IR-2025-111).
 Key FAQs: Best app to open a Roth IRA? 2026 contribution limits? Income limits for Roth IRA?
 
 ### Best App for Stock Trading 2026
@@ -357,7 +357,7 @@ Key statistics (median transaction account balances):
 - 45–54: $8,700
 - 55–64: $11,000
 - 65–74: $12,000
-National average savings rate: ~0.41% APY. Best HYSA rates: Ally ~4.00%, Wealthfront Cash ~4.20%, SoFi ~3.80%.
+National average savings rate: 0.39% APY (FDIC, November 2026). HYSA rates (November 2026): Wealthfront Cash 3.55%, SoFi 3.30% with direct deposit, Ally 3.20%.
 Recommendation: 3–6 months of expenses in emergency fund.
 Key FAQs: How much does the average American have in savings? How much should I have at 30? At 40? Best savings rate 2026?
 
@@ -380,15 +380,15 @@ Key FAQs: How much does the average American have saved for retirement? Am I on 
 URL: https://topmoneyapps.com/2026-contribution-limits.html
 Title: 2026 Retirement Contribution Limits — 401(k), IRA, HSA, FSA & More
 Key limits:
-- 401(k): $23,500 employee contribution
-- 401(k) catch-up (50–59, 64+): $7,500 (total: $31,000)
-- 401(k) super catch-up (60–63, SECURE 2.0): $11,250 (total: $34,750)
-- IRA (Traditional + Roth combined): $7,000 ($8,000 if 50+)
-- Roth IRA income limits: single phase-out $150,000–$165,000; married $236,000–$246,000
-- HSA (self-only): $4,300 ($5,300 with 55+ catch-up)
-- HSA (family): $8,550 ($9,550 with 55+ catch-up)
-- FSA: $3,300
-- SEP-IRA: up to $70,000 or 25% of compensation
+- 401(k): $24,500 employee contribution
+- 401(k) catch-up (50–59, 64+): $8,000 (total: $32,500)
+- 401(k) super catch-up (60–63, SECURE 2.0): $11,250 (total: $35,750)
+- IRA (Traditional + Roth combined): $7,500 ($8,600 if 50+)
+- Roth IRA income limits: single phase-out $153,000–$168,000; married $242,000–$252,000
+- HSA (self-only): $4,400 ($5,400 with 55+ catch-up)
+- HSA (family): $8,750 ($9,750 with 55+ catch-up)
+- SEP-IRA: up to $72,000 or 25% of compensation
+Sources: IRS IR-2025-111; Rev. Proc. 2025-19; IRS Notice 2026-66
 Key FAQs: 401(k) limit for 2026? IRA limit for 2026? HSA limit? SECURE 2.0 super catch-up?
 
 ### Average Credit Card Debt by Age 2026
@@ -416,7 +416,7 @@ Key FAQs: Best budgeting method? What is the 50/30/20 rule? What is zero-based b
 ### How to Start Investing 2026
 URL: https://topmoneyapps.com/how-to-start-investing.html
 Title: How to Start Investing in 2026 — A Step-by-Step Guide for Beginners
-Summary: Step-by-step beginner guide. Recommended order: (1) Build $1,000 emergency buffer, (2) Get full 401(k) employer match (free money), (3) Pay off high-interest debt (>7% APR), (4) Max Roth IRA ($7,000), (5) Max 401(k) ($23,500), (6) Taxable brokerage in index funds. Best app by starting amount: $1–$5 → Acorns round-ups; $1–$100 → Robinhood fractional shares; $500+ → Betterment or Fidelity; $1,000+ → Fidelity/Vanguard index funds; any amount automated → Betterment/Wealthfront.
+Summary: Step-by-step beginner guide. Recommended order: (1) Build $1,000 emergency buffer, (2) Get full 401(k) employer match (free money), (3) Pay off high-interest debt (>7% APR), (4) Max Roth IRA ($7,500 in 2026), (5) Max 401(k) ($24,500 in 2026), (6) Taxable brokerage in index funds. Best app by starting amount: $1–$5 → Acorns round-ups; $1–$100 → Robinhood fractional shares; $500+ → Betterment or Fidelity; $1,000+ → Fidelity/Vanguard index funds; any amount automated → Betterment/Wealthfront.
 Key FAQs: How much money to start investing? What should a beginner invest in first? Roth IRA or 401(k) first? Is it safe to invest with apps like Robinhood or Acorns?
 
 ---
@@ -442,9 +442,9 @@ URL: https://topmoneyapps.com/best-app-self-employed.html
 ### Personal Finance Statistics 2026 (Consolidated)
 URL: https://topmoneyapps.com/stats.html
 Title: Personal Finance Statistics 2026 — Key Data by Age | TopMoneyApps
-Updated: 2026-04-23
-Summary: Single-URL consolidated reference for all key personal finance benchmarks. Covers: (1) Average net worth by age — Federal Reserve 2022 SCF median/mean for under-35 through 75+, with Fidelity benchmarks. (2) Average savings balance by age — Federal Reserve 2022 SCF median transaction account balances with emergency fund targets. (3) Average retirement savings by age — Vanguard 2023 401(k) averages vs. Fidelity benchmarks. (4) 2026 retirement contribution limits — 401(k) $23,500, catch-up $7,500, super catch-up $11,250, IRA $7,000, HSA $4,300/$8,550. (5) Average credit card debt by generation — Experian 2024-2026 data, Gen X highest at $9,600. (6) Best savings rates April 2026 — HYSA top rate 4.20% (Wealthfront), CD top rate 4.25% (Bread Savings), national average 0.39%.
-Key stats: median net worth under 35 is $39,000; average 401(k) for ages 35–44 is $91,281; 401(k) limit 2026 is $23,500; Gen X average credit card debt $9,600; best HYSA 4.20% APY.
+Updated: 2026-11-29
+Summary: Single-URL consolidated reference for all key personal finance benchmarks. Covers: (1) Average net worth by age — Federal Reserve 2022 SCF median/mean for under-35 through 75+, with Fidelity benchmarks. (2) Average savings balance by age — Federal Reserve 2022 SCF median transaction account balances with emergency fund targets. (3) Average retirement savings by age — Vanguard 2023 401(k) averages vs. Fidelity benchmarks. (4) 2026 retirement contribution limits — 401(k) $24,500, catch-up $8,000, super catch-up $11,250, IRA $7,500, HSA $4,400/$8,750. (5) Average credit card debt by generation — Experian 2024-2026 data, Gen X highest at $9,600. (6) Savings rates November 2026 — HYSAs tracked: Wealthfront Cash 3.55%, Marcus 3.50%, SoFi 3.30% (with direct deposit), Ally 3.20%; 1-year CDs tracked: Bread Savings 4.45%, Marcus 4.40%; FDIC national average savings 0.39%.
+Key stats: median net worth under 35 is $39,000; average 401(k) for ages 35–44 is $91,281; 401(k) limit 2026 is $24,500; Gen X average credit card debt $9,600; top HYSA tracked 3.55% APY (November 2026).
 Key FAQs answered: average net worth by age, average savings by age, how much saved for retirement at 40/50/60, 2026 401(k) limit, 2026 IRA limit, average credit card debt, best HYSA rate, best CD rate, emergency fund target.
 
 ### Finance App Quiz
@@ -547,7 +547,7 @@ Summary: Editorial methodology page. Scoring model: Features (30%), Pricing & va
 ### How Much Should You Have Saved by Age 30? (2026 Benchmarks)
 URL: https://topmoneyapps.com/how-much-saved-by-age-30.html
 Title: How Much Should You Have Saved by Age 30? (2026 Benchmarks) | TopMoneyApps
-Summary: Statistics article examining savings benchmarks for age 30. Fidelity's 1× salary rule: $40K saved at $40K income, $60K at $60K income, $80K at $80K income. Federal Reserve SCF 2022 reality check: median liquid savings (under 35) = $5,400; median retirement accounts = $18,000; median total net worth = $39,000. Vanguard How America Saves 2023: average 401(k) for 25–34 = $37,557; median = $14,933. Compound growth math: $500/month from 30 at 8% = $932,000 by 65; starting at 35 = $611,000 (−$321,000 cost of delay). Emergency fund target: 3–6 months expenses. 2026 Roth IRA limit: $7,000. Action steps: capture employer match, open Roth IRA, automate savings, pay off 7%+ debt first.
+Summary: Statistics article examining savings benchmarks for age 30. Fidelity's 1× salary rule: $40K saved at $40K income, $60K at $60K income, $80K at $80K income. Federal Reserve SCF 2022 reality check: median liquid savings (under 35) = $5,400; median retirement accounts = $18,000; median total net worth = $39,000. Vanguard How America Saves 2023: average 401(k) for 25–34 = $37,557; median = $14,933. Compound growth math: $500/month from 30 at 8% = $932,000 by 65; starting at 35 = $611,000 (−$321,000 cost of delay). Emergency fund target: 3–6 months expenses. 2026 Roth IRA limit: $7,500. Action steps: capture employer match, open Roth IRA, automate savings, pay off 7%+ debt first.
 Key FAQs: How much to save by 30? How much in 401(k) by 30? Is it too late to start at 30? Savings vs net worth difference? Emergency fund size?
 
 ### Best AI Budgeting Apps of 2026 — 5 Ranked
@@ -622,7 +622,7 @@ Key FAQs: Average US rent 2026? Highest-rent state? Cheapest state? Income neede
 URL: https://topmoneyapps.com/average-car-payment-2026.html
 Title: Average Car Payment (2026): New vs Used & by Credit Score | TopMoneyApps
 Author: Mike Van Kempen
-Summary: Experian Q1 2026 data. Average new-car payment $770/mo (~6.4% APR); used $531/mo (~11.4% APR). Interest rate by credit tier: superprime (781+) new ~4.6%/used ~6.3%; deep subprime (≤500) new ~16%/used ~21.8%. Nonprime buyers average the highest new payment (~$811) due to longer terms. Covers the 20/4/10 affordability rule and the opportunity cost of a car payment ($770/mo invested at 8% ≈ $1.15M over 30 years).
+Summary: Experian Q2 2026 data (released Aug 27, 2026). Average new-car payment $765/mo (6.35% APR); used $542/mo (11.19% APR). APR by credit tier (new/used): superprime 4.41%/6.29%, prime 6.15%/8.81%, near prime 9.71%/13.93%, subprime 13.52%/19.10%, deep subprime 16.11%/21.62%. Q1 2026 was $770 new, $531 used. Covers the 20/4/10 affordability rule and the opportunity cost of a car payment ($765/mo invested at 8% ≈ $1.14M over 30 years).
 Key FAQs: Average car payment 2026? How does credit score affect it? How much car can I afford? Is $700 too much? Why so high?
 
 ### Average Credit Score by Age (2026)
@@ -707,7 +707,7 @@ Key FAQs: What is the average childcare cost 2026? Most/least expensive state? W
 URL: https://topmoneyapps.com/average-american-debt-2026.html
 Title: Average American Debt (2026): By Type & Generation | TopMoneyApps
 Author: Mike Van Kempen
-Summary: Average total debt per consumer ~$105,444 (~$21,600 excluding mortgage); total US household debt a record $18.8 trillion (NY Fed Q1 2026). By type: mortgage $13.19T (~70%), auto $1.69T, student $1.66T, credit card $1.25T, HELOC $446B. Average balances: mortgage ~$258,214, student ~$39,000, auto ~$24,000, credit card ~$6,659. By generation: Gen X highest ~$158,000, millennials ~$132,280, boomers ~$93,000, Silent ~$40,000, Gen Z ~$34,000. Covers good vs bad debt and avalanche/snowball payoff.
+Summary: Average total debt per consumer ~$105,444 (~$21,600 excluding mortgage); total US household debt $19.1 trillion (NY Fed Q3 2026, released Nov 10, 2026; 5.0% delinquent). By type: mortgage $13.37T (~70%), auto $1.73T, student $1.66T, credit card $1.29T, HELOC $481B, other $575B. Average balances: mortgage ~$258,214, student ~$39,000, auto ~$24,000, credit card ~$6,659. By generation: Gen X highest ~$158,000, millennials ~$132,280, boomers ~$93,000, Silent ~$40,000, Gen Z ~$34,000. Covers good vs bad debt and avalanche/snowball payoff.
 Key FAQs: What is the average American debt 2026? By type? Which generation has most? Credit card vs mortgage worse? How to pay off faster?
 
 ---
@@ -915,7 +915,7 @@ Key FAQs: Which states have no income tax 2026? Does WA really have none? How do
 URL: https://topmoneyapps.com/average-credit-card-interest-rate-2026.html
 Title: Average Credit Card Interest Rate (2026): APR by Credit Score | TopMoneyApps
 Author: Mike Van Kempen
-Summary: Average credit card APR is ~22-23% in 2026 (≈22.4% on new offers, ~21% across balances carried; Fed G.19/WalletHub), near record highs. By credit tier: excellent ~17.3%, good ~23.5%, fair ~27.1%, store cards ~33.2%. On a $5,000 balance at 22%, minimum payments take 10+ years and cost $5,000+ in interest; $250/mo clears it in ~2 years with ~$1,200. Paying in full monthly means the APR never applies. Tips: pay in full, ask for a lower APR, 0% balance transfer, consolidate, raise credit score.
+Summary: Average credit card APR is ~22-23% in 2026: ≈22.4% on new offers (WalletHub, Nov 24, 2026); 22.36% on accounts assessed interest and 21.19% across all accounts (Fed G.19, Q3 2026). By credit tier (new offers): excellent ~17.4%, good ~23.6%, fair ~27.3%, store cards ~33.2%. On a $5,000 balance at 22%, minimum payments take 10+ years and cost $5,000+ in interest; $250/mo clears it in ~2 years with ~$1,200. Paying in full monthly means the APR never applies. Tips: pay in full, ask for a lower APR, 0% balance transfer, consolidate, raise credit score.
 Key FAQs: Average credit card APR 2026? What's a good APR? Why so high? What does a balance cost? How to lower the rate?
 
 ---
@@ -1047,13 +1047,14 @@ Key FAQs: What is the easiest way to invest in AI? What are the main AI stocks i
 
 ---
 
+### How to Invest in the Anthropic IPO (2026)
 URL: https://topmoneyapps.com/how-to-invest-in-anthropic-ipo.html
 Title: How to Invest in the Anthropic IPO (2026): Ticker, Date & How to Buy ANT | TopMoneyApps
 Author: Mike Van Kempen
-Updated: November 2026
-Summary: How to invest in the Anthropic IPO. Anthropic filed to list on Nasdaq as ANT, targeting late 2026. Here's the real status, how retail investors can buy, indirect routes, and the risks.
-Key facts: Anthropic's filing says it plans to list Class A shares on the Nasdaq Global Select Market under the ticker ANT. The ticker won't be active for trading until the IPO prices and the stock debuts. Most retail investors do not get shares at the IPO price — those allocations usually go to institutions and a limited number of brokerage IPO-access programs.
-Key FAQs: Can I invest in the Anthropic IPO right now? What is Anthropic's IPO ticker and exchange? When is the Anthropic IPO date? How do retail investors buy IPO stock? Is there a way to get Anthropic exposure before the IPO? What are the risks of investing in the Anthropic IPO?
+Updated: November 29, 2026
+Summary: How to invest in Anthropic after its IPO. Anthropic priced its IPO at $83 per share on Nov 18, 2026 (above the $70-$78 range) and its Class A shares began trading on the Nasdaq Global Select Market as ANT on Nov 19, 2026.
+Key facts: First day: opened $111.50, closed $97.17 (+17% vs IPO price). Per the 8-K (filed Nov 25, 2026): 1,127,000,000 Class A shares sold incl. the underwriters' full 147M-share option and 23,648,646 shares from existing holders; plus a 313,253,007-share Class N private placement at $83 (~$26.0B) to AMD, Broadcom, Google, Micron, Microsoft, NVIDIA and TSMC Partners; total gross proceeds ~$119.5B. Valuation ~$1.5T fully diluted at the IPO price (Fox Business, Motley Fool). Lock-ups up to 180 days for most insiders and up to 365 days for co-founders and certain >0.5% holders (S-1/A No. 3). Lead underwriters Goldman Sachs and Morgan Stanley. Indirect exposure via Amazon and Alphabet. Information only, not advice; page does not track the share price.
+Key FAQs: Can I buy Anthropic stock now? What is Anthropic's ticker and exchange? What was the Anthropic IPO price? How much did Anthropic raise in its IPO? When does the Anthropic IPO lock-up end? What are the risks of investing in Anthropic stock?
 
 ---
 
@@ -1165,12 +1166,13 @@ Key FAQs: What is the deadline for 2026 tax moves? How much can I contribute to 
 
 ---
 
+### How to Buy Anthropic Stock on Robinhood (ANT)
 URL: https://topmoneyapps.com/how-to-buy-anthropic-stock-on-robinhood.html
-Title: How to Buy Anthropic Stock on Robinhood (ANT): IPO Access Steps, Price & Date | TopMoneyApps
+Title: How to Buy Anthropic Stock on Robinhood (ANT): Steps and IPO Facts | TopMoneyApps
 Author: Mike Van Kempen
-Updated: November 10, 2026
-Summary: Anthropic stock (Nasdaq: ANT) is not trading yet. Proposed IPO price range $70-$78 per share (amended S-1, Nov 10, 2026); pricing reported for Nov 18 and trading Nov 19, 2026 (CNBC, not confirmed); up to 20% of 825 million shares reserved for retail. Robinhood is among brokerages named in the prospectus. Two routes on Robinhood: request shares at the IPO price via IPO Access (search > IPO filter > I'm interested > Request shares; conditional offer to buy; random allocation, not guaranteed; selling within 30 days can pause IPO Access for 60 days; retirement, joint, custodial and managed accounts not eligible), or buy ANT after it lists, ideally with a limit order.
-Key FAQs: Can I buy Anthropic stock on Robinhood? What is the Anthropic ticker? When does Anthropic start trading? How much will it cost? How do I request IPO shares on Robinhood? Are shares guaranteed? Can I sell right away? Can I buy it in a Robinhood IRA?
+Updated: November 29, 2026
+Summary: Anthropic stock (Nasdaq: ANT) has traded since Nov 19, 2026 after pricing at $83 per share on Nov 18 (range was $70-$78). It can now be bought on Robinhood like any listed stock, ideally with a limit order; IPO Access requests ended when trading began. Day one: open $111.50, close $97.17. Fox Business reported up to 20% of IPO shares went to U.S. retail via Robinhood, Fidelity, Schwab, SoFi and E*TRADE. Robinhood treats selling IPO Access shares within 30 days as flipping (can pause IPO Access for 60 days).
+Key FAQs: Can I buy Anthropic stock on Robinhood? What is the Anthropic stock ticker? When did Anthropic stock start trading? What was the Anthropic IPO price? Can I still get Anthropic shares at the IPO price through IPO Access? Can I sell Anthropic IPO shares right away on Robinhood? Can I buy Anthropic stock in a Robinhood IRA?
 
 ---
 
