@@ -102,5 +102,5 @@ Format: `| scheduled (America/Chicago) | cycle | file | Buffer post ID | first w
 | 2026-11-28 19:00 | 1 | best-free-budgeting-apps.html | 6b0b29ce6deb644351d1e11e | Still missing Mint? Empower offers automatic transaction tracking... |
 | 2026-11-28 20:00 | 1 | best-app-track-net-worth.html | 6b0b29ce6deb644351d1e151 | Empower, Monarch Money, Copilot, Kubera, YNAB, Tiller, Wealthfront: 7 apps... |
 | 2026-11-28 21:00 | 1 | monarch-money-review.html | 6b0b29cfc2c05b6cf496457e | Thinking about Monarch Money? This 2026 review covers... |
-| 2026-11-28 22:00 | 1 | unest-review.html | 6b0b29cf5d4376bde3d0c978 | UNest lets parents open a custodial (UTMA) investment account... |
+| 2026-11-28 22:00 | 1 | unest-review.html | 6b0b29cf5d4376bde3d0c978 | [fact] Did you know grandparents and other relatives can chip in... |
 | 2026-11-28 23:00 | 1 | kashkick-review.html | 6b0b29d05d4376bde3d0ca14 | KashKick pays cash for surveys, mobile games and offers... |

@@ -61,6 +61,26 @@ Mike's affiliate links.
 - Life-insurance posts state facts from the page only: no claims about what anyone
   should buy, no prices or quotes not on the page, no fear-based hooks.
 
+## Alternating link posts and no-link fact posts (from 2026-11-28)
+
+Every other post is a "fact post" with no link, to improve reach on X.
+
+- Slots alternate: link post, fact post, link post, fact post... To find where to
+  resume, look at the last row in `social-log.md`: if its caption column starts with
+  `[fact]`, the next slot is a link post; otherwise the next slot is a fact post.
+- Monarch and life-insurance pool posts always keep their link. If a pool post lands
+  on what would have been a fact slot, it stays a link post and the alternation
+  continues from it (the following slot is a fact post).
+- A fact post uses the next article in `social-queue.txt` order, like a link post, and
+  moves the queue pointer the same way. Its facts follow every rule under "Writing
+  each post": only the article's Key Takeaways (or meta description and first
+  paragraph), with the source named where the page names one.
+- Fact post format: a curious, plain "did you know"-style fact in one to three short
+  sentences, then 1–2 hashtags. No URL, no domain name, no "link in bio", no call to
+  action to visit the site. At most 280 characters. Never use Acorns pages.
+- Log fact posts like any other row (cycle number as usual) and start the caption
+  column with `[fact]`, e.g. `[fact] Only two steps of Form W-4 are required...`.
+
 ## Writing each post
 
 - Facts come only from the article's own Key Takeaways (or, if it has none, its
