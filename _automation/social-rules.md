@@ -131,3 +131,40 @@ Buffer channel "top.money.apps", service Threads, channel ID `6b0b92ba8541f09ecb
 - Buffer's plan caps scheduled posts (limit 10). If Buffer refuses a Threads post
   because of the cap, schedule the X posts first, then as many Threads twins as fit
   (soonest first), and report the shortfall in the summary.
+
+## Pinterest (topmoneyapps), added 2026-11-28
+
+Buffer channel "topmoneyapps", service Pinterest, channel ID `6b0b93438541f09ecbddb15e`,
+board "Financial Tools" (`boardServiceId` `703265366752396131`; use a better-fitting
+board if Mike adds more and `get_channel` lists them).
+
+- Cadence: 4 pins a day at 9:00 AM, 12:00 PM, 4:00 PM and 8:00 PM America/Chicago
+  (`customScheduled`). Each refill run keeps pins scheduled through the end of the
+  next calendar day (at most 8 Pinterest posts scheduled). Pinterest slots are
+  separate from the X/Threads hourly slots.
+- Daily mix: the 9:00 AM pin goes to the next life-insurance pool page and the
+  12:00 PM pin to the next Monarch pool page (same pools and order as above, with
+  their own rotation in the Pinterest log). 4:00 PM and 8:00 PM pins take articles
+  in `social-queue.txt` order with their own pointer (last numbered row in the
+  Pinterest log), wrapping and increasing the cycle number like X.
+- Every pin links to the article (no fact-only pins on Pinterest):
+  `metadata.pinterest.url` = `https://topmoneyapps.com/<file>?utm_source=pinterest&utm_medium=social&utm_campaign=article_cycle`.
+- Image: run
+  `python3 _automation/make_pin.py <slug> "<label>" "<short title>" "<one fact>"`.
+  The fact is one Key Takeaway (or a fact from the meta description / first
+  paragraph when there are none), shortened only by cutting words, never changing a
+  number. The title is a plain, short version of the article's title. The script
+  writes `pins/<slug>-<n>.png`; open it and check it before using it. Use a
+  different takeaway than that page's earlier pins.
+- Publish images before creating pins: commit the new `pins/*.png`, push to `main`,
+  then wait until `https://topmoneyapps.com/pins/<file>.png` returns HTTP 200
+  (GitHub Pages takes a few minutes) before calling `create_post` with
+  `assets: [{image: {url, metadata: {altText}}}]`. Alt text describes the image text.
+- Pin `metadata.pinterest.title`: under 100 characters, search-style
+  (e.g. "2026 Tax Brackets: Rates and Income Ranges"). Post text (the pin
+  description): 2–3 plain sentences, under 500 characters, built only from the
+  page's Key Takeaways, with natural keywords and no hashtags.
+- All "Writing each post" fact rules and the "Never post" list apply. Never use
+  "we tested" or similar claims from older pages.
+- Log pins in `_automation/social-log-pinterest.md` (same columns as `social-log.md`,
+  cycle `pool:life`, `pool:monarch` or a number).
