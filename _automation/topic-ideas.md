@@ -135,9 +135,9 @@ described neutrally from its own site: no score or rank, it is not in scores.jso
 - [x] dividend-tax-rates-2026 — Qualified vs. Ordinary Dividends: 2026 Tax Rates — explainer — investing-guides (check capital-gains-tax-rates-2026.html first)
 - [x] gift-tax-limit-2026 — Gift Tax Annual Exclusion for 2026 — explainer — money-guides (planning) (check year-end-tax-moves-2026.html first)
 - [x] estate-tax-exemption-2026 — Federal Estate Tax Exemption for 2026 — explainer — money-guides (planning)
-- [ ] earned-income-tax-credit-2026 — Earned Income Tax Credit (EITC) 2026: Amounts and Limits — explainer — money-guides (taxes)
-- [ ] child-tax-credit-2026 — Child Tax Credit 2026: Amount and Who Qualifies — explainer — money-guides (taxes)
-- [ ] how-to-check-your-credit-report — How to Check Your Credit Report for Free — how-to — money-guides (credit) (check how-to-dispute-a-credit-report-error.html first)
+- [x] earned-income-tax-credit-2026 — Earned Income Tax Credit (EITC) 2026: Amounts and Limits — explainer — money-guides (taxes)
+- [x] child-tax-credit-2026 — Child Tax Credit 2026: Amount and Who Qualifies — explainer — money-guides (taxes)
+- [x] how-to-check-your-credit-report — How to Check Your Credit Report for Free — how-to — money-guides (credit) (check how-to-dispute-a-credit-report-error.html first)
 - [ ] average-new-car-price-2026 — Average New Car Price in 2026 — stats — stats
 - [ ] personal-saving-rate — U.S. Personal Saving Rate by Year — stats — stats
 - [ ] average-hourly-wage-2026 — Average Hourly Wage in the U.S. — stats — stats
@@ -159,8 +159,8 @@ described neutrally from its own site: no score or rank, it is not in scores.jso
 - [ ] mortgage-closing-costs — What Are Closing Costs on a Mortgage? — explainer — money-guides (housing)
 - [ ] mortgage-escrow-account — How a Mortgage Escrow Account Works — explainer — money-guides (housing)
 - [ ] fha-vs-conventional-loan — FHA vs. Conventional Loan — explainer — money-guides (housing) (check overlap with what-is-pmi.html FHA MIP section)
-- [ ] earned-income-tax-credit-2026 — Earned Income Tax Credit (EITC) for 2026 — explainer — money-guides (taxes)
-- [ ] child-tax-credit-2026 — Child Tax Credit for 2026: Amount and Rules — explainer — money-guides (taxes)
+- [x] earned-income-tax-credit-2026 — Earned Income Tax Credit (EITC) for 2026 — explainer — money-guides (taxes) (duplicate of line above; published 2026-11-29)
+- [x] child-tax-credit-2026 — Child Tax Credit for 2026: Amount and Rules — explainer — money-guides (taxes) (duplicate of line above; published 2026-11-29)
 - [ ] savers-credit — The Saver's Credit: Who Qualifies and How Much — explainer — money-guides (taxes)
 - [ ] how-to-read-a-pay-stub — How to Read Your Pay Stub — how-to — money-guides (taxes)
 - [x] what-is-a-bond — What Is a Bond? How Bonds Pay and Their Risks — explainer — investing-guides (getting started) (duplicate of line above; published 2026-11-29)

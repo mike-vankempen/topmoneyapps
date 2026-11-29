@@ -1946,3 +1946,36 @@ Updated: November 2026
 Summary: How the 2026 federal estate tax works: the $15,000,000 basic exclusion and its history, Public Law 119-21, the 40% top rate, the gross estate and deductions, portability for married couples, Form 706 filing rules and deadlines, and 2026 state estate and inheritance taxes.
 Key facts: Basic exclusion $15,000,000 for 2026 deaths (2025 $13,990,000; 2024 $13,610,000; 2023 $12,920,000; 2018 $11,180,000) (IRS IR-2025-103, estate tax FAQs). P.L. 119-21 (July 4, 2025) made it permanent and indexed for inflation (CRS IF12846), indexing from 2027 (Tax Foundation); married couples $30 million with portability (Morgan Lewis). Table A tops out at 40% over $1,000,000; 2026 basic credit $5,945,800 (Form 706 instructions). Example (TopMoneyApps math): $16M taxable estate -> about $400,000 tax. Form 706 required if gross estate plus adjusted taxable gifts exceeds $15,000,000; due 9 months after death; Form 4768 gives 6-month extension to file. Portability (DSUE) needs a timely Form 706; Rev. Proc. 2022-32 allows up to 5 years if no filing requirement. 2019: 2,129 taxable estates, 0.07% of deaths (CRS). 12 states + DC have estate taxes, 5 inheritance taxes, Maryland both (Tax Foundation, Oct 2026); Oregon $1M, Massachusetts $2M, Connecticut $15M exemptions.
 Key FAQs: What is the federal estate tax exemption for 2026? What is the estate tax rate? Will the estate tax exemption go down after 2026? When is the estate tax return due? Which states have an estate tax in 2026?
+
+---
+
+### Earned Income Tax Credit 2026: Amounts and Income Limits
+URL: https://topmoneyapps.com/earned-income-tax-credit-2026.html
+Title: Earned Income Tax Credit 2026: Amounts and Income Limits | TopMoneyApps
+Author: Mike Van Kempen
+Updated: November 2026
+Summary: How the federal EITC works for tax year 2026 (returns filed in 2027): maximum credits by number of children, income limits by filing status, the investment income limit, basic eligibility, earned income, the rules for workers without children, qualifying child tests, refund timing and how to claim.
+Key facts: 2026 maximum EITC $664 (no children), $4,427 (one), $7,316 (two), $8,231 (three or more); 2025 $649/$4,328/$7,152/$8,046 (IRS EITC tables, Nov 16, 2026; IR-2025-103). 2026 income limits single/HOH/MFS/surviving spouse $19,540/$51,593/$58,629/$62,974; married filing jointly $26,820/$58,863/$65,899/$70,244. Investment income $12,200 or less (2025: $11,950). Valid SSN by return due date; U.S. citizen or resident alien all year; no Form 2555. No-child claimants must be at least 25 and under 65 and live in the U.S. more than half the year. Qualifying child: relationship, age (under 19, under 24 full-time student, or any age if permanently and totally disabled), residency more than half the year, joint return tests, valid SSN. From tax year 2026 some claimants may need Schedule 3-A. EITC/ACTC refunds cannot be issued before mid-February; improper claims can bring a 2-year (reckless) or 10-year (fraud) ban (Taxpayer Advocate Service).
+Key FAQs: How much is the Earned Income Tax Credit for 2026? What is the income limit for the EITC in 2026? Can I get the EITC without children? What is the EITC investment income limit for 2026? Why is my refund late if I claim the EITC?
+
+---
+
+### Child Tax Credit 2026: Amount, Income Limits and Rules
+URL: https://topmoneyapps.com/child-tax-credit-2026.html
+Title: Child Tax Credit 2026: Amount, Income Limits and Rules | TopMoneyApps
+Author: Mike Van Kempen
+Updated: November 2026
+Summary: How the federal child tax credit works for tax year 2026: the amount per child, the refundable additional child tax credit, income thresholds, qualifying child rules, the Social Security number requirement that began in 2025, the $500 credit for other dependents and Schedule 8812.
+Key facts: Up to $2,200 per qualifying child under 17 for 2025 and 2026, up from $2,000 (IRS CTC page Nov 18, 2026; Kiplinger). Up to $1,700 per child refundable as the ACTC; generally needs $2,500+ earned income (15% of earned income over $2,500 in the Schedule 8812 worksheet); 3+ children may qualify with less. Full credit if income not more than $200,000 ($400,000 joint); partial credit above. Since tax year 2025 the taxpayer needs a valid SSN; on a joint return only one spouse needs one (other needs SSN or ITIN); each child needs a valid SSN. Credit for other dependents up to $500, dependents may have SSN, ITIN or ATIN, begins to decrease above $200,000/$400,000 AGI. Claimed on Form 1040 with Schedule 8812; ACTC refunds not issued before mid-February.
+Key FAQs: How much is the child tax credit for 2026? What is the income limit for the child tax credit? Do parents need a Social Security number to claim the child tax credit? Can I get the child tax credit if I owe no tax? What if my child is 17 or older?
+
+---
+
+### How to Check Your Credit Report for Free (Every Week)
+URL: https://topmoneyapps.com/how-to-check-your-credit-report.html
+Title: How to Check Your Credit Report for Free | TopMoneyApps
+Author: Mike Van Kempen
+Updated: November 2026
+Summary: How to get your free credit reports from Equifax, Experian and TransUnion through AnnualCreditReport.com online, by phone or by mail, what you need to verify your identity, what to check, how long negative information stays, other free reports under federal law and how to avoid imposter sites.
+Key facts: Free weekly reports from each of the three bureaus made permanent (FTC; alert dated Oct 2023); FCRA guarantees one free report from each every 12 months. AnnualCreditReport.com is the only authorized site; phone 1-877-322-8228; mail to Annual Credit Report Request Service, P.O. Box 105281, Atlanta, GA 30348-5281; online immediate, phone/mail within 15 days. Need name, address, SSN, date of birth, previous address if moved within two years. Checking your own report has no effect on your score (CFPB). Most negative information 7 years, bankruptcies up to 10 years, lawsuits/judgments 7 years or statute of limitations if longer (CFPB, Sep 2026). Extra free reports after adverse action (ask within 60 days), if unemployed and job hunting within 60 days, on public assistance, fraud/identity theft or fraud alert (FTC); otherwise bureaus can charge no more than $16 (CFPB). myEquifax: six free Equifax reports a year (Equifax).
+Key FAQs: How often can I check my credit report for free? What is the official site for free credit reports? Does checking my own credit report lower my score? What do I need to request my credit report? How long do late payments stay on a credit report?
