@@ -2061,3 +2061,30 @@ Author: Mike Van Kempen
 Updated: November 2026
 Summary: Vanguard has a TopMoneyApps score of 4.35/5 and Betterment 4.13/5. Vanguard Digital Advisor charges a 0.20% gross advisory fee for index portfolios (0.25% active/index), with an estimated net cost of about $15-$16 a year per $10,000 in an all-index portfolio, no advisory fee for the first 90 days, and a $100 minimum. Betterment charges $5 a month, or 0.25% a year with $24,000+ or $200+ monthly recurring deposits; Premium costs 0.65% with a $100,000 minimum and CFP access. Betterment has no minimum balance ($10 per ACH deposit). Both offer tax-loss harvesting in taxable accounts. Vanguard rebalances at more than 5% drift; Betterment generally at 3%. Betterment Cash Reserve: 3.50% APY as of Sept. 21, 2026 plus a promotional 0.75% boost through April 16, 2027. SEC fined Betterment $9 million in April 2023 over tax-loss harvesting disclosures; Vanguard agreed to pay $106.41 million in January 2025 over target-date fund disclosures. App Store (Nov. 2026): Vanguard 4.6, Betterment 4.8.
 Key FAQs: Is Vanguard Digital Advisor cheaper than Betterment? What is the minimum for Vanguard Digital Advisor and Betterment? Does Vanguard Digital Advisor do tax-loss harvesting? Can you talk to a financial advisor at Betterment or Vanguard? Which accounts can you open at Betterment and Vanguard Digital Advisor?
+
+### How Personal Loans Work: Rates, Fees and Terms
+URL: https://topmoneyapps.com/personal-loan-explained.html
+Title: How Personal Loans Work: Rates, Fees and Terms | TopMoneyApps
+Author: Mike Van Kempen
+Updated: November 2026
+Summary: Explainer on personal installment loans: fixed payments, secured vs. unsecured, APR vs. interest rate, origination and other fees, sample lender terms, prequalification vs. hard inquiry, cost examples and payday-loan comparison.
+Key facts: Average 24-month personal loan rate at commercial banks 11.90% in Q3 2026 (preliminary), up from 11.14% in Q3 2025 (Fed G.19, Nov 6, 2026); annual averages 9.38% (2021) to 12.27% (2024) and 11.50% (2025). APR = interest rate plus lender fees including origination charges (CFPB). Origination fees usually 1%-10%, some up to 12% (Discover, Jul 2026). Lender sites (Nov 2026): SoFi 6.49%-35.49% to 13.30%-35.49% APR, 2-7 years; Upgrade 7.74%-35.99% APR, 1.85%-9.99% origination fee, $1,000-$50,000, 24-84 months; Discover $2,500-$40,000, no fees. $10,000 at 11.90%: $470/month over 24 months (~$1,286 interest) or $222 over 60 months (~$3,316). Unsecured personal loan balances $293.4B in Q3 2026, up 9.0%; 28.0M borrowers (TransUnion). Typical payday loan APR almost 400% (CFPB).
+Key FAQs: What is a personal loan? What is the average personal loan interest rate right now? What is an origination fee on a personal loan? Does checking personal loan rates hurt my credit? Is a personal loan better than a payday loan?
+
+### Buy Now, Pay Later: How It Works and the Risks
+URL: https://topmoneyapps.com/buy-now-pay-later-explained.html
+Title: Buy Now, Pay Later: How It Works and the Risks | TopMoneyApps
+Author: Mike Van Kempen
+Updated: November 2026
+Summary: Explainer on BNPL: pay-in-4 vs. monthly plans, provider APRs and late fees (Affirm, PayPal, Klarna, Afterpay), credit checks and reporting, FICO BNPL scores, usage statistics, risks and regulation.
+Key facts: 16% of adults used BNPL in the prior 12 months (10% in 2021); 26% of users paid late, 40% with income under $25,000 (Federal Reserve SHED, May 2026). Affirm and PayPal pay in 4 interest-free; monthly plans up to 36% (Affirm) and 35.99% (PayPal, Klarna). Afterpay late fee up to $8 per installment, Klarna up to $7, both capped at 25% of order; Affirm and PayPal no late fees. 63% of borrowers had multiple simultaneous loans (CFPB, Jan 2025); 4.1% of BNPL loans charged a late fee in 2023 (CFPB, Dec 2025). Affirm reports pay-over-time loans to Experian from Apr 1, 2025; Afterpay does not report in the U.S. CFPB withdrew its 2024 BNPL interpretive rule May 12, 2025. Adobe forecasts $21.3B online BNPL spending Nov 1-Dec 31, 2026.
+Key FAQs: How does buy now, pay later work? Does buy now, pay later charge interest? Does buy now, pay later affect your credit score? What happens if you miss a BNPL payment? Can I return an item I bought with buy now, pay later?
+
+### How Credit Card Grace Periods Work (and How to Keep Yours)
+URL: https://topmoneyapps.com/credit-card-grace-period.html
+Title: How Credit Card Grace Periods Work (and How to Keep Yours) | TopMoneyApps
+Author: Mike Van Kempen
+Updated: November 2026
+Summary: Explainer on credit card grace periods: definition, federal timing rules, losing and regaining a grace period, cash advances and balance transfers, residual interest and late payments.
+Key facts: Grace period = time between end of billing cycle and payment due date; issuers not required to offer one (CFPB). Statements must be mailed or delivered at least 21 days before the due date; due date same day each month; cutoff no earlier than 5 p.m. (Regulation Z). Paying in full some months but not others may cost the grace period for that month and the next (CFPB). Chase may reinstate after two consecutive billing cycles paid in full. Cash advances and balance transfers generally have no grace period. 12 CFR 1026.54 bars interest based on earlier billing cycles. Late payments reported once 30+ days late; can stay up to 7 years (Experian). Average APR on accounts assessed interest 22.36% in Q3 2026 (Fed G.19).
+Key FAQs: What is a credit card grace period? Are credit card companies required to give a grace period? How do I get my grace period back? Do cash advances have a grace period? Why was I charged interest after paying my balance in full?

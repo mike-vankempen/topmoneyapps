@@ -150,9 +150,9 @@ described neutrally from its own site: no score or rank, it is not in scores.jso
 
 ## Added 2026-11-28 (check overlap with existing pages before claiming)
 
-- [ ] personal-loan-explained — How Personal Loans Work: Rates, Fees and Terms — explainer — money-guides (credit)
-- [ ] buy-now-pay-later-explained — Buy Now, Pay Later: How It Works and the Risks — explainer — money-guides (credit)
-- [ ] credit-card-grace-period — How Credit Card Grace Periods Work — explainer — money-guides (credit)
+- [x] personal-loan-explained — How Personal Loans Work: Rates, Fees and Terms — explainer — money-guides (credit)
+- [x] buy-now-pay-later-explained — Buy Now, Pay Later: How It Works and the Risks — explainer — money-guides (credit)
+- [x] credit-card-grace-period — How Credit Card Grace Periods Work — explainer — money-guides (credit)
 - [ ] credit-card-minimum-payment — What Happens If You Only Pay the Minimum — explainer — money-guides (credit)
 - [ ] cash-out-refinance — Cash-Out Refinance Explained — explainer — money-guides (housing) (check overlap with heloc-vs-home-equity-loan.html alternatives section)
 - [ ] how-to-refinance-a-mortgage — How to Refinance a Mortgage, Step by Step — how-to — money-guides (housing)
