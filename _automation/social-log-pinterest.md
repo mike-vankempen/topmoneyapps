@@ -14,3 +14,7 @@ Format: `| scheduled (America/Chicago) | cycle | file | Buffer post ID | first w
 | 2026-11-30 12:00 | pool:monarch | best-budgeting-apps.html | 6b0c0b5f7efd61abd32f9211 | The 7 best budgeting apps of 2026, ranked by the TopMoneyApps published score... |
 | 2026-11-30 16:00 | 1 | capital-gains-tax-rates-2026.html | 6b0c0b60b0c89c1e6022fb8b | For 2026, long-term capital gains are taxed at 0%, 15% or 20%... |
 | 2026-11-30 20:00 | 1 | social-security-cola-2027.html | 6b0c0b607efd61abd32f924c | The Social Security cost-of-living adjustment (COLA) for 2027 is 3.6%... |
+| 2026-12-01 09:00 | pool:life | trust-and-will-review.html | 6b0d5d836192a8b7461dd392 | A will is a legal document that specifies how your assets are distributed after you die... |
+| 2026-12-01 12:00 | pool:monarch | best-budgeting-app-couples.html | 6b0d5d845eb6485c3ebff721 | Budgeting apps for couples in 2026, compared on shared finances, split expenses and joint goals... |
+| 2026-12-01 16:00 | 1 | required-minimum-distributions-2026.html | 6b0d5d86a16467d3bf98e4c7 | Your first required minimum distribution can be delayed until April 1 of the year after... |
+| 2026-12-01 20:00 | 1 | tax-filing-deadline-2027.html | 6b0d5d87542cb601e71c9830 | The IRS says the tax deadline for 2026 tax returns is April 15, 2027, a Thursday... |

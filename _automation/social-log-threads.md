@@ -41,3 +41,11 @@ Format: `| scheduled (America/Chicago) | cycle | file | Buffer post ID | first w
 | 2026-11-30 05:00 | 1 | rocket-money-vs-monarch-money.html | 6b0cec64f3fb62025692aa0f | Rocket Money or Monarch? Rocket Money is free to use, and Premium is pay-what-you-choose... (Monarch page, kept link on fact slot) |
 | 2026-11-30 06:00 | 1 | best-investing-app-beginners.html | 6b0cec653e3c74012211053a | [fact] Starting to invest doesn't take much money anymore. Fidelity has no commissions... |
 | 2026-11-30 07:00 | 1 | robinhood-review.html | 6b0cec65f3fb62025692aa4b | Robinhood Gold costs $5 a month and adds professional research from Morningstar... |
+| 2026-11-30 08:00 | 1 | coinbase-vs-crypto-com.html | 6b0d5cb4a16467d3bf989276 | [fact] Same $4.99 a month, very different limits. Crypto.com Level Up Plus covers zero trading fees... |
+| 2026-11-30 09:00 | pool:life | trust-and-will-review.html | 6b0d5cb4542cb601e71c3953 | A will spells out how your assets are distributed after you die. But it has to go through probate... |
+| 2026-11-30 10:00 | 1 | fundrise-vs-realtymogul.html | 6b0d5cb55eb6485c3ebf9915 | [fact] Real estate investing minimums vary a lot. Fundrise lets you start with $10... |
+| 2026-11-30 11:00 | 1 | betterment-vs-vanguard.html | 6b0d5cb5d37dfcbb4a1bfe84 | Robo-advisor fees, side by side: Vanguard Digital Advisor charges a gross advisory fee of 0.20%... |
+| 2026-11-30 12:00 | 1 | personal-loan-explained.html | 6b0d5cb6d37dfcbb4a1bff02 | [fact] Did you know the average rate on 24-month personal loans at commercial banks was 11.90%... |
+| 2026-11-30 13:00 | 1 | buy-now-pay-later-explained.html | 6b0d5cb65eb6485c3ebf99d7 | 16% of U.S. adults used buy now, pay later in the prior 12 months, up from 10% in 2021... |
+| 2026-11-30 14:00 | 1 | credit-card-grace-period.html | 6b0d5cb7d37dfcbb4a1bffda | [fact] Credit card companies aren't required to offer a grace period at all, per the CFPB... |
+| 2026-11-30 15:00 | 1 | betterment-review.html | 6b0d5cb7542cb601e71c3b02 | Betterment pioneered robo-advising in 2010. Its managed portfolios include automatic rebalancing... |

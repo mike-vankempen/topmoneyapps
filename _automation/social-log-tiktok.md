@@ -21,3 +21,4 @@ Format: `| scheduled (America/Chicago) | cycle | file | Buffer post ID | hook |`
 | 2026-11-30 15:00 | 1 | average-wedding-cost-2026.html | 6b0cec7fccd886702856e5ad | The average 2025 wedding cost $34,200?! (video average-wedding-cost-2026-1.mp4) |
 | — | skip | roth-ira-vs-traditional-ira.html | — | explainer; figures are contribution limits, not a striking cost |
 | 2026-11-30 16:00 | 1 | life-insurance-statistics-2026.html | 6b0cec7f3e3c740122110d01 | Life insurers paid $89 billion to beneficiaries in 2024?! (video life-insurance-statistics-2026-1.mp4) |
+| 2026-11-30 17:00 | 1 | average-retirement-age-2026.html | 6b0d5cb8a16467d3bf989496 | 46% of retirees retired earlier than planned in 2026?! (video average-retirement-age-2026-1.mp4) |
