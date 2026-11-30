@@ -49,3 +49,11 @@ Format: `| scheduled (America/Chicago) | cycle | file | Buffer post ID | first w
 | 2026-11-30 13:00 | 1 | buy-now-pay-later-explained.html | 6b0d5cb65eb6485c3ebf99d7 | 16% of U.S. adults used buy now, pay later in the prior 12 months, up from 10% in 2021... |
 | 2026-11-30 14:00 | 1 | credit-card-grace-period.html | 6b0d5cb7d37dfcbb4a1bffda | [fact] Credit card companies aren't required to offer a grace period at all, per the CFPB... |
 | 2026-11-30 15:00 | 1 | betterment-review.html | 6b0d5cb7542cb601e71c3b02 | Betterment pioneered robo-advising in 2010. Its managed portfolios include automatic rebalancing... |
+| 2026-11-30 16:00 | 1 | credit-card-minimum-payment.html | 6b0dcd14970c736ddb66561b | [fact] Your credit card statement has to show how long payoff would take if you only make the minimum... |
+| 2026-11-30 17:00 | 1 | cash-out-refinance.html | 6b0dcd15ed103c1fdac83500 | A cash-out refinance replaces your mortgage with a bigger one, and you take the difference in cash... |
+| 2026-11-30 18:00 | 1 | how-to-refinance-a-mortgage.html | 6b0dcd15c6757e84a190e700 | [fact] Shopping several lenders for a mortgage refinance? The CFPB says multiple credit checks... |
+| 2026-11-30 19:00 | 1 | sofi-vs-chime-vs-ally.html | 6b0dcd16e290f6bb35c78627 | SoFi, Chime and Ally suit different people. SoFi is a full-service bank... |
+| 2026-11-30 20:00 | 1 | best-budgeting-app-couples.html | 6b0dcd16e290f6bb35c78688 | Budgeting as a couple? YNAB's zero-based method builds in regular money conversations... (Monarch page, kept link on fact slot) |
+| 2026-11-30 21:00 | 1 | best-app-self-employed.html | 6b0dcd17ed103c1fdac835e2 | [fact] Freelancing puts three money jobs on you: tracking income that changes month to month... |
+| 2026-11-30 22:00 | 1 | best-investing-app-roth-ira.html | 6b0dcd1758b96e9995501af9 | Opening a Roth IRA? Fidelity has no account minimum, and its FZROX index fund has a 0% expense ratio... |
+| 2026-11-30 23:00 | 1 | average-net-worth-by-age.html | 6b0dcd18ed103c1fdac8365b | [fact] Median net worth by age, from the Federal Reserve's 2022 Survey of Consumer Finances... |

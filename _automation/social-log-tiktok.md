@@ -22,5 +22,8 @@ Format: `| scheduled (America/Chicago) | cycle | file | Buffer post ID | hook |`
 | — | skip | roth-ira-vs-traditional-ira.html | — | explainer; figures are contribution limits, not a striking cost |
 | 2026-12-04 19:00 | 1 | life-insurance-statistics-2026.html | 6b0cec7f3e3c740122110d01 | Life insurers paid $89 billion to beneficiaries in 2024?! (video life-insurance-statistics-2026-1.mp4) |
 | 2026-12-05 19:00 | 1 | average-retirement-age-2026.html | 6b0d5cb8a16467d3bf989496 | 46% of retirees retired earlier than planned in 2026?! (video average-retirement-age-2026-1.mp4) |
+| 2026-12-06 19:00 | 1 | social-security-full-retirement-age.html | 6b0dccf8e290f6bb35c77760 | Born 1960+? Claiming at 62 cuts your benefit 30%?! (video social-security-full-retirement-age-1.mp4) |
+| — | skip | is-life-insurance-taxable.html | — | tax-rule explainer; figures are thresholds ($50,000, $15M), not a striking cost |
+| 2026-12-07 19:00 | 1 | how-to-save-for-a-house.html | 6b0dccf9970c736ddb664ad9 | 20% down on the median home: $83,340?! (video how-to-save-for-a-house-1.mp4) |
 
 (2026-11-30: cadence changed to one video a day at 7:00 PM CT; the five posts above dated Dec 1–5 were moved from Nov 30 1–5 PM.)
