@@ -10,3 +10,14 @@ Format: `| scheduled (America/Chicago) | cycle | file | Buffer post ID | hook |`
 | 2026-11-29 21:00 | sample | average-new-car-price-2026.html | 6b0cdeb8f3fb6202568caca0 | The average new car payment is now $765 a month?! (video average-new-car-price-2026-1.mp4) |
 | 2026-11-29 22:00 | sample | average-subscription-spending-2026.html | 6b0cdeb929c771e720fd03ad | We're spending $219 a month on subscriptions?! (video average-subscription-spending-2026-1.mp4) |
 | 2026-11-30 08:00 | sample | personal-saving-rate.html | 6b0cdebaccd8867028512321 | We used to save 10%+ of our income. Now it's 4.1% (video personal-saving-rate-1.mp4) |
+| 2026-11-30 09:00 | 1 | tax-brackets-2026.html | 6b0cec7bfdca5b48942bf830 | The 37% tax rate starts at $640,600 for singles (video tax-brackets-2026-1.mp4) |
+| 2026-11-30 10:00 | 1 | standard-deduction-2026.html | 6b0cec7cccd886702856e542 | The 2026 standard deduction is $16,100 for singles (video standard-deduction-2026-1.mp4) |
+| 2026-11-30 11:00 | 1 | capital-gains-tax-rates-2026.html | 6b0cec7c29c771e72002e60f | 0% long-term gains tax up to $49,450 (single)?! (video capital-gains-tax-rates-2026-1.mp4) |
+| 2026-11-30 12:00 | 1 | social-security-cola-2027.html | 6b0cec7d29c771e72002e648 | Social Security checks get a 3.6% raise in 2027 (video social-security-cola-2027-1.mp4) |
+| 2026-11-30 13:00 | 1 | required-minimum-distributions-2026.html | 6b0cec7ef861a56d8750af82 | Miss an RMD and you owe a 25% excise tax?! (video required-minimum-distributions-2026-1.mp4) |
+| — | skip | tax-filing-deadline-2027.html | — | no striking dollar/percent figure (dates only) |
+| — | skip | how-to-file-taxes-for-free.html | — | income limit for 2026 returns not yet announced; no striking current figure |
+| 2026-11-30 14:00 | 1 | open-enrollment-checklist.html | 6b0cec7e3e3c740122110c45 | Workers paid $7,471 on average for family coverage?! (video open-enrollment-checklist-1.mp4) |
+| 2026-11-30 15:00 | 1 | average-wedding-cost-2026.html | 6b0cec7fccd886702856e5ad | The average 2025 wedding cost $34,200?! (video average-wedding-cost-2026-1.mp4) |
+| — | skip | roth-ira-vs-traditional-ira.html | — | explainer; figures are contribution limits, not a striking cost |
+| 2026-11-30 16:00 | 1 | life-insurance-statistics-2026.html | 6b0cec7f3e3c740122110d01 | Life insurers paid $89 billion to beneficiaries in 2024?! (video life-insurance-statistics-2026-1.mp4) |

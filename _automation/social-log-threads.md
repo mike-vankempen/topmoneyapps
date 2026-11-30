@@ -33,3 +33,11 @@ Format: `| scheduled (America/Chicago) | cycle | file | Buffer post ID | first w
 | 2026-11-29 21:00 | 1 | sofi-vs-robinhood.html | 6b0c7b6f3e3c740122dc5149 | [fact] Comparing SoFi and Robinhood for investing? One gap worth knowing up front... |
 | 2026-11-29 22:00 | 1 | monarch-vs-empower.html | 6b0c7b707409e3e862a57cd0 | Is Monarch Money worth paying for? It can be if you value a polished interface... |
 | 2026-11-29 23:00 | 1 | best-finance-app-college-students.html | 6b0c7b70fdca5b4894f733a6 | [fact] Did you know students can get a lot of money tools for free? YNAB offers a full year free... |
+| 2026-11-30 00:00 | 1 | average-new-car-price-2026.html | 6b0cec62fdca5b48942bef56 | New cars just set a record. The Kelley Blue Book average transaction price... |
+| 2026-11-30 01:00 | 1 | personal-saving-rate.html | 6b0cec633e3c74012211048f | [fact] Did you know the U.S. personal saving rate hit a record 31.8% in April 2020?... |
+| 2026-11-30 02:00 | 1 | average-hourly-wage-2026.html | 6b0cec63f861a56d8750a49f | Average hourly earnings for U.S. private nonfarm employees were $38.00 in October 2026... |
+| 2026-11-30 03:00 | 1 | unemployment-rate-by-state-2026.html | 6b0cec6329c771e72002e05d | [fact] South Dakota had the lowest state unemployment rate in October 2026 at 2.0%... |
+| 2026-11-30 04:00 | 1 | webull-vs-fidelity.html | 6b0cec64f861a56d8750a4e3 | Trade options? Fidelity charges $0.65 per contract. Webull charges no commission... |
+| 2026-11-30 05:00 | 1 | rocket-money-vs-monarch-money.html | 6b0cec64f3fb62025692aa0f | Rocket Money or Monarch? Rocket Money is free to use, and Premium is pay-what-you-choose... (Monarch page, kept link on fact slot) |
+| 2026-11-30 06:00 | 1 | best-investing-app-beginners.html | 6b0cec653e3c74012211053a | [fact] Starting to invest doesn't take much money anymore. Fidelity has no commissions... |
+| 2026-11-30 07:00 | 1 | robinhood-review.html | 6b0cec65f3fb62025692aa4b | Robinhood Gold costs $5 a month and adds professional research from Morningstar... |
