@@ -2088,3 +2088,30 @@ Updated: November 2026
 Summary: Explainer on credit card grace periods: definition, federal timing rules, losing and regaining a grace period, cash advances and balance transfers, residual interest and late payments.
 Key facts: Grace period = time between end of billing cycle and payment due date; issuers not required to offer one (CFPB). Statements must be mailed or delivered at least 21 days before the due date; due date same day each month; cutoff no earlier than 5 p.m. (Regulation Z). Paying in full some months but not others may cost the grace period for that month and the next (CFPB). Chase may reinstate after two consecutive billing cycles paid in full. Cash advances and balance transfers generally have no grace period. 12 CFR 1026.54 bars interest based on earlier billing cycles. Late payments reported once 30+ days late; can stay up to 7 years (Experian). Average APR on accounts assessed interest 22.36% in Q3 2026 (Fed G.19).
 Key FAQs: What is a credit card grace period? Are credit card companies required to give a grace period? How do I get my grace period back? Do cash advances have a grace period? Why was I charged interest after paying my balance in full?
+
+### What Happens If You Only Pay the Minimum on a Credit Card
+URL: https://topmoneyapps.com/credit-card-minimum-payment.html
+Title: What Happens If You Only Pay the Minimum on a Credit Card | TopMoneyApps
+Author: Mike Van Kempen
+Updated: November 2026
+Summary: Explainer on paying only the credit card minimum: issuer formulas, federal repayment disclosures, payoff math, credit effects and paying less than the minimum.
+Key facts: Statements must show a Minimum Payment Warning, minimum-payment payoff time and total cost, and the 36-month payment, cost and savings (Reg Z 1026.7(b)(12)). Chase minimum: larger of $40 or 1% of new balance plus interest and late fees, plus past due. Discover: greater of $35, 2% of new balance, or $20 plus interest and late fees. $5,000 at 22.36% APR: 1%+interest minimum takes ~184 months and ~$7,596 interest; Discover-style ~235 months and ~$11,361; $191.88/month pays off in 36 months with ~$1,908 interest (TopMoneyApps math). Avg APR on accounts assessed interest 22.36% Q3 2026 (Fed G.19). Paying the minimum on time prevents late reporting; late payments reported at 30+ days past due (Experian). Penalty APR possible if minimum not received within 60 days of due date (Reg Z 1026.55). Credit card balances $1.29 trillion Q3 2026 (NY Fed).
+Key FAQs: Is it bad to only pay the minimum on a credit card? Does paying the minimum hurt your credit score? How is a credit card minimum payment calculated? What happens if I pay less than the minimum? What is the 36-month payment on my credit card statement?
+
+### Cash-Out Refinance Explained: How It Works, Limits and Risks
+URL: https://topmoneyapps.com/cash-out-refinance.html
+Title: Cash-Out Refinance Explained: How It Works, Limits and Risks | TopMoneyApps
+Author: Mike Van Kempen
+Updated: November 2026
+Summary: Explainer on cash-out refinancing: how it works, LTV limits, costs, risks, right to cancel, tax treatment and comparison with HELOCs and home equity loans.
+Key facts: Cash-out refi replaces your mortgage with a bigger one and pays the difference in cash (CFPB). Max LTV 80% for Fannie Mae 1-unit principal residence; 6 months on title; existing first mortgage at least 12 months old. FHA max LTV 80% of adjusted value (HUD ML 2019-11). VA requires Certificate of Eligibility and occupancy; funding fee may apply. Closing costs 3%-6% of loan principal (Freddie Mac). 30-year fixed average 7.21% on Nov 25, 2026 vs 6.23% a year earlier (Freddie Mac PMMS). Right to rescind until midnight of third business day after closing; same-lender refi exempt except new money (Reg Z 1026.23). IRS Pub 936: refinanced debt is acquisition debt only up to old balance unless used to buy, build or substantially improve; $750,000 limit made permanent by 2025 law.
+Key FAQs: How much cash can I get from a cash-out refinance? How much does a cash-out refinance cost? Is a cash-out refinance a good idea when rates are high? Is cash-out refinance money taxable? How soon can I do a cash-out refinance?
+
+### How to Refinance a Mortgage, Step by Step
+URL: https://topmoneyapps.com/how-to-refinance-a-mortgage.html
+Title: How to Refinance a Mortgage, Step by Step | TopMoneyApps
+Author: Mike Van Kempen
+Updated: November 2026
+Summary: Step-by-step guide to refinancing a mortgage: goals, break-even math, credit, Loan Estimates, rate locks, appraisal, Closing Disclosure, right to cancel and streamline options.
+Key facts: Refinance closing costs 3%-6% of loan principal (Freddie Mac). Break-even = closing costs / monthly savings; $300,000 at 8.00% to 7.21% saves ~$163/month, break-even ~55 months at 3% costs (TopMoneyApps math). Mortgage credit checks within 45 days count as one inquiry (CFPB). Loan Estimate within 3 business days of application; Closing Disclosure at least 3 business days before closing (CFPB). Rate locks typically 30, 45 or 60 days (CFPB). Free appraisal copy no later than 3 days before closing (CFPB). Right to cancel until midnight of third business day after closing; same-lender refi exempt except new money (Reg Z 1026.23). Fannie Mae minimum 620 for manually underwritten fixed-rate loans; none set for DU. FHA Streamline: net tangible benefit, 210 days and 6 payments, no appraisal. VA IRRRL funding fee 0.5%. Freddie Mac 30-year 7.21%, 15-year 6.54% on Nov 25, 2026.
+Key FAQs: How much does it cost to refinance a mortgage? How do I know if refinancing is worth it? Does shopping for a refinance hurt my credit? Can I cancel a refinance after closing? What is a streamline refinance?
