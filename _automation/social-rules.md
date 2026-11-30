@@ -1,4 +1,4 @@
-# Social posting rules (Threads hourly, Pinterest 4 pins a day, TikTok hourly 8 AM–10 PM)
+# Social posting rules (Threads hourly, Pinterest 4 pins a day, TikTok once a day)
 
 **X is stopped (2026-11-29).** Mike disconnected the X channel in Buffer to free the
 slot for TikTok. Never schedule anything on X and never call Buffer with the old X
@@ -176,10 +176,11 @@ Buffer channel "topmoneyapps", service TikTok, channel ID `6b0cdba58541f09ecbeeb
 Goal: grow followers. Short "screen recording" videos of one striking stat, with a
 reaction hook, an original lo-fi beat and a "Follow for daily money facts" banner.
 
-- Cadence: one video an hour from 8:00 AM to 10:00 PM America/Chicago (15 a day),
-  `customScheduled`, `schedulingType: automatic`. Fill up to Buffer's cap of 10
-  scheduled TikTok posts, continuing from the latest scheduled slot (or the next
-  daytime full hour). Never schedule between 10:00 PM and 8:00 AM.
+- Cadence (changed 2026-11-30 at Mike's request; was hourly): ONE video a day at
+  7:00 PM America/Chicago, `customScheduled`, `schedulingType: automatic`. Keep
+  TikTok scheduled through the next 7 calendar days (at most 7 scheduled TikTok
+  posts), one per day, continuing from the latest scheduled day. Never schedule two
+  TikTok posts on the same calendar day (check `social-log-tiktok.md` for the day).
 - Topics: take articles in `social-queue.txt` order with TikTok's own pointer (last
   numbered row in `social-log-tiktok.md`), wrapping and increasing the cycle number.
   Use a page only if one of its Key Takeaways has a plain, striking number a general
