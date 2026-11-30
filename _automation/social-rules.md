@@ -1,4 +1,4 @@
-# Social posting rules (Threads hourly, Pinterest 4 pins a day)
+# Social posting rules (Threads hourly, Pinterest 4 pins a day, TikTok hourly 8 AM–10 PM)
 
 **X is stopped (2026-11-29).** Mike disconnected the X channel in Buffer to free the
 slot for TikTok. Never schedule anything on X and never call Buffer with the old X
@@ -169,3 +169,51 @@ board if Mike adds more and `get_channel` lists them).
   "we tested" or similar claims from older pages.
 - Log pins in `_automation/social-log-pinterest.md` (same columns as `social-log-threads.md`,
   cycle `pool:life`, `pool:monarch` or a number).
+
+## TikTok (@topmoneyapps), added 2026-11-29
+
+Buffer channel "topmoneyapps", service TikTok, channel ID `6b0cdba58541f09ecbeeb429`.
+Goal: grow followers. Short "screen recording" videos of one striking stat, with a
+reaction hook, an original lo-fi beat and a "Follow for daily money facts" banner.
+
+- Cadence: one video an hour from 8:00 AM to 10:00 PM America/Chicago (15 a day),
+  `customScheduled`, `schedulingType: automatic`. Fill up to Buffer's cap of 10
+  scheduled TikTok posts, continuing from the latest scheduled slot (or the next
+  daytime full hour). Never schedule between 10:00 PM and 8:00 AM.
+- Topics: take articles in `social-queue.txt` order with TikTok's own pointer (last
+  numbered row in `social-log-tiktok.md`), wrapping and increasing the cycle number.
+  Use a page only if one of its Key Takeaways has a plain, striking number a general
+  audience would react to (prices, bills, wages, saving, debt, spending, taxes owed).
+  Otherwise log it as cycle `skip` with a reason and take the next one. No Acorns
+  pages, no app reviews/comparisons, no hubs or tools. The Monarch / life-insurance
+  daily mix does not apply to TikTok (links are not clickable there).
+- Hook (big text at the top): at most ~60 characters, casual reaction style is fine
+  ("...?!"), but it must be literally true from the takeaway: same number, same
+  period, same group. Never invert or derive a stat (e.g. "64% refuse" does not mean
+  "36% tip"), never round a number in a way that changes it, no advice, no
+  predictions, no claims that anyone tested anything. On a repeat cycle use a
+  different takeaway than that page's earlier videos.
+- Make the video:
+  `python3 _automation/make_tiktok.py <slug> "<text unique to that takeaway's line>" "<hook>" <out.mp4> <seed>`
+  Use a new seed for every video (e.g. the next row number in the TikTok log) so the
+  beat varies. Name files `<slug>-<n>.mp4`. Grab a frame at about 8.5 s
+  (`ffmpeg -ss 8.5 -i out.mp4 -frames:v 1 f.png`) and look at it: the highlighted line
+  must be the takeaway the hook is about, fully readable, with nothing covering it.
+- Hosting: videos do NOT go on `main` (they would bloat the site). They live on the
+  `tiktok-media` branch of this repo, served from
+  `https://raw.githubusercontent.com/mike-vankempen/topmoneyapps/tiktok-media/videos/<file>.mp4`.
+  That branch is a single rolling commit: fetch it
+  (`git clone --depth 1 -b tiktok-media <origin url> /home/claude/tma-media`), add the
+  new videos, delete videos older than 7 days whose posts have already gone out
+  (check `social-log-tiktok.md` dates), then make one fresh orphan commit
+  (`git checkout --orphan tmp && git add -A && git commit -m "TikTok media (rolling)"
+  && git branch -M tmp tiktok-media`) and `git push -f origin tiktok-media`.
+  Force-pushing is allowed ONLY on `tiktok-media`, never on `main`. Confirm each new
+  URL returns HTTP 200 before creating the post.
+- Buffer post: `assets: [{video: {url}}]`. Text (the TikTok caption): the full
+  takeaway sentence with its source as written on the page, then
+  "Full breakdown on topmoneyapps.com", a blank line,
+  "Follow @topmoneyapps for daily money facts", and 3–4 hashtags (#money
+  #personalfinance plus 1–2 topic tags). No URL (TikTok captions are not clickable).
+- Log each video in `_automation/social-log-tiktok.md`
+  (`| scheduled | cycle | file | buffer id | hook |`).
