@@ -80,8 +80,8 @@ described neutrally from its own site: no score or rank, it is not in scores.jso
 - [x] average-internet-bill-2026 — Average Internet Bill — stats — stats
 - [x] average-cell-phone-bill-2026 — Average Cell Phone Bill — stats — stats
 - [x] median-household-income-by-state-2026 — Median Household Income by State — stats — stats
-- [ ] median-home-price-by-state-2026 — Median Home Price by State — stats — stats
-- [ ] property-tax-by-state-2026 — Property Tax Rates by State — stats — stats
+- [ ] median-home-price-by-state-2026 — Median Home Price by State — stats — stats — needs Mike (2026-11-30): 2025 ACS 1-year data (released Oct 29, 2026) is only on data.census.gov/API, which the fetcher blocks; the only fetchable Census state table is QuickFacts (2019-2023 5-year); newest alternative is Zillow data via Experian (Aug 2026). Don't retry until Mike decides on a source
+- [ ] property-tax-by-state-2026 — Property Tax Rates by State — stats — stats — needs Mike (2026-11-30): Tax Foundation Facts & Figures 2026 Table 33 (CY2024 ACS) is the newest table, but two fetches of the PDF returned conflicting model-extracted values (e.g., NJ 1.88% vs 1.68%); needs a human-read copy of Table 33. Don't retry until then
 - [x] sales-tax-by-state-2026 — Sales Tax Rates by State — stats — stats
 - [x] average-cost-of-college-2026 — Average Cost of College — stats — stats
 - [-] average-cost-of-a-funeral-2026 — Average Cost of a Funeral — stats — stats — skipped 2026-11-27: duplicate of average-funeral-cost-2026 (published)
@@ -144,9 +144,9 @@ described neutrally from its own site: no score or rank, it is not in scores.jso
 - [x] unemployment-rate-by-state-2026 — Unemployment Rate by State — stats — stats
 - [x] webull-vs-fidelity — Webull vs. Fidelity — comparison — comparisons
 - [x] rocket-money-vs-monarch-money — Rocket Money vs. Monarch Money — comparison — comparisons
-- [ ] coinbase-vs-crypto-com — Coinbase vs. Crypto.com — comparison — comparisons
-- [ ] fundrise-vs-realtymogul — Fundrise vs. RealtyMogul — comparison — comparisons
-- [ ] betterment-vs-vanguard — Betterment vs. Vanguard Digital Advisor — comparison — comparisons
+- [x] coinbase-vs-crypto-com — Coinbase vs. Crypto.com — comparison — comparisons
+- [x] fundrise-vs-realtymogul — Fundrise vs. RealtyMogul — comparison — comparisons
+- [x] betterment-vs-vanguard — Betterment vs. Vanguard Digital Advisor — comparison — comparisons
 
 ## Added 2026-11-28 (check overlap with existing pages before claiming)
 
@@ -170,3 +170,26 @@ described neutrally from its own site: no score or rank, it is not in scores.jso
 - [x] inflation-rate-by-year — U.S. Inflation Rate by Year (CPI) — stats — stats (duplicate of line above; published 2026-11-29; cost-of-being-alive-1970-2026.html is an item-price tool with no inflation-rate content, no overlap)
 - [ ] renters-insurance-explained — Renters Insurance: What It Covers and Costs — explainer — money-guides (insurance)
 - [ ] umbrella-insurance-explained — Umbrella Insurance Explained — explainer — money-guides (insurance)
+
+## Added 2026-11-30 (check overlap with existing pages before claiming)
+
+- [ ] roth-conversion-explained — Roth Conversions: How They Work and the Tax Cost — explainer — investing-guides (retirement) (check backdoor-roth-ira.html first)
+- [ ] 401k-loan-vs-hardship-withdrawal — 401(k) Loan vs. Hardship Withdrawal — explainer — investing-guides (retirement)
+- [ ] self-employment-tax-2026 — Self-Employment Tax 2026: Rate and How to Calculate It — explainer — money-guides (taxes)
+- [ ] how-to-amend-a-tax-return — How to Amend a Tax Return (Form 1040-X) — how-to — money-guides (taxes)
+- [ ] what-to-do-after-identity-theft — What to Do After Identity Theft, Step by Step — how-to — money-guides (credit) (check how-to-freeze-your-credit.html first)
+- [ ] authorized-user-credit-card — Becoming an Authorized User: Does It Help Your Credit? — explainer — money-guides (credit)
+- [ ] debt-snowball-vs-avalanche — Debt Snowball vs. Debt Avalanche — explainer — money-guides (budgeting) (check debt-payoff-calculator.html first)
+- [ ] compound-interest-explained — Compound Interest Explained With Examples — explainer — investing-guides (getting started)
+- [ ] short-selling-explained — What Is Short Selling? — explainer — investing-guides (by strategy)
+- [ ] medicare-part-b-premium-2026 — Medicare Part B Premium and Deductible for 2026 — explainer — money-guides (planning)
+- [ ] student-loan-repayment-plans-2026 — Federal Student Loan Repayment Plans in 2026 — explainer — money-guides (planning) (check average-student-loan-debt-2026.html first)
+- [ ] disability-insurance-explained — Disability Insurance: Short-Term vs. Long-Term — explainer — money-guides (insurance)
+- [ ] credit-card-delinquency-rate-2026 — Credit Card Delinquency Rates (New York Fed / Fed data) — stats — stats (check average-credit-card-debt-by-age.html first)
+- [ ] bankruptcy-statistics-2026 — Bankruptcy Filings by Year (U.S. Courts data) — stats — stats
+- [ ] poverty-rate-by-state-2026 — Poverty Rate by State (Census) — stats — stats (check federal-poverty-level-2026.html first)
+- [ ] wealthfront-vs-vanguard — Wealthfront vs. Vanguard Digital Advisor — comparison — comparisons (check betterment-vs-vanguard.html first)
+- [ ] public-vs-fidelity — Public.com vs. Fidelity — comparison — comparisons
+- [ ] m1-finance-vs-schwab — M1 Finance vs. Charles Schwab — comparison — comparisons
+- [ ] empower-vs-copilot — Empower vs. Copilot — comparison — comparisons
+- [ ] fundrise-vs-groundfloor — Fundrise vs. Groundfloor — comparison — comparisons
