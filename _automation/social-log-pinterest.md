@@ -18,3 +18,7 @@ Format: `| scheduled (America/Chicago) | cycle | file | Buffer post ID | first w
 | 2026-12-01 12:00 | pool:monarch | best-budgeting-app-couples.html | 6b0d5d845eb6485c3ebff721 | Budgeting apps for couples in 2026, compared on shared finances, split expenses and joint goals... |
 | 2026-12-01 16:00 | 1 | required-minimum-distributions-2026.html | 6b0d5d86a16467d3bf98e4c7 | Your first required minimum distribution can be delayed until April 1 of the year after... |
 | 2026-12-01 20:00 | 1 | tax-filing-deadline-2027.html | 6b0d5d87542cb601e71c9830 | The IRS says the tax deadline for 2026 tax returns is April 15, 2027, a Thursday... |
+| 2026-12-02 09:00 | pool:life | life-insurance-statistics-2026.html | 6b0f1ec39167db00b23b5852 | 38% of U.S. adults, about 92 million people, say they need life insurance... (pin life-insurance-statistics-2026-1.png) |
+| 2026-12-02 12:00 | pool:monarch | best-app-track-net-worth.html | 6b0f1ec4710f7c470f035be8 | Seven net worth tracking apps for 2026, free and paid, compared... (pin best-app-track-net-worth-1.png) |
+| 2026-12-02 16:00 | 1 | how-to-file-taxes-for-free.html | 6b0f1ec47b49d4706189e6f0 | Free File Fillable Forms lets anyone e-file a federal return at no cost... (pin how-to-file-taxes-for-free-1.png) |
+| 2026-12-02 20:00 | 1 | open-enrollment-checklist.html | 6b0f1ec5710f7c470f035c5e | HealthCare.gov open enrollment for 2027 coverage runs from November 1, 2026 through January 15, 2027... (pin open-enrollment-checklist-1.png) |

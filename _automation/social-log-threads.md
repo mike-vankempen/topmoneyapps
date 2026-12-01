@@ -65,3 +65,13 @@ Format: `| scheduled (America/Chicago) | cycle | file | Buffer post ID | first w
 | 2026-12-01 05:00 | 1 | target-date-funds-explained.html | 6b0e3d3848bc0a8b6ed65ca5 | [fact] Target-date funds keep getting cheaper. Morningstar says the asset-weighted average expense ratio... |
 | 2026-12-01 06:00 | 1 | average-savings-by-age.html | 6b0e3d39d9c179bf354b4932 | How much does a typical household keep in the bank? The Federal Reserve's 2022 SCF puts the median... |
 | 2026-12-01 07:00 | 1 | retirement-savings-by-age.html | 6b0e3d39ea667602cb81aaaf | [fact] Did you know Vanguard's 2023 How America Saves report put the average 401(k) balance at $91,281... |
+| 2026-12-01 14:00 | pool:life | life-insurance-statistics-2026.html | 6b0f1ea9a411b89602e6be06 | Workplace life insurance is common, but not universal: 59% of private industry workers... |
+| 2026-12-01 15:00 | pool:monarch | monarch-money-review.html | 6b0f1eaab1ec587c3681ec5d | What does $14.99 a month get you with Monarch Money?... (pool kept link on fact slot; rocket-money-vs-monarch-money skipped, posted 2026-11-30) |
+| 2026-12-01 16:00 | 1 | 2026-contribution-limits.html | 6b0f1eaa9167db00b23b4cce | [fact] Did you know the 2026 IRA contribution limit is $7,500 for both Traditional and Roth IRAs?... |
+| 2026-12-01 17:00 | 1 | life-insurance-guide.html | 6b0f1eabdfc081cb313b341f | A common rule of thumb for life insurance: coverage worth 10–12x your annual income... |
+| 2026-12-01 18:00 | 1 | life-insurance-calculator.html | 6b0f1eab9167db00b23b4d13 | 30 seconds, 4 questions, no email required... (life-insurance page, kept link on fact slot) |
+| 2026-12-01 19:00 | 1 | millionaire-or-broke.html | 6b0f1eaca411b89602e6bed2 | Millionaire or broke by 65? Make 8 real financial decisions... (interactive tool with no stated fact; link post on fact slot) |
+| 2026-12-01 20:00 | 1 | lottery-lie.html | 6b0f1eac9167db00b23b4d6b | [fact] Americans spend $100 billion on lottery tickets every year... |
+| 2026-12-01 21:00 | 1 | hours-of-life.html | 6b0f1eacdfc081cb313b348f | You don't really pay for things with money. You pay with the hours of your life... |
+| 2026-12-01 22:00 | 1 | trust-and-will-review.html | 6b0f1ead9167db00b23b4dad | Estate planning documents without $1,000–$3,000 in attorney fees... (life-insurance page, kept link on fact slot) |
+| 2026-12-01 23:00 | 1 | best-high-yield-savings.html | 6b0f1eadb1ec587c3681edec | [fact] As of November 2026, Wealthfront Cash paid 3.55% APY and Marcus 3.50%... |
