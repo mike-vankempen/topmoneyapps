@@ -57,3 +57,11 @@ Format: `| scheduled (America/Chicago) | cycle | file | Buffer post ID | first w
 | 2026-11-30 21:00 | 1 | best-app-self-employed.html | 6b0dcd17ed103c1fdac835e2 | [fact] Freelancing puts three money jobs on you: tracking income that changes month to month... |
 | 2026-11-30 22:00 | 1 | best-investing-app-roth-ira.html | 6b0dcd1758b96e9995501af9 | Opening a Roth IRA? Fidelity has no account minimum, and its FZROX index fund has a 0% expense ratio... |
 | 2026-11-30 23:00 | 1 | average-net-worth-by-age.html | 6b0dcd18ed103c1fdac8365b | [fact] Median net worth by age, from the Federal Reserve's 2022 Survey of Consumer Finances... |
+| 2026-12-01 00:00 | 1 | mortgage-closing-costs.html | 6b0e3d36cf30ce2bf036c077 | Freddie Mac says to be prepared to pay 2% to 5% of the home price in closing costs... |
+| 2026-12-01 01:00 | 1 | mortgage-escrow-account.html | 6b0e3d37d9c179bf354b48c6 | [fact] Did you know that if your yearly escrow analysis shows a surplus of $50 or more... |
+| 2026-12-01 02:00 | 1 | fha-vs-conventional-loan.html | 6b0e3d3710c83b182a883363 | FHA or conventional? HUD says an FHA down payment can be as low as 3.5%... |
+| 2026-12-01 03:00 | 1 | savers-credit.html | 6b0e3d38cf30ce2bf036c0a9 | [fact] Did you know there's a tax credit just for saving for retirement? The Saver's Credit equals 50%, 20% or 10%... |
+| 2026-12-01 04:00 | 1 | how-to-read-a-pay-stub.html | 6b0e3d3810c83b182a8833a4 | Check your pay stub: 6.2% of your pay goes to Social Security tax and 1.45% to Medicare... |
+| 2026-12-01 05:00 | 1 | target-date-funds-explained.html | 6b0e3d3848bc0a8b6ed65ca5 | [fact] Target-date funds keep getting cheaper. Morningstar says the asset-weighted average expense ratio... |
+| 2026-12-01 06:00 | 1 | average-savings-by-age.html | 6b0e3d39d9c179bf354b4932 | How much does a typical household keep in the bank? The Federal Reserve's 2022 SCF puts the median... |
+| 2026-12-01 07:00 | 1 | retirement-savings-by-age.html | 6b0e3d39ea667602cb81aaaf | [fact] Did you know Vanguard's 2023 How America Saves report put the average 401(k) balance at $91,281... |

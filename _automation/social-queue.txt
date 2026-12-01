@@ -137,6 +137,12 @@ best-budgeting-app-couples.html
 best-app-self-employed.html
 best-investing-app-roth-ira.html
 average-net-worth-by-age.html
+mortgage-closing-costs.html
+mortgage-escrow-account.html
+fha-vs-conventional-loan.html
+savers-credit.html
+how-to-read-a-pay-stub.html
+target-date-funds-explained.html
 average-savings-by-age.html
 retirement-savings-by-age.html
 2026-contribution-limits.html
