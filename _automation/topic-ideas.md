@@ -165,11 +165,11 @@ described neutrally from its own site: no score or rank, it is not in scores.jso
 - [x] how-to-read-a-pay-stub — How to Read Your Pay Stub — how-to — money-guides (taxes)
 - [x] what-is-a-bond — What Is a Bond? How Bonds Pay and Their Risks — explainer — investing-guides (getting started) (duplicate of line above; published 2026-11-29)
 - [x] target-date-funds-explained — Target-Date Funds Explained — explainer — investing-guides (retirement)
-- [ ] pension-vs-401k — Pension vs. 401(k): How They Differ — explainer — investing-guides (retirement)
+- [x] pension-vs-401k — Pension vs. 401(k): How They Differ — explainer — investing-guides (retirement)
 - [ ] average-homeowners-insurance-cost-2026 — Average Homeowners Insurance Cost by State — stats — stats — needs Mike (2026-11-28): only primary 50-state source (NAIC homeowners report, 2023 data, July 2026) prohibits reproduction without NAIC permission
 - [x] inflation-rate-by-year — U.S. Inflation Rate by Year (CPI) — stats — stats (duplicate of line above; published 2026-11-29; cost-of-being-alive-1970-2026.html is an item-price tool with no inflation-rate content, no overlap)
-- [ ] renters-insurance-explained — Renters Insurance: What It Covers and Costs — explainer — money-guides (insurance)
-- [ ] umbrella-insurance-explained — Umbrella Insurance Explained — explainer — money-guides (insurance)
+- [x] renters-insurance-explained — Renters Insurance: What It Covers and Costs — explainer — money-guides (insurance)
+- [x] umbrella-insurance-explained — Umbrella Insurance Explained — explainer — money-guides (insurance)
 
 ## Added 2026-11-30 (check overlap with existing pages before claiming)
 

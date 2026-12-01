@@ -1938,6 +1938,39 @@ Key FAQs: What is a bond in simple terms? Why do bond prices go down when intere
 
 ---
 
+### Pension vs. 401(k): How They Differ and Who Carries the Risk
+URL: https://topmoneyapps.com/pension-vs-401k.html
+Title: Pension vs. 401(k): How They Differ and Who Carries the Risk | TopMoneyApps
+Author: Mike Van Kempen
+Updated: December 2026
+Summary: Explainer comparing traditional pensions (defined benefit plans) with 401(k) plans (defined contribution plans): promised benefit vs. account balance, who bears investment risk, vesting, payout forms and spousal rights, PBGC insurance, contribution limits and access rates.
+Key facts: DOL: a defined benefit plan promises a specified monthly benefit at retirement; a defined contribution plan does not promise a specific amount; example DB formula 1% of final 5-year average salary times years of service; the government does not guarantee DC benefits. BLS March 2026 (released Sep 25, 2026): private industry access/participation DB 14%/9%, DC 70%/49%; state and local government DB 86%/75%, DC 39%/20%; any retirement plan access 72% private, 92% state/local. PBGC 2027 maximum monthly guarantee (single-employer): age 65 $8,113.64 straight-life, $7,302.28 joint-and-50%; age 62 $6,409.78; age 70 $13,468.64; not for multiemployer plans. IRS: 401(k) limit $24,500 (2026), $25,500 (2027); catch-up 50+ $8,000/$8,500; ages 60-63 $11,250/$11,750. Vesting maximums: DB 5-year cliff or 3-7 year graded; DC employer money 3-year cliff or 2-6 year graded; own contributions always vested. DB plans must offer a life annuity; married default QJSA with survivor at least 50%, waiver needs notarized spousal consent.
+Key FAQs: Is a pension better than a 401(k)? What is the difference between a defined benefit and a defined contribution plan? Is my pension guaranteed if my employer goes bankrupt? Are 401(k) balances insured by the government? Can I have a pension and a 401(k) at the same time?
+
+---
+
+### Renters Insurance Explained: What It Covers and Costs
+URL: https://topmoneyapps.com/renters-insurance-explained.html
+Title: Renters Insurance Explained: What It Covers and Costs | TopMoneyApps
+Author: Mike Van Kempen
+Updated: December 2026
+Summary: Explainer on renters insurance: why landlords' policies don't cover tenants' belongings, coverages, perils and exclusions, actual cash value vs. replacement cost, deductibles and special limits, college students, cost by state and how to buy.
+Key facts: NAIC: landlord's insurance doesn't cover tenants' personal property; coverages are personal property, liability and additional living expenses; premiums average $15-$30 a month (Aug 2024 guide); ACV example: 5-year-old $2,000 computer worth $500; on-campus students under 26 may be covered by parents' policy, commonly up to 10% of the parent's coverage. NJ DOBI: Coverages C (property), D (loss of use), E (liability), F (medical payments); flood not covered (NFIP). Oregon DFR: most policies exclude floods and earthquakes; $500 deductible example; $2,500 jewelry limit example. NerdWallet (Sep 23, 2026): average $165/yr (~$14/mo) for $30,000 property, $100,000 liability, $500 deductible; Louisiana highest $315, Vermont and Wyoming lowest $120; replacement cost $195 vs ACV $165; prior theft claim $205; poor credit $295.
+Key FAQs: What does renters insurance cover? Does my landlord's insurance cover my belongings? How much does renters insurance cost? Does renters insurance cover floods? Should I choose actual cash value or replacement cost?
+
+---
+
+### Umbrella Insurance Explained: What It Covers and Costs
+URL: https://topmoneyapps.com/umbrella-insurance-explained.html
+Title: Umbrella Insurance Explained: What It Covers and Costs | TopMoneyApps
+Author: Mike Van Kempen
+Updated: December 2026
+Summary: Explainer on personal umbrella liability insurance: how it adds coverage above auto, home and renters liability limits, what it covers and excludes, required underlying limits, example cost and who should consider it.
+Key facts: Triple-I: an umbrella kicks in when you reach the limit on underlying auto, homeowners, renters or condo liability coverage; also covers libel and slander; insurers generally want about $250,000 auto and $300,000 homeowners liability. NAIC (Dec 2022): covers bodily injury, property damage, personal injury and defense costs; excludes damage to your own home or vehicle and punitive damages. GEICO (Aug 2026): requires $300,000/$300,000 bodily injury and $100,000 property damage on auto plus $300,000 personal liability on home or renters; excludes your own injuries/property, criminal or intentional acts, contractual liability; example $500,000 judgment with $300,000 auto limit leaves $200,000 for the umbrella. Progressive (Sep 2024): typically a few hundred dollars; example $383/yr for $1 million (one home, two cars, two drivers, ACE Private Risk Services report); no net-worth restrictions; home liability typically capped at $500,000. Policygenius: sold mainly in $1 million increments up to $5 million.
+Key FAQs: What does umbrella insurance cover? How much does a $1 million umbrella policy cost? Do I need a certain net worth to buy umbrella insurance? What liability limits do I need before buying an umbrella policy? Does umbrella insurance cover damage to my own car or home?
+
+---
+
 ### Target-Date Funds Explained: Glide Paths, Fees and Risks
 URL: https://topmoneyapps.com/target-date-funds-explained.html
 Title: Target-Date Funds Explained: Glide Paths, Fees and Risks | TopMoneyApps
