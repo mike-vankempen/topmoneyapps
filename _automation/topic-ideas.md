@@ -161,10 +161,10 @@ described neutrally from its own site: no score or rank, it is not in scores.jso
 - [x] fha-vs-conventional-loan — FHA vs. Conventional Loan — explainer — money-guides (housing) (check overlap with what-is-pmi.html FHA MIP section)
 - [x] earned-income-tax-credit-2026 — Earned Income Tax Credit (EITC) for 2026 — explainer — money-guides (taxes) (duplicate of line above; published 2026-11-29)
 - [x] child-tax-credit-2026 — Child Tax Credit for 2026: Amount and Rules — explainer — money-guides (taxes) (duplicate of line above; published 2026-11-29)
-- [ ] savers-credit — The Saver's Credit: Who Qualifies and How Much — explainer — money-guides (taxes)
-- [ ] how-to-read-a-pay-stub — How to Read Your Pay Stub — how-to — money-guides (taxes)
+- [x] savers-credit — The Saver's Credit: Who Qualifies and How Much — explainer — money-guides (taxes)
+- [x] how-to-read-a-pay-stub — How to Read Your Pay Stub — how-to — money-guides (taxes)
 - [x] what-is-a-bond — What Is a Bond? How Bonds Pay and Their Risks — explainer — investing-guides (getting started) (duplicate of line above; published 2026-11-29)
-- [ ] target-date-funds-explained — Target-Date Funds Explained — explainer — investing-guides (retirement)
+- [x] target-date-funds-explained — Target-Date Funds Explained — explainer — investing-guides (retirement)
 - [ ] pension-vs-401k — Pension vs. 401(k): How They Differ — explainer — investing-guides (retirement)
 - [ ] average-homeowners-insurance-cost-2026 — Average Homeowners Insurance Cost by State — stats — stats — needs Mike (2026-11-28): only primary 50-state source (NAIC homeowners report, 2023 data, July 2026) prohibits reproduction without NAIC permission
 - [x] inflation-rate-by-year — U.S. Inflation Rate by Year (CPI) — stats — stats (duplicate of line above; published 2026-11-29; cost-of-being-alive-1970-2026.html is an item-price tool with no inflation-rate content, no overlap)
