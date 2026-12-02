@@ -2235,3 +2235,30 @@ Updated: December 2026
 Summary: Explainer on the 2026 self-employment tax: rate, who pays, the 92.35% factor, Social Security wage base, Additional Medicare Tax, step-by-step Schedule SE math with examples, the deduction for half of SE tax, QBI, estimated tax due dates and safe harbors, and optional methods.
 Key facts: SE tax 15.3% = 12.4% Social Security + 2.9% Medicare (IRS). Owed if net SE earnings are $400 or more ($108.28 church employee income). Applies to 92.35% of net earnings. Social Security wage base $184,500 (2026), $192,300 (2027) (SSA); W-2 Social Security wages count first. Medicare has no cap; Additional Medicare Tax 0.9% above $200,000 single/HOH, $250,000 MFJ, $125,000 MFS. Deduct one-half of SE tax on Schedule 1; QBI deduction does not reduce SE tax and is permanent under the 2025 law. Examples (TopMoneyApps math): $50,000 net profit = $7,064.78; $250,000 = $29,573.38 plus $277.88 Additional Medicare Tax (single). 2026 estimated tax due dates: Apr 15, Jun 15, Sep 15, 2026 and Jan 15, 2027; required if you expect to owe $1,000+; safe harbor 90% of 2026 tax or 100% of 2025 tax (110% if 2025 AGI over $150,000). 2026 optional methods cap $7,560. BLS: about 8.7 million unincorporated self-employed nonagricultural workers, October 2026.
 Key FAQs: What is the self-employment tax rate for 2026? Do I pay self-employment tax if I earn less than $400? Is self-employment tax in addition to income tax? Can I deduct self-employment tax? What is the Social Security wage base for 2027?
+
+### How to Amend a Tax Return (Form 1040-X), Step by Step
+URL: https://topmoneyapps.com/how-to-amend-a-tax-return.html
+Title: How to Amend a Tax Return (Form 1040-X), Step by Step | TopMoneyApps
+Author: Mike Van Kempen
+Updated: December 2026
+Summary: How-to for fixing a filed federal return with Form 1040-X: when to amend and when not to, refund deadline, step-by-step columns A/B/C and Part II, e-file vs. paper, paying a balance, processing time and tracking, state returns.
+Key facts: IRS: amend if filing status, income, deductions, credits, dependents or tax liability changes; separate 1040-X per year. Refund claim within 3 years after filing (including extensions) or 2 years after paying, whichever later; early filers counted from April deadline. E-file for current or two prior tax periods; older years and paper-filed originals on paper; direct deposit on e-filed 1040-X for tax years 2021+. Processing generally 8 to 12 weeks, up to 16; Where's My Amended Return shows status about 3 weeks after submission, covers current and 3 prior years. Form 843 for penalty/interest-only refunds; Form 8379 for injured spouse.
+Key FAQs: How long does an amended tax return take to process? Can I e-file an amended tax return? How far back can I amend a tax return to get a refund? Do I need to file an amended return for a small mistake? Do I need to amend my state tax return too?
+
+### What to Do After Identity Theft, Step by Step
+URL: https://topmoneyapps.com/what-to-do-after-identity-theft.html
+Title: What to Do After Identity Theft, Step by Step | TopMoneyApps
+Author: Mike Van Kempen
+Updated: December 2026
+Summary: Step-by-step identity theft recovery: call the companies, fraud alerts and credit reports, IdentityTheft.gov report, police report, FCRA 605B blocking, IRS Form 14039 and IP PIN, SSA blocks, mail theft, FTC statistics.
+Key facts: FTC first steps: call companies where fraud occurred, place a fraud alert and get credit reports, report at IdentityTheft.gov. Initial fraud alert 1 year (one bureau notifies the other two); extended alert 7 years with an identity theft report; freezes free, placed at each bureau. FCRA 605B: bureaus must block identity-theft information within 4 business days. IRS: Form 14039 (not if you got a Taxpayer Protection Program letter); IP PIN available to anyone with SSN/ITIN who verifies identity. FTC 2024: 1,135,291 identity theft reports; credit card fraud top type (449,032).
+Key FAQs: What is the first thing to do if your identity is stolen? Do I need a police report for identity theft? How long does a fraud alert last? Should I freeze my credit after identity theft? What should I do if someone filed a tax return in my name?
+
+### Becoming an Authorized User: Does It Help Your Credit?
+URL: https://topmoneyapps.com/authorized-user-credit-card.html
+Title: Becoming an Authorized User: Does It Help Your Credit? | TopMoneyApps
+Author: Mike Van Kempen
+Updated: December 2026
+Summary: Explainer on credit card authorized users: liability, when the account shows on your credit report, how FICO weighs it, utilization and late-payment risks, issuer age rules, spousal reporting under Reg B, piggybacking warnings, and removing yourself.
+Key facts: Authorized users have no legal duty to pay (Equifax); primary cardholder liable (Chase, Amex, Capital One). No effect if issuer doesn't report (Equifax). myFICO: recent FICO versions weigh AU accounts less; older versions treat them the same. Amex: Additional Card Members over 13, reported at 18+. Experian May 2024 minimum ages: Discover 15, U.S. Bank 13, Wells Fargo 18; Chase, Capital One, Citi, BofA not specified. Reg B 1002.10 spousal reporting; FTC warns on paid piggybacking.
+Key FAQs: Does being an authorized user help your credit score? Is an authorized user responsible for the credit card debt? Can being an authorized user hurt your credit? How old do you have to be to be an authorized user? How do I remove myself as an authorized user?
