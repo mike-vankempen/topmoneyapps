@@ -85,3 +85,5 @@ Format: `| scheduled (America/Chicago) | cycle | file | Buffer post ID | first w
 | 2026-12-03 12:00 | pool:monarch | monarch-vs-empower.html | 6b0fa548c64318af526b9b52 | Monarch Money or Empower? Monarch was designed by former Mint engineers... (pool kept link on fact slot) |
 | 2026-12-03 16:00 | 1 | umbrella-insurance-explained.html | 6b0f8ee0c64318af526336f4 | [fact] A personal umbrella policy kicks in once you hit the liability limit on your auto, homeowners or renters policy... |
 | 2026-12-03 20:00 | 1 | roth-conversion-explained.html | 6b0f8ee05cc14d2c86bf09d8 | Converting a traditional IRA to a Roth? Since 2018 there's no undo... |
+| 2026-12-04 09:00 | pool:life | life-insurance-through-work.html | 6b0fff69b7370d9bdffefca9 | 27% of insured Americans have only workplace life insurance, with no individual policy... (pool kept link on fact slot) |
+| 2026-12-04 12:00 | pool:monarch | best-budgeting-apps.html | 6b0fff69ea64aeeb7a2538f4 | Two budgeting apps tie at 3.58/5 in the TopMoneyApps scores: YNAB... and Copilot... (pool kept link on fact slot; copilot-vs-monarch-money skipped, no Monarch affiliate link) |
