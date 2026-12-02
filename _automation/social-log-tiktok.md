@@ -25,5 +25,6 @@ Format: `| scheduled (America/Chicago) | cycle | file | Buffer post ID | hook |`
 | 2026-12-06 19:00 | 1 | social-security-full-retirement-age.html | 6b0dccf8e290f6bb35c77760 | Born 1960+? Claiming at 62 cuts your benefit 30%?! (video social-security-full-retirement-age-1.mp4) |
 | — | skip | is-life-insurance-taxable.html | — | tax-rule explainer; figures are thresholds ($50,000, $15M), not a striking cost |
 | 2026-12-07 19:00 | 1 | how-to-save-for-a-house.html | 6b0dccf9970c736ddb664ad9 | 20% down on the median home: $83,340?! (video how-to-save-for-a-house-1.mp4) |
+| 2026-12-08 19:00 | 1 | apr-vs-apy.html | 6b0f8f2e4d8d8b8a735c9fd5 | Banks charged 22.36% on cards assessed interest?! (video apr-vs-apy-1.mp4) |
 
 (2026-11-30: cadence changed to one video a day at 7:00 PM CT; the five posts above dated Dec 1–5 were moved from Nov 30 1–5 PM.)
