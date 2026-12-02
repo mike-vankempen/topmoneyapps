@@ -2262,3 +2262,30 @@ Updated: December 2026
 Summary: Explainer on credit card authorized users: liability, when the account shows on your credit report, how FICO weighs it, utilization and late-payment risks, issuer age rules, spousal reporting under Reg B, piggybacking warnings, and removing yourself.
 Key facts: Authorized users have no legal duty to pay (Equifax); primary cardholder liable (Chase, Amex, Capital One). No effect if issuer doesn't report (Equifax). myFICO: recent FICO versions weigh AU accounts less; older versions treat them the same. Amex: Additional Card Members over 13, reported at 18+. Experian May 2024 minimum ages: Discover 15, U.S. Bank 13, Wells Fargo 18; Chase, Capital One, Citi, BofA not specified. Reg B 1002.10 spousal reporting; FTC warns on paid piggybacking.
 Key FAQs: Does being an authorized user help your credit score? Is an authorized user responsible for the credit card debt? Can being an authorized user hurt your credit? How old do you have to be to be an authorized user? How do I remove myself as an authorized user?
+
+### What Is Short Selling? How It Works, Costs and Risks
+URL: https://topmoneyapps.com/short-selling-explained.html
+Title: What Is Short Selling? How It Works, Costs and Risks | TopMoneyApps
+Author: Mike Van Kempen
+Updated: December 2026
+Summary: Explainer on short selling stocks: borrow-sell-buy back mechanics, costs, risks, margin rules, Regulation SHO and taxes.
+Key facts: SEC: a short sale is the sale of a stock you do not own, usually borrowed from your broker; shorting leaves you open to unlimited losses; you pay margin interest and must pay the lender any dividends. Regulation T initial margin for short sales 150% of market value; FINRA Rule 4210 short maintenance: greater of $5/share or 30% for stocks $5+, greater of $2.50/share or 100% under $5 (long positions 25%). Robinhood, Fidelity and Public require at least $2,000 to short. Regulation SHO (since Jan 3, 2005): locate requirement, close-out of fails by next settlement day, Rule 201 circuit breaker after a 10% one-day drop (applies rest of day and next day). Naked shorting not necessarily illegal; manipulation prohibited. IRS Pub 550: gain/loss realized when shares delivered to close, reported on Form 8949; holding period based on shares delivered; in-lieu dividend payments deductible only if short held 46+ days and you itemize. Alternatives: puts (max loss = premium, FINRA), inverse ETFs reset daily (FINRA).
+Key FAQs: How do you make money short selling? How much can you lose shorting a stock? Do you need a margin account to short a stock? Is naked short selling illegal? Are short sale profits taxed as short-term gains?
+
+### Medicare Part B Premium 2027: $209.40, Deductible and IRMAA Brackets
+URL: https://topmoneyapps.com/medicare-part-b-premium-2027.html
+Title: Medicare Part B Premium 2027: $209.40 and IRMAA Brackets | TopMoneyApps
+Author: Mike Van Kempen
+Updated: December 2026
+Summary: The 2027 Medicare Part B premium and deductible from CMS, the full IRMAA brackets, Part A costs, hold-harmless, late penalty and ways to lower the premium.
+Key facts: CMS (Nov 17, 2026): 2027 Part B standard premium $209.40/month (+$6.50 from $202.90 in 2026, 3.2%), deductible $292 (from $283); increase mainly due to projected increases in healthcare spending. 2027 IRMAA total premium (individual/joint MAGI): <=$112,000/$224,000 $209.40; to $141,000/$282,000 $293.10; to $177,000/$354,000 $418.80; to $212,000/$424,000 $544.40; under $500,000/$750,000 $670.00; $500,000+/$750,000+ $711.80; married filing separately $670.00 above $112,000, $711.80 at $388,000+; about 9% of Part B enrollees pay IRMAA. Part D IRMAA 2027 $15.40-$96.40. 2027 Part A: deductible $1,776, days 61-90 $444/day, lifetime reserve $888/day, SNF days 21-100 $222/day, premium $328 (30+ quarters) or $597. SSA: 2026 IRMAA generally used 2024 tax returns; appeal with Form SSA-44 after a life-changing event. Hold-harmless excludes new enrollees and IRMAA payers. Late penalty 10% per full 12-month period. 2027 COLA 3.6%.
+Key FAQs: How much is the Medicare Part B premium in 2027? What is the Medicare Part B deductible for 2027? What income triggers IRMAA in 2027? Can I get IRMAA reduced if my income dropped? Why did the Medicare Part B premium go up for 2027?
+
+### Federal Student Loan Repayment Plans in 2026: RAP, IBR and More
+URL: https://topmoneyapps.com/student-loan-repayment-plans-2026.html
+Title: Federal Student Loan Repayment Plans in 2026: RAP, IBR and More | TopMoneyApps
+Author: Mike Van Kempen
+Updated: December 2026
+Summary: Explainer on federal student loan repayment plans after the One Big Beautiful Bill Act: eligibility by disbursement date, RAP, Tiered Standard, IBR, the end of SAVE, PSLF and taxes.
+Key facts: OBBBA (P.L. 119-21, signed Jul 4, 2025). Loans before Jul 1, 2026: Standard, Graduated, Extended, IBR, RAP; ICR and PAYE end no later than Jul 1, 2028. Any loan on/after Jul 1, 2026: Tiered Standard or RAP only. Tiered Standard terms: under $25,000 10 yrs, $25,000-$49,999 15, $50,000-$99,999 20, $100,000+ 25. RAP: 1%-10% of AGI (1% at $10,001-$20,000, +1 point per $10,000, 10% above $100,000), minus $50/month per dependent, $10 minimum, unpaid interest waived after on-time payments, principal match up to $50, forgiveness after 360 payments, no cap. IBR 10%/15%, partial financial hardship requirement removed. SAVE ended by court order Mar 10, 2026 (7.5M borrowers); 90 days after servicer notice to choose, then final 30-day notice, then placed in Standard/Tiered Standard; SAVE forbearance does not count for PSLF. Tiered Standard does not count for PSLF; RAP, IBR, PAYE, ICR do. IDR forgiveness generally taxable from 2026 (Taxpayer Advocate Service); PSLF not taxable. Autopay by Dec 31, 2026 = 1% rate reduction through Jun 30, 2028. FSA: 42.3M borrowers, $1.7T+ (Jun 30, 2026).
+Key FAQs: What is the new Repayment Assistance Plan (RAP)? What happens if I was on the SAVE plan? Can I still sign up for IBR in 2026? Does the Tiered Standard Plan count for PSLF? Is student loan forgiveness taxable in 2026?

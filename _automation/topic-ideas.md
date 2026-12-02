@@ -179,11 +179,11 @@ described neutrally from its own site: no score or rank, it is not in scores.jso
 - [x] how-to-amend-a-tax-return — How to Amend a Tax Return (Form 1040-X) — how-to — money-guides (taxes)
 - [x] what-to-do-after-identity-theft — What to Do After Identity Theft, Step by Step — how-to — money-guides (credit) (check how-to-freeze-your-credit.html first)
 - [x] authorized-user-credit-card — Becoming an Authorized User: Does It Help Your Credit? — explainer — money-guides (credit)
-- [ ] debt-snowball-vs-avalanche — Debt Snowball vs. Debt Avalanche — explainer — money-guides (budgeting) (check debt-payoff-calculator.html first)
-- [ ] compound-interest-explained — Compound Interest Explained With Examples — explainer — investing-guides (getting started)
-- [ ] short-selling-explained — What Is Short Selling? — explainer — investing-guides (by strategy)
-- [ ] medicare-part-b-premium-2026 — Medicare Part B Premium and Deductible for 2026 — explainer — money-guides (planning)
-- [ ] student-loan-repayment-plans-2026 — Federal Student Loan Repayment Plans in 2026 — explainer — money-guides (planning) (check average-student-loan-debt-2026.html first)
+- [-] debt-snowball-vs-avalanche — Debt Snowball vs. Debt Avalanche — explainer — money-guides (budgeting) — skipped 2026-12-02: already dropped 2026-11-25, main query overlaps debt-payoff-calculator.html (Avalanche vs. Snowball)
+- [-] compound-interest-explained — Compound Interest Explained With Examples — explainer — investing-guides (getting started) — skipped 2026-12-02: already dropped 2026-11-25, main query overlaps tools.html compound interest calculator + FAQ
+- [x] short-selling-explained — What Is Short Selling? — explainer — investing-guides (by strategy)
+- [x] medicare-part-b-premium-2026 — Medicare Part B Premium and Deductible for 2026 — explainer — money-guides (planning) — published 2026-12-02 as medicare-part-b-premium-2027.html (CMS had released 2027 figures)
+- [x] student-loan-repayment-plans-2026 — Federal Student Loan Repayment Plans in 2026 — explainer — money-guides (planning) (check average-student-loan-debt-2026.html first)
 - [ ] disability-insurance-explained — Disability Insurance: Short-Term vs. Long-Term — explainer — money-guides (insurance)
 - [ ] credit-card-delinquency-rate-2026 — Credit Card Delinquency Rates (New York Fed / Fed data) — stats — stats (check average-credit-card-debt-by-age.html first)
 - [ ] bankruptcy-statistics-2026 — Bankruptcy Filings by Year (U.S. Courts data) — stats — stats
