@@ -173,9 +173,9 @@ described neutrally from its own site: no score or rank, it is not in scores.jso
 
 ## Added 2026-11-30 (check overlap with existing pages before claiming)
 
-- [ ] roth-conversion-explained — Roth Conversions: How They Work and the Tax Cost — explainer — investing-guides (retirement) (check backdoor-roth-ira.html first)
-- [ ] 401k-loan-vs-hardship-withdrawal — 401(k) Loan vs. Hardship Withdrawal — explainer — investing-guides (retirement)
-- [ ] self-employment-tax-2026 — Self-Employment Tax 2026: Rate and How to Calculate It — explainer — money-guides (taxes)
+- [x] roth-conversion-explained — Roth Conversions: How They Work and the Tax Cost — explainer — investing-guides (retirement) (check backdoor-roth-ira.html first)
+- [x] 401k-loan-vs-hardship-withdrawal — 401(k) Loan vs. Hardship Withdrawal — explainer — investing-guides (retirement)
+- [x] self-employment-tax-2026 — Self-Employment Tax 2026: Rate and How to Calculate It — explainer — money-guides (taxes)
 - [ ] how-to-amend-a-tax-return — How to Amend a Tax Return (Form 1040-X) — how-to — money-guides (taxes)
 - [ ] what-to-do-after-identity-theft — What to Do After Identity Theft, Step by Step — how-to — money-guides (credit) (check how-to-freeze-your-credit.html first)
 - [ ] authorized-user-credit-card — Becoming an Authorized User: Does It Help Your Credit? — explainer — money-guides (credit)
@@ -193,3 +193,26 @@ described neutrally from its own site: no score or rank, it is not in scores.jso
 - [ ] m1-finance-vs-schwab — M1 Finance vs. Charles Schwab — comparison — comparisons
 - [ ] empower-vs-copilot — Empower vs. Copilot — comparison — comparisons
 - [ ] fundrise-vs-groundfloor — Fundrise vs. Groundfloor — comparison — comparisons
+
+## Added 2026-12-02 (check overlap with existing pages before claiming)
+
+- [ ] capital-loss-carryover — Capital Loss Carryover: How the $3,000 Limit Works — explainer — money-guides (taxes) (check capital-gains-tax-rates-2026.html and wash-sale-rule.html first)
+- [ ] qualified-charitable-distribution — Qualified Charitable Distributions (QCDs) From an IRA — explainer — investing-guides (retirement) (check required-minimum-distributions-2026.html and year-end-tax-moves-2026.html first)
+- [ ] mega-backdoor-roth — Mega Backdoor Roth: After-Tax 401(k) Contributions Explained — explainer — investing-guides (retirement) (check backdoor-roth-ira.html and roth-conversion-explained.html first)
+- [ ] rule-72t-sepp — Rule 72(t): Early Withdrawals With Substantially Equal Payments — explainer — investing-guides (retirement)
+- [ ] rule-of-55 — The Rule of 55: Penalty-Free 401(k) Withdrawals After Leaving a Job — explainer — investing-guides (retirement) (check 401k-loan-vs-hardship-withdrawal.html first)
+- [ ] social-security-spousal-benefits — Social Security Spousal Benefits: How Much a Spouse Can Get — explainer — money-guides (planning)
+- [ ] social-security-earnings-limit-2026 — Social Security Earnings Limit if You Work While Claiming — explainer — money-guides (planning) (check social-security-cola-2027.html first)
+- [ ] home-office-deduction — Home Office Deduction: Simplified vs. Regular Method — explainer — money-guides (taxes) (check self-employment-tax-2026.html first)
+- [ ] irs-mileage-rate-2026 — IRS Standard Mileage Rate for 2026 — explainer — money-guides (taxes)
+- [ ] form-1099-k-threshold — Form 1099-K Reporting Threshold Explained — explainer — money-guides (taxes)
+- [ ] no-tax-on-tips-deduction — No Tax on Tips: How the New Deduction Works — explainer — money-guides (taxes) (check how-to-read-a-pay-stub.html first)
+- [ ] car-loan-interest-deduction — Car Loan Interest Deduction: Who Qualifies — explainer — money-guides (taxes)
+- [ ] salt-deduction-cap-2026 — SALT Deduction Cap 2026: How Much State and Local Tax You Can Deduct — explainer — money-guides (taxes)
+- [ ] student-loan-interest-deduction — Student Loan Interest Deduction: Limits and Income Phase-Outs — explainer — money-guides (taxes)
+- [ ] dependent-care-fsa — Dependent Care FSA: Limit and How It Works — explainer — money-guides (taxes) (check hsa-vs-fsa.html first)
+- [ ] taxes-on-savings-interest — Do You Pay Taxes on Savings Account Interest? — explainer — money-guides (taxes)
+- [ ] how-to-read-a-credit-card-statement — How to Read a Credit Card Statement — how-to — money-guides (credit) (check credit-card-minimum-payment.html and credit-card-grace-period.html first)
+- [ ] charge-off-vs-collections — Charge-Offs vs. Collections: How They Affect Your Credit — explainer — money-guides (credit)
+- [ ] long-term-care-insurance-explained — Long-Term Care Insurance Explained: Costs and Coverage — explainer — money-guides (insurance)
+- [ ] pet-insurance-explained — Pet Insurance Explained: What It Covers and Costs — explainer — money-guides (insurance) (check average-cost-of-owning-a-dog-2026.html first)
