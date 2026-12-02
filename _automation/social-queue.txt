@@ -157,6 +157,9 @@ pension-vs-401k.html
 renters-insurance-explained.html
 umbrella-insurance-explained.html
 roth-conversion-explained.html
+disability-insurance-explained.html
+credit-card-delinquency-rate-2026.html
+bankruptcy-statistics-2026.html
 how-to-amend-a-tax-return.html
 what-to-do-after-identity-theft.html
 authorized-user-credit-card.html

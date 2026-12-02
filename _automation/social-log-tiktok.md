@@ -61,5 +61,6 @@ Format: `| scheduled (America/Chicago) | cycle | file | Buffer post ID | hook |`
 | — | skip | best-app-crypto-investing.html | — | app list |
 | — | skip | best-app-retirement-ira.html | — | app list |
 | 2026-12-03 12:00 | 1 | final-expense-life-insurance.html | 6b0fa69c4d8d8b8a7365d5f3 | The median funeral with burial cost $8,300 in 2023?! (video final-expense-life-insurance-1.mp4) |
+| 2026-12-09 12:00 | 1 | average-internet-bill-2026.html | 6b10701a1a781e2498387ac7 | The average U.S. internet bill is $62.72 a month?! (video average-internet-bill-2026-1.mp4) |
 
 (2026-11-30: cadence changed to one video a day at 7:00 PM CT; the five posts above dated Dec 1–5 were moved from Nov 30 1–5 PM.)
