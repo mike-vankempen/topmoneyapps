@@ -184,9 +184,9 @@ described neutrally from its own site: no score or rank, it is not in scores.jso
 - [x] short-selling-explained — What Is Short Selling? — explainer — investing-guides (by strategy)
 - [x] medicare-part-b-premium-2026 — Medicare Part B Premium and Deductible for 2026 — explainer — money-guides (planning) — published 2026-12-02 as medicare-part-b-premium-2027.html (CMS had released 2027 figures)
 - [x] student-loan-repayment-plans-2026 — Federal Student Loan Repayment Plans in 2026 — explainer — money-guides (planning) (check average-student-loan-debt-2026.html first)
-- [ ] disability-insurance-explained — Disability Insurance: Short-Term vs. Long-Term — explainer — money-guides (insurance)
-- [ ] credit-card-delinquency-rate-2026 — Credit Card Delinquency Rates (New York Fed / Fed data) — stats — stats (check average-credit-card-debt-by-age.html first)
-- [ ] bankruptcy-statistics-2026 — Bankruptcy Filings by Year (U.S. Courts data) — stats — stats
+- [x] disability-insurance-explained — Disability Insurance: Short-Term vs. Long-Term — explainer — money-guides (insurance)
+- [x] credit-card-delinquency-rate-2026 — Credit Card Delinquency Rates (New York Fed / Fed data) — stats — stats (check average-credit-card-debt-by-age.html first)
+- [x] bankruptcy-statistics-2026 — Bankruptcy Filings by Year (U.S. Courts data) — stats — stats
 - [ ] poverty-rate-by-state-2026 — Poverty Rate by State (Census) — stats — stats (check federal-poverty-level-2026.html first)
 - [ ] wealthfront-vs-vanguard — Wealthfront vs. Vanguard Digital Advisor — comparison — comparisons (check betterment-vs-vanguard.html first)
 - [ ] public-vs-fidelity — Public.com vs. Fidelity — comparison — comparisons
