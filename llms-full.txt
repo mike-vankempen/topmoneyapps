@@ -186,6 +186,15 @@ Updated: November 2026
 Summary: Both charge $0 on U.S. stocks, ETFs and stock options with no minimum, trade 24/5 and clear through Apex. Public pays an options rebate of $0.06-$0.18 per stock/ETF contract and 3.30% APY on cash without a subscription (3.75% with Reserve, $20/month or $200/year; Sept 17, 2026). Webull Premium costs $40/year and raises the IRA contribution match from 1% to 3.5%; Public Reserve raises it from 1% to 4%. Webull adds paper trading, desktop platform, futures and UTMA custodial accounts; Public adds Treasuries, bonds and AI-built Generated Assets indexes. Outgoing transfer $75 (Webull) vs. $100 (Public). TopMoneyApps scores: Webull 4.27/5, Public.com 4.12/5. Verdict: Webull for active traders; Public for options rebates and cash yield.
 Key FAQs: Is Webull or Public cheaper? Does Public really pay you to trade options? Which has a higher IRA match? Does Webull have paper trading? Are Webull and Public safe?
 
+### Public.com vs. Fidelity (2026): Fees, Options and Accounts
+URL: https://topmoneyapps.com/public-vs-fidelity.html
+Title: Public.com vs. Fidelity (2026): Fees, Options and Accounts | TopMoneyApps
+Author: Mike Van Kempen
+Updated: December 2026
+Summary: Fidelity has a TopMoneyApps score of 4.93/5 and Public.com 4.12/5. Comparison of trading costs, options, PFOF, crypto, bonds, cash, margin, accounts and fees.
+Key facts: Both $0 online U.S. stocks/ETFs. Options: Fidelity $0.65/contract; Public $0 commission plus $0.06-$0.18/contract rebate if enrolled, index options $0.35. Margin: Public 5.15% up to $50K; Fidelity 12.075% under $25K (effective Sept 18, 2026). Transfer out: Public $100, Fidelity $0. Cash: Public HYCA 3.30% APY (3.75% with Reserve, $20/month or $200/year) as of Sept 17, 2026, FDIC up to $5M; Fidelity SPAXX 7-day yield 3.64% as of Dec 1, 2026. Crypto: Fidelity 1%; Public $0.49 (up to $10) to 1.25% (over $500). Fractional shares $1 (Fidelity) vs $5 (Public). Public IRA match 1% (4% with Reserve). Fidelity: ZERO index funds, HSA, 529, Youth Account 13-17, solo 401(k), 24/7 phone, 216 Investor Centers. Both receive payment for order flow on some orders (Fidelity Q2 2026 Rule 606 report). App Store (Dec 2026): Fidelity 4.8, Public 4.7. Verdict: Fidelity for most long-term investors; Public for options and margin traders.
+Key FAQs: Is Public.com or Fidelity better? Does Fidelity or Public charge for options trades? Do Public and Fidelity take payment for order flow? Which pays more on cash, Public or Fidelity? Does Public.com charge to transfer out?
+
 ### Robinhood vs. Public.com
 URL: https://topmoneyapps.com/robinhood-vs-public.html
 Title: Robinhood vs. Public.com (2026): Fees, Cash APY and IRA Match | TopMoneyApps
@@ -2128,6 +2137,15 @@ Updated: November 2026
 Summary: Vanguard has a TopMoneyApps score of 4.35/5 and Betterment 4.13/5. Vanguard Digital Advisor charges a 0.20% gross advisory fee for index portfolios (0.25% active/index), with an estimated net cost of about $15-$16 a year per $10,000 in an all-index portfolio, no advisory fee for the first 90 days, and a $100 minimum. Betterment charges $5 a month, or 0.25% a year with $24,000+ or $200+ monthly recurring deposits; Premium costs 0.65% with a $100,000 minimum and CFP access. Betterment has no minimum balance ($10 per ACH deposit). Both offer tax-loss harvesting in taxable accounts. Vanguard rebalances at more than 5% drift; Betterment generally at 3%. Betterment Cash Reserve: 3.50% APY as of Sept. 21, 2026 plus a promotional 0.75% boost through April 16, 2027. SEC fined Betterment $9 million in April 2023 over tax-loss harvesting disclosures; Vanguard agreed to pay $106.41 million in January 2025 over target-date fund disclosures. App Store (Nov. 2026): Vanguard 4.6, Betterment 4.8.
 Key FAQs: Is Vanguard Digital Advisor cheaper than Betterment? What is the minimum for Vanguard Digital Advisor and Betterment? Does Vanguard Digital Advisor do tax-loss harvesting? Can you talk to a financial advisor at Betterment or Vanguard? Which accounts can you open at Betterment and Vanguard Digital Advisor?
 
+### Wealthfront vs. Vanguard Digital Advisor (2026): Fees Compared
+URL: https://topmoneyapps.com/wealthfront-vs-vanguard.html
+Title: Wealthfront vs. Vanguard Digital Advisor (2026): Fees Compared | TopMoneyApps
+Author: Mike Van Kempen
+Updated: December 2026
+Summary: Vanguard has a TopMoneyApps score of 4.35/5 and Wealthfront 4.13/5. Comparison of advisory fees, minimums, tax-loss harvesting, portfolios, account types, cash and advice.
+Key facts: Vanguard Digital Advisor: 0.20% gross fee all-index/ESG (0.25% active/index), est. net ~$15-$16 per $10,000 a year for all-index, $100 minimum ($5 eligible 401(k)s), no advisory fee first 90 days, rebalances at >5% drift; Personal Advisor from $50,000 at 0.35% gross. Wealthfront: 0.25% for Wealthfront Portfolio, $500 minimum; Bond Ladder 0.15%, S&P 500 Direct 0.09%, Nasdaq-100 Direct 0.12% ($5,000 min); no new Stock Investing Accounts since Oct 15, 2026; Cash Account 3.55% base APY as of Nov 13, 2026, FDIC up to $8M individual/$16M joint via partner banks; 529, custodial, trust accounts; up to 10% crypto trusts; Portfolio Line of Credit from $25,000, up to 30%. Both include tax-loss harvesting; no human advisors in either robo. SEC fined Wealthfront $250,000 (Dec 2018); Vanguard $106.41M target-date settlement (Jan 2025). App Store (Dec 2026): Vanguard 4.6, Wealthfront 4.8. Verdict: Vanguard for lowest cost; Wealthfront for more features.
+Key FAQs: Is Wealthfront or Vanguard Digital Advisor cheaper? What is the minimum to open Wealthfront or Vanguard Digital Advisor? Do Wealthfront and Vanguard Digital Advisor offer tax-loss harvesting? Can you talk to a human advisor at Wealthfront or Vanguard? Does Wealthfront have a cash account?
+
 ### How Personal Loans Work: Rates, Fees and Terms
 URL: https://topmoneyapps.com/personal-loan-explained.html
 Title: How Personal Loans Work: Rates, Fees and Terms | TopMoneyApps
@@ -2316,3 +2334,12 @@ Updated: December 2026
 Summary: U.S. bankruptcy filing statistics from the Administrative Office of the U.S. Courts: 2026 totals, business vs. nonbusiness, by chapter, filings by year since 1990, the recent rise since 2022 and filings by federal circuit.
 Key facts: U.S. Courts Table F: 621,111 filings in 12 months ending Sep 30, 2026, +11.4% from 557,376. Table F-2: nonbusiness 594,057 (Ch7 375,784, Ch13 217,740, Ch11 533); business 27,054; Ch7 391,386, Ch13 219,116, Ch11 9,986, Ch12 361. Table 7.3 (years ending Sep 30): 2025 557,376; 2020 612,561; 2015 860,182; 2010 1,596,355; 2005 1,782,643; 2000 1,262,102; 1995 883,457; 1990 725,484 (June). Years ending June: 2022 380,634 (low), 2023 418,724, 2024 486,613, 2025 542,529, 2026 608,511. Highest circuits FY2026: 11th 108,062, 9th 106,393, 6th 88,130; lowest 1st 14,792.
 Key FAQs: How many bankruptcies were filed in 2026? Are bankruptcies increasing? What year had the most bankruptcy filings? What is the most common type of bankruptcy? How many business bankruptcies were filed in 2026?
+
+### Poverty Rate by State 2026: All 50 States Ranked (Census)
+URL: https://topmoneyapps.com/poverty-rate-by-state-2026.html
+Title: Poverty Rate by State 2026: All 50 States Ranked (Census) | TopMoneyApps
+Author: Mike Van Kempen
+Updated: December 2026
+Summary: State poverty rates for all 50 states and DC from the Census Bureau's 2025 American Community Survey (ACS brief ACSBR-029, Oct 2026), with 2024 comparisons, significant changes, ACS vs. official CPS ASEC rates, 2025 poverty thresholds and other measures.
+Key facts: U.S. ACS poverty rate 11.8% in 2025 (39.3 million people), down from 12.1% in 2024, lowest since 2005. Lowest: New Hampshire 6.2%, Utah 8.6%, New Jersey 8.7%. Highest: Louisiana 18.1%, Mississippi 18.0% (statistical tie), West Virginia 16.0%, Kentucky 15.9%, DC 15.9%, New Mexico 15.5%, Arkansas 15.0%. Significant decreases in 11 states (CA, CT, FL, MI, MO, NH, NC, ND, RI, TN, TX); significant increase only in South Dakota (+1.4 to 11.8%); 16 states below 10%. Official CPS ASEC rate 10.2% in 2025 (34.5 million). SPM 13.1%. Child poverty 13.4% (historic low). 2025 weighted average threshold: $32,970 for four, $16,330 for one.
+Key FAQs: Which state has the highest poverty rate? Which state has the lowest poverty rate? What is the U.S. poverty rate? How many states have a poverty rate below 10%? What income counts as poverty for a family of four?
