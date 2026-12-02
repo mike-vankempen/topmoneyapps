@@ -75,11 +75,13 @@ Format: `| scheduled (America/Chicago) | cycle | file | Buffer post ID | first w
 | 2026-12-01 21:00 | 1 | hours-of-life.html | 6b0f1eacdfc081cb313b348f | You don't really pay for things with money. You pay with the hours of your life... |
 | 2026-12-01 22:00 | 1 | trust-and-will-review.html | 6b0f1ead9167db00b23b4dad | Estate planning documents without $1,000–$3,000 in attorney fees... (life-insurance page, kept link on fact slot) |
 | 2026-12-01 23:00 | 1 | best-high-yield-savings.html | 6b0f1eadb1ec587c3681edec | [fact] As of November 2026, Wealthfront Cash paid 3.55% APY and Marcus 3.50%... |
-| 2026-12-02 00:00 | 1 | pension-vs-401k.html | 6b0f8edf5cc14d2c86bf0973 | A pension promises a set monthly benefit in retirement. A 401(k) doesn't promise any specific amount... |
-| 2026-12-02 01:00 | 1 | renters-insurance-explained.html | 6b0f8ee0f77e1a4f4aa80b7f | [fact] Your landlord's insurance covers the building, not your stuff... |
-| 2026-12-02 02:00 | 1 | umbrella-insurance-explained.html | 6b0f8ee0c64318af526336f4 | What happens when a liability claim is bigger than your auto or homeowners limit?... |
-| 2026-12-02 03:00 | 1 | roth-conversion-explained.html | 6b0f8ee05cc14d2c86bf09d8 | [fact] Converting a traditional IRA to a Roth? Since 2018 there's no undo... |
-| 2026-12-02 04:00 | 1 | 401k-loan-vs-hardship-withdrawal.html | 6b0f8ee1a547c92df838e362 | Need cash from your 401(k)? A plan loan is generally capped at the lesser of $50,000 or 50%... |
-| 2026-12-02 05:00 | 1 | self-employment-tax-2026.html | 6b0f8ee15cc14d2c86bf09ff | [fact] Self-employed? The 2026 self-employment tax rate is 15.3%... |
-| 2026-12-02 06:00 | 1 | emergency-fund-calculator.html | 6b0f8ee1667b9591ec07024f | How big should your emergency fund be? This free calculator works it out from two inputs... |
-| 2026-12-02 07:00 | 1 | best-cd-rates.html | 6b0f8ee2c64318af52633727 | [fact] 1-year CD rates as of November 9, 2026: Bread Savings paid 4.45% APY and Marcus 4.40%... |
+
+(2026-12-01 ~23:00 CT: cadence changed at Mike's request from hourly to 4 posts a day at 9 AM, 12 PM, 4 PM and 8 PM CT. The Dec 2 0:00-7:00 hourly posts were re-timed below; 401k-loan-vs-hardship-withdrawal, self-employment-tax-2026, emergency-fund-calculator and best-cd-rates were deleted from Buffer before posting and stay in the queue for the next refill.)
+| 2026-12-02 09:00 | pool:life | is-life-insurance-taxable.html | 6b0fa547f77e1a4f4ab090f2 | Life insurance through work has a tax wrinkle: employers can provide up to $50,000 of group-term coverage tax-free... |
+| 2026-12-02 12:00 | pool:monarch | ynab-vs-monarch-money.html | 6b0fa547667b9591ec0f7b77 | Choosing between YNAB and Monarch Money? They serve very different budgeting styles... (pool kept link on fact slot) |
+| 2026-12-02 16:00 | 1 | pension-vs-401k.html | 6b0f8edf5cc14d2c86bf0973 | [fact] A pension promises a set monthly benefit in retirement; a 401(k) doesn't promise any specific amount... |
+| 2026-12-02 20:00 | 1 | renters-insurance-explained.html | 6b0f8ee0f77e1a4f4aa80b7f | Your landlord's insurance covers the building, not your belongings, so renters need their own policy... |
+| 2026-12-03 09:00 | pool:life | how-to-file-a-life-insurance-claim.html | 6b0fa547667b9591ec0f7b9e | The NAIC's free Life Insurance Policy Locator has matched more than $16.9 billion in benefits... (pool kept link on fact slot) |
+| 2026-12-03 12:00 | pool:monarch | monarch-vs-empower.html | 6b0fa548c64318af526b9b52 | Monarch Money or Empower? Monarch was designed by former Mint engineers... (pool kept link on fact slot) |
+| 2026-12-03 16:00 | 1 | umbrella-insurance-explained.html | 6b0f8ee0c64318af526336f4 | [fact] A personal umbrella policy kicks in once you hit the liability limit on your auto, homeowners or renters policy... |
+| 2026-12-03 20:00 | 1 | roth-conversion-explained.html | 6b0f8ee05cc14d2c86bf09d8 | Converting a traditional IRA to a Roth? Since 2018 there's no undo... |

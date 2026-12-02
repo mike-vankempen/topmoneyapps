@@ -27,4 +27,39 @@ Format: `| scheduled (America/Chicago) | cycle | file | Buffer post ID | hook |`
 | 2026-12-07 19:00 | 1 | how-to-save-for-a-house.html | 6b0dccf9970c736ddb664ad9 | 20% down on the median home: $83,340?! (video how-to-save-for-a-house-1.mp4) |
 | 2026-12-08 19:00 | 1 | apr-vs-apy.html | 6b0f8f2e4d8d8b8a735c9fd5 | Banks charged 22.36% on cards assessed interest?! (video apr-vs-apy-1.mp4) |
 
+(2026-12-01 ~23:00 CT: cadence changed at Mike's request to two videos a day, 12:00 PM and 7:00 PM CT, queue kept at 10 scheduled posts. Rows stay in queue order; the 12 PM videos below fill Dec 2–4.)
+| — | skip | 401k-vs-roth-ira.html | — | contribution limits, not a striking cost |
+| — | skip | how-to-roll-over-a-401k.html | — | rollover rules, no striking dollar figure |
+| — | skip | backdoor-roth-ira.html | — | income/contribution limits, not a striking cost |
+| — | skip | what-is-an-index-fund.html | — | explainer, no striking number |
+| — | skip | etf-vs-mutual-fund.html | — | explainer, no striking cost |
+| — | skip | what-is-a-brokerage-account.html | — | SIPC/margin limits, not a striking cost |
+| — | skip | dollar-cost-averaging.html | — | investment-return stat, not a bill/price/wage |
+| — | skip | 529-plan-explained.html | — | withdrawal/rollover limits, not a striking cost |
+| — | skip | ynab-review.html | — | app review |
+| 2026-12-02 12:00 | 1 | how-to-file-a-life-insurance-claim.html | 6b0fa69b5cc14d2c86c84a75 | A free locator has matched $16.9B+ in life insurance?! (video how-to-file-a-life-insurance-claim-1.mp4) |
+| — | skip | sinking-funds.html | — | worked example, not a striking stat |
+| — | skip | money-market-account-vs-high-yield-savings.html | — | FDIC limit, not a striking cost |
+| — | skip | life-insurance-through-work.html | — | tax rule threshold, not a striking cost |
+| — | skip | i-bonds.html | — | purchase limit, not a striking cost |
+| — | skip | treasury-bills.html | — | purchase denominations, no striking stat |
+| — | skip | chime-vs-sofi.html | — | app comparison |
+| — | skip | chase-sapphire-reserve-vs-amex-platinum.html | — | card comparison |
+| — | skip | average-life-insurance-cost-by-age-2026.html | — | video made but not posted: the 1.22x zoom cut off the right edge of the highlighted line; retry on a later cycle with a shorter takeaway |
+| — | skip | how-to-freeze-your-credit.html | — | how-to, no striking number |
+| — | skip | how-to-dispute-a-credit-report-error.html | — | how-to, no striking number |
+| — | skip | life-insurance-beneficiary-guide.html | — | SSI thresholds, not a striking cost |
+| — | skip | how-credit-utilization-works.html | — | worked example, not a striking stat |
+| — | skip | hard-inquiry-vs-soft-inquiry.html | — | explainer, no striking number |
+| — | skip | best-budgeting-apps.html | — | app list |
+| — | skip | accidental-death-vs-life-insurance.html | — | explainer, no striking number |
+| — | skip | secured-credit-card-explained.html | — | deposit amounts, not a striking cost |
+| 2026-12-04 12:00 | 1 | average-water-bill-by-state-2026.html | 6b0fa69cf77e1a4f4ab14104 | The median water and sewer bill is $88 a month?! (video average-water-bill-by-state-2026-1.mp4) |
+| — | skip | best-app-stock-trading.html | — | app list |
+| — | skip | best-app-etf-investing.html | — | app list |
+| — | skip | best-app-dividend-investing.html | — | app list |
+| — | skip | best-app-crypto-investing.html | — | app list |
+| — | skip | best-app-retirement-ira.html | — | app list |
+| 2026-12-03 12:00 | 1 | final-expense-life-insurance.html | 6b0fa69c4d8d8b8a7365d5f3 | The median funeral with burial cost $8,300 in 2023?! (video final-expense-life-insurance-1.mp4) |
+
 (2026-11-30: cadence changed to one video a day at 7:00 PM CT; the five posts above dated Dec 1–5 were moved from Nov 30 1–5 PM.)

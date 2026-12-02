@@ -1,10 +1,10 @@
-# Social posting rules (Threads hourly, Pinterest 4 pins a day, TikTok once a day)
+# Social posting rules (Threads 4 a day, Pinterest 4 pins a day, TikTok twice a day)
 
 **X is stopped (2026-11-29).** Mike disconnected the X channel in Buffer to free the
 slot for TikTok. Never schedule anything on X and never call Buffer with the old X
 channel ID. `social-log.md` is kept only as the history of past X posts; do not
 append to it. Everything below that was written for X now applies to Threads, the
-hourly channel, with Threads' own log (`social-log-threads.md`) as the source of
+main text channel, with Threads' own log (`social-log-threads.md`) as the source of
 truth.
 
 Posts go out through Buffer (organization "My organization"). Threads channel
@@ -19,9 +19,12 @@ at most 10 scheduled posts per channel at a time, so a refill run tops the queue
 3. Add new articles to the queue: any page in `sitemap.xml` that is not in
    `_automation/social-queue.txt` and is not excluded below goes into the queue
    right after the last article already posted, so new articles go out soon.
-4. Fill the queue back up to 10 scheduled posts. Each new post is scheduled one hour
-   after the previous one, on the hour, in America/Chicago time (`customScheduled`,
-   `schedulingType: automatic`). If nothing is scheduled, start at the next full hour.
+4. Fill the queue back up to 10 scheduled posts (about 2.5 days). Threads posts 4 times
+   a day (changed from hourly on 2026-12-01 at Mike's request) at 9:00 AM, 12:00 PM,
+   4:00 PM and 8:00 PM America/Chicago (`customScheduled`, `schedulingType: automatic`).
+   Each new post takes the next of these slots after the latest scheduled one; if
+   nothing is scheduled, start at the next of these slots after now. Never schedule
+   Threads posts at other times.
 5. Take articles in `social-queue.txt` order, starting after the last slug in
    `_automation/social-log-threads.md` whose cycle column is a number (pool posts, below,
    do not move this pointer). After the last article, wrap to the top and increase
@@ -55,7 +58,9 @@ Mike's affiliate links.
   that happen to be a pool page). If the day has no life-insurance post, the first
   slot you schedule that day between 9:00 AM and 8:00 PM goes to the next page in
   the life-insurance pool; if it has no Monarch post, the next such slot goes to the
-  next page in the Monarch pool. Those slots replace the regular queue article for
+  next page in the Monarch pool. With the 4-a-day schedule this normally makes 9:00 AM
+  the life-insurance post and 12:00 PM the Monarch post, with 4:00 PM and 8:00 PM taking
+  queue articles. Those slots replace the regular queue article for
   that hour; the queue simply continues in the following slot.
 - Rotation: pick the pool page after the last one logged with that pool's cycle
   value, wrapping to the top. Skip a page that was posted (by pool or queue) in the
@@ -113,11 +118,12 @@ Every other post is a "fact post" with no link, to improve reach.
 - Anything during a breaking news event that would make the post look tone-deaf;
   if in doubt, skip that hour and note it.
 
-## Threads (@top.money.apps): the hourly channel
+## Threads (@top.money.apps): 4 posts a day
 
 Buffer channel "top.money.apps", service Threads, channel ID `6b0b92ba8541f09ecbddae78`.
 Until 2026-11-29 Threads mirrored X; since X was stopped, Threads runs on its own
-using the refill steps, daily mix and link/fact alternation above.
+using the refill steps, daily mix and link/fact alternation above. It posted hourly until
+2026-12-01; since then it posts 4 times a day at 9 AM, 12 PM, 4 PM and 8 PM CT.
 
 - Every caption is new text, different from every earlier Threads post and every
   old X post for the same page: a different hook or a different takeaway.
@@ -142,7 +148,7 @@ board if Mike adds more and `get_channel` lists them).
 - Cadence: 4 pins a day at 9:00 AM, 12:00 PM, 4:00 PM and 8:00 PM America/Chicago
   (`customScheduled`). Each refill run keeps pins scheduled through the end of the
   next calendar day (at most 8 Pinterest posts scheduled). Pinterest slots are
-  separate from the Threads hourly slots.
+  scheduled separately from the Threads posts (both use 9 AM, 12 PM, 4 PM and 8 PM).
 - Daily mix: the 9:00 AM pin goes to the next life-insurance pool page and the
   12:00 PM pin to the next Monarch pool page (same pools and order as above, with
   their own rotation in the Pinterest log). 4:00 PM and 8:00 PM pins take articles
@@ -176,11 +182,13 @@ Buffer channel "topmoneyapps", service TikTok, channel ID `6b0cdba58541f09ecbeeb
 Goal: grow followers. Short "screen recording" videos of one striking stat, with a
 reaction hook, an original lo-fi beat and a "Follow for daily money facts" banner.
 
-- Cadence (changed 2026-11-30 at Mike's request; was hourly): ONE video a day at
-  7:00 PM America/Chicago, `customScheduled`, `schedulingType: automatic`. Keep
-  TikTok scheduled through the next 7 calendar days (at most 7 scheduled TikTok
-  posts), one per day, continuing from the latest scheduled day. Never schedule two
-  TikTok posts on the same calendar day (check `social-log-tiktok.md` for the day).
+- Cadence (changed 2026-12-01 at Mike's request; was one a day at 7 PM, and hourly
+  before 2026-11-30): TWO videos a day, at 12:00 PM and 7:00 PM America/Chicago,
+  `customScheduled`, `schedulingType: automatic`. Keep the TikTok queue filled to 10
+  scheduled posts (Buffer's per-channel limit, about 5 days), each new video taking the
+  next free 12 PM / 7 PM slot after the latest scheduled one. Never schedule more than
+  two TikTok posts on one calendar day, or two in the same slot (check
+  `social-log-tiktok.md` for the day).
 - Topics: take articles in `social-queue.txt` order with TikTok's own pointer (last
   numbered row in `social-log-tiktok.md`), wrapping and increasing the cycle number.
   Use a page only if one of its Key Takeaways has a plain, striking number a general
