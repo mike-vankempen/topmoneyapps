@@ -1,4 +1,12 @@
-# Social posting rules (Threads 4 a day, Pinterest 4 pins a day, TikTok twice a day)
+# Social posting rules (Pinterest 4 pins a day, TikTok twice a day; Threads and X stopped)
+
+**Threads is stopped (2026-12-02).** At Mike's request, after Buffer lost authorization
+to post (the account may have been banned), every Threads post was deleted from Buffer
+and Threads was removed from the scheduled refill. Never schedule anything on Threads
+(channel ID `6b0b92ba8541f09ecbddae78`) until Mike says otherwise. The Threads sections
+below are kept only as history; `social-log-threads.md` is now read-only, but still
+check it (and `social-log.md`) so new pin and TikTok text never repeats an old post.
+The Monarch / life-insurance daily mix and the pool rotations still apply to Pinterest.
 
 **X is stopped (2026-11-29).** Mike disconnected the X channel in Buffer to free the
 slot for TikTok. Never schedule anything on X and never call Buffer with the old X
