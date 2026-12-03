@@ -190,14 +190,14 @@ described neutrally from its own site: no score or rank, it is not in scores.jso
 - [x] poverty-rate-by-state-2026 — Poverty Rate by State (Census) — stats — stats (check federal-poverty-level-2026.html first)
 - [x] wealthfront-vs-vanguard — Wealthfront vs. Vanguard Digital Advisor — comparison — comparisons (check betterment-vs-vanguard.html first)
 - [x] public-vs-fidelity — Public.com vs. Fidelity — comparison — comparisons
-- [ ] m1-finance-vs-schwab — M1 Finance vs. Charles Schwab — comparison — comparisons
-- [ ] empower-vs-copilot — Empower vs. Copilot — comparison — comparisons
-- [ ] fundrise-vs-groundfloor — Fundrise vs. Groundfloor — comparison — comparisons
+- [x] m1-finance-vs-schwab — M1 Finance vs. Charles Schwab — comparison — comparisons
+- [x] empower-vs-copilot — Empower vs. Copilot — comparison — comparisons
+- [ ] fundrise-vs-groundfloor — Fundrise vs. Groundfloor — comparison — comparisons — dropped 2026-12-03 (not published): key Groundfloor facts (FY2025 Form 1-K going-concern paragraph and loan-status table) could not be opened with WebFetch this run, and fundrise.com minimum/liquidity/App Store pages were blocked; retry next run, and frame Groundfloor risk facts from the 1-K neutrally (see published-log)
 
 ## Added 2026-12-02 (check overlap with existing pages before claiming)
 
-- [ ] capital-loss-carryover — Capital Loss Carryover: How the $3,000 Limit Works — explainer — money-guides (taxes) (check capital-gains-tax-rates-2026.html and wash-sale-rule.html first)
-- [ ] qualified-charitable-distribution — Qualified Charitable Distributions (QCDs) From an IRA — explainer — investing-guides (retirement) (check required-minimum-distributions-2026.html and year-end-tax-moves-2026.html first)
+- [-] capital-loss-carryover — Capital Loss Carryover: How the $3,000 Limit Works — explainer — money-guides (taxes) (check capital-gains-tax-rates-2026.html and wash-sale-rule.html first) — skipped 2026-12-03: main query overlaps capital-gains-tax-rates-2026.html ("$3,000 loss rule" section, meta description and FAQ) and wash-sale-rule.html (Topic 409 carryforward paragraph)
+- [x] qualified-charitable-distribution — Qualified Charitable Distributions (QCDs) From an IRA — explainer — investing-guides (retirement) (check required-minimum-distributions-2026.html and year-end-tax-moves-2026.html first)
 - [ ] mega-backdoor-roth — Mega Backdoor Roth: After-Tax 401(k) Contributions Explained — explainer — investing-guides (retirement) (check backdoor-roth-ira.html and roth-conversion-explained.html first)
 - [ ] rule-72t-sepp — Rule 72(t): Early Withdrawals With Substantially Equal Payments — explainer — investing-guides (retirement)
 - [ ] rule-of-55 — The Rule of 55: Penalty-Free 401(k) Withdrawals After Leaving a Job — explainer — investing-guides (retirement) (check 401k-loan-vs-hardship-withdrawal.html first)
@@ -216,3 +216,26 @@ described neutrally from its own site: no score or rank, it is not in scores.jso
 - [ ] charge-off-vs-collections — Charge-Offs vs. Collections: How They Affect Your Credit — explainer — money-guides (credit)
 - [ ] long-term-care-insurance-explained — Long-Term Care Insurance Explained: Costs and Coverage — explainer — money-guides (insurance)
 - [ ] pet-insurance-explained — Pet Insurance Explained: What It Covers and Costs — explainer — money-guides (insurance) (check average-cost-of-owning-a-dog-2026.html first)
+
+## Added 2026-12-03 (check overlap with existing pages before claiming)
+
+- [ ] irmaa-brackets-2027 — Medicare IRMAA Brackets for 2027: Income Limits and Surcharges — explainer — money-guides (planning) (check medicare-part-b-premium-2027.html first)
+- [ ] estimated-tax-payments-2027 — Estimated Tax Payments: 2027 Due Dates and Safe Harbor Rules — explainer — money-guides (taxes)
+- [ ] w2-vs-1099 — W-2 vs. 1099: How Employees and Contractors Are Taxed — explainer — money-guides (taxes) (check self-employment-tax-2026.html first)
+- [ ] kiddie-tax-2026 — Kiddie Tax 2026: How a Child's Investment Income Is Taxed — explainer — money-guides (taxes)
+- [ ] roth-ira-income-limits-2027 — Roth IRA Income Limits for 2027 — explainer — investing-guides (retirement) (check 2026-contribution-limits.html first)
+- [ ] ira-contribution-deadline — IRA Contribution Deadline: Contributing for Last Year by April — explainer — investing-guides (retirement)
+- [ ] hsa-contribution-limits-2027 — HSA Contribution Limits for 2027 — explainer — money-guides (taxes) (check hsa-vs-fsa.html first)
+- [ ] cd-ladder — How to Build a CD Ladder — how-to — money-guides (saving) (check best-cd-rates.html first)
+- [ ] fafsa-explained — FAFSA Explained: Deadlines, Student Aid Index and What Counts — explainer — money-guides (planning) (check 529-plan-explained.html first)
+- [ ] goodwill-letter-late-payment — How a Late Payment Affects Your Credit and Whether a Goodwill Letter Helps — explainer — money-guides (credit)
+- [ ] what-is-a-credit-limit-increase — Credit Limit Increases: Hard vs. Soft Pulls and Utilization — explainer — money-guides (credit) (check how-credit-utilization-works.html first)
+- [ ] social-security-survivor-benefits — Social Security Survivor Benefits: Who Qualifies and How Much — explainer — money-guides (planning)
+- [ ] spousal-rollover-ira — Inheriting an IRA From a Spouse: Rollover vs. Inherited IRA — explainer — investing-guides (retirement) (check inherited-ira-rules.html first)
+- [ ] tax-on-crypto-2026 — How Crypto Is Taxed in 2026, Including Form 1099-DA — explainer — investing-guides (by strategy)
+- [ ] treasury-i-bond-vs-tips — I Bonds vs. TIPS: Inflation Protection Compared — explainer — investing-guides (getting started) (check i-bonds.html and treasury-bills.html first)
+- [ ] average-gas-bill-by-state-2026 — Average Natural Gas Bill by State (EIA data) — stats — stats (check average-heating-bill-winter-2026.html first)
+- [ ] household-debt-statistics-2026 — Household Debt Statistics (New York Fed data) — stats — stats (check average-american-debt-2026.html first)
+- [ ] personal-loan-interest-rates-2026 — Average Personal Loan Interest Rates (Federal Reserve G.19) — stats — stats (check personal-loan-explained.html first)
+- [ ] vanguard-vs-schwab — Vanguard vs. Charles Schwab — comparison — comparisons (check fidelity-vs-vanguard.html first)
+- [ ] rocket-money-vs-empower — Rocket Money vs. Empower — comparison — comparisons

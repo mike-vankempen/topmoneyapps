@@ -195,6 +195,24 @@ Summary: Fidelity has a TopMoneyApps score of 4.93/5 and Public.com 4.12/5. Comp
 Key facts: Both $0 online U.S. stocks/ETFs. Options: Fidelity $0.65/contract; Public $0 commission plus $0.06-$0.18/contract rebate if enrolled, index options $0.35. Margin: Public 5.15% up to $50K; Fidelity 12.075% under $25K (effective Sept 18, 2026). Transfer out: Public $100, Fidelity $0. Cash: Public HYCA 3.30% APY (3.75% with Reserve, $20/month or $200/year) as of Sept 17, 2026, FDIC up to $5M; Fidelity SPAXX 7-day yield 3.64% as of Dec 1, 2026. Crypto: Fidelity 1%; Public $0.49 (up to $10) to 1.25% (over $500). Fractional shares $1 (Fidelity) vs $5 (Public). Public IRA match 1% (4% with Reserve). Fidelity: ZERO index funds, HSA, 529, Youth Account 13-17, solo 401(k), 24/7 phone, 216 Investor Centers. Both receive payment for order flow on some orders (Fidelity Q2 2026 Rule 606 report). App Store (Dec 2026): Fidelity 4.8, Public 4.7. Verdict: Fidelity for most long-term investors; Public for options and margin traders.
 Key FAQs: Is Public.com or Fidelity better? Does Fidelity or Public charge for options trades? Do Public and Fidelity take payment for order flow? Which pays more on cash, Public or Fidelity? Does Public.com charge to transfer out?
 
+### M1 Finance vs. Charles Schwab (2026): Fees, Cash and Trading
+URL: https://topmoneyapps.com/m1-finance-vs-schwab.html
+Title: M1 Finance vs. Charles Schwab (2026): Fees, Cash and Trading | TopMoneyApps
+Author: Mike Van Kempen
+Updated: December 2026
+Summary: Charles Schwab has a TopMoneyApps score of 4.93/5 and M1 Finance 3.92/5. Comparison of fees, minimums, trade execution, fractional shares, cash, margin, account types, crypto and transfer fees.
+Key facts: Both $0 online U.S. stocks/ETFs. M1 $3/month platform or IRA fee unless $10,000+ in M1 assets; $100 first deposit ($500 IRA). Schwab no fees to open/maintain, no minimum. M1 trade windows ~9:30 a.m. and ~3 p.m. ET; Schwab market hours, extended hours, 24/5 on thinkorswim. Cash: M1 High-Yield Cash 3.35% APY (Sept. 2026); Schwab bank sweep 0.01% APY (Dec. 2, 2026), SWVXX 7-day yield 3.82% (Dec. 1, 2026). Margin: M1 5.90%; Schwab 12.075% under $25K (base 10.25% since Sept. 18, 2026). Options: M1 not supported; Schwab $0.65/contract. Schwab Intelligent Portfolios $5,000 min, no advisory fee. Transfer out: M1 $100 ($200 IRA), Schwab $50 full.
+Key FAQs: Is M1 Finance or Schwab cheaper? Does M1 Finance let you trade in real time? Which pays more on cash, M1 or Schwab? Can I trade options or mutual funds on M1 Finance? Does Schwab have something like M1's automated portfolios?
+
+### Empower vs. Copilot Money (2026): Free Tracker or Paid Budget?
+URL: https://topmoneyapps.com/empower-vs-copilot.html
+Title: Empower vs. Copilot Money (2026): Free Tracker or Paid Budget? | TopMoneyApps
+Author: Mike Van Kempen
+Updated: December 2026
+Summary: Empower has a TopMoneyApps score of 4.33/5 and Copilot 3.58/5 in budgeting. Comparison of price, platforms, budgeting, net worth and retirement tools, sharing, security and each app's trade-offs.
+Key facts: Empower Personal Dashboard free, no paid version; one overall monthly spending target; iOS, Android, web. Empower Personal Strategy advisory from $100,000, 0.89%/yr up to $999,999. Copilot $109 billed yearly (limited-time offer, normally $119) on copilot.money in Dec. 2026, $18/month in-app on App Store, 1-month free trial; web, iPhone, iPad, Mac, no Android; category budgets with rollovers; Households (up to 3 people) since Dec. 2, 2026. App Store (Dec. 2026): Empower 4.6 (47K), Copilot 4.8 (31K).
+Key FAQs: Is Empower really free? How much does Copilot Money cost? Is Copilot Money available on Android? Which is better for budgeting, Empower or Copilot? Can couples share Copilot or Empower?
+
 ### Robinhood vs. Public.com
 URL: https://topmoneyapps.com/robinhood-vs-public.html
 Title: Robinhood vs. Public.com (2026): Fees, Cash APY and IRA Match | TopMoneyApps
@@ -2235,6 +2253,15 @@ Updated: December 2026
 Summary: Explainer on converting a traditional IRA or pre-tax 401(k) money to a Roth account: conversion methods, how the converted amount is taxed and reported, 2026 bracket example, no recharacterization, the separate 5-year rule, RMDs, estimated tax, in-plan Roth rollovers and Medicare IRMAA.
 Key facts: IRS Pub 590-A: three methods (rollover within 60 days, trustee-to-trustee, same-trustee); untaxed amounts included in gross income for the year converted; no 10% additional tax if properly and timely rolled over; one-rollover-per-year limit does not apply to conversions. No income limit since 2010 (previously MAGI $100,000 or less). Conversions made in 2018 or later cannot be recharacterized (TCJA). Pub 590-B: separate 5-year period per conversion starting the first day of the tax year of conversion; 10% tax on taxable converted amount withdrawn early unless 59 1/2 or another exception; ordering: contributions, then conversions FIFO, then earnings; no RMDs for original Roth IRA owner. RMDs cannot be converted. Reported on Form 1099-R and Form 8606 Part II. 2026 brackets (IR-2025-103): single 22% over $50,400, 24% over $105,700; MFJ 22% over $100,800, 24% over $211,400; standard deduction $16,100/$32,200. 2026 Part B standard premium $202.90; IRMAA starts above $109,000 single / $218,000 joint MAGI (2024 tax year, two-year lookback); top tier $689.90. In-plan Roth rollovers not subject to the 10% additional tax.
 Key FAQs: Is there an income limit for Roth conversions? Do I pay a penalty on a Roth conversion? Can I undo a Roth conversion? When is the deadline for a 2026 Roth conversion? Can I convert my required minimum distribution to a Roth IRA?
+
+### Qualified Charitable Distributions (QCDs): 2026 Rules
+URL: https://topmoneyapps.com/qualified-charitable-distribution.html
+Title: Qualified Charitable Distributions (QCDs): 2026 Rules | TopMoneyApps
+Author: Mike Van Kempen
+Updated: December 2026
+Summary: Explainer on giving directly from an IRA to charity: age rule, annual limits, one-time split-interest gift, eligible accounts and charities, year-end deadline, Form 1099-R and Form 1040 reporting, and 2026 charitable deduction changes.
+Key facts: Must be 70½ or older on the distribution date (IRS Pub 590-B). Limit $108,000 (2025), $111,000 (2026), $114,000 (2027, IRS Notice 2026-66), per person. One-time split-interest gift $55,000 (2026), $57,000 (2027). Excluded from income, counts toward RMD, no charitable deduction for the same amount. Not from 401(k)/403(b) or active SEP/SIMPLE IRAs; not to donor-advised funds or supporting organizations. Must leave the IRA by Dec. 31. Form 1099-R code Y optional for 2026. From 2026, non-itemizers can deduct up to $1,000 ($2,000 joint) of cash gifts (IRS).
+Key FAQs: What is the QCD limit for 2026? Can a QCD satisfy my required minimum distribution? Can I make a QCD to a donor-advised fund? Can I make a QCD from my 401(k)? When is the deadline for a 2026 QCD?
 
 ### 401(k) Loan vs. Hardship Withdrawal: Rules and Costs
 URL: https://topmoneyapps.com/401k-loan-vs-hardship-withdrawal.html
