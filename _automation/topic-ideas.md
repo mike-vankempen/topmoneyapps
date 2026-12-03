@@ -198,9 +198,9 @@ described neutrally from its own site: no score or rank, it is not in scores.jso
 
 - [-] capital-loss-carryover — Capital Loss Carryover: How the $3,000 Limit Works — explainer — money-guides (taxes) (check capital-gains-tax-rates-2026.html and wash-sale-rule.html first) — skipped 2026-12-03: main query overlaps capital-gains-tax-rates-2026.html ("$3,000 loss rule" section, meta description and FAQ) and wash-sale-rule.html (Topic 409 carryforward paragraph)
 - [x] qualified-charitable-distribution — Qualified Charitable Distributions (QCDs) From an IRA — explainer — investing-guides (retirement) (check required-minimum-distributions-2026.html and year-end-tax-moves-2026.html first)
-- [ ] mega-backdoor-roth — Mega Backdoor Roth: After-Tax 401(k) Contributions Explained — explainer — investing-guides (retirement) (check backdoor-roth-ira.html and roth-conversion-explained.html first)
-- [ ] rule-72t-sepp — Rule 72(t): Early Withdrawals With Substantially Equal Payments — explainer — investing-guides (retirement)
-- [ ] rule-of-55 — The Rule of 55: Penalty-Free 401(k) Withdrawals After Leaving a Job — explainer — investing-guides (retirement) (check 401k-loan-vs-hardship-withdrawal.html first)
+- [x] mega-backdoor-roth — Mega Backdoor Roth: After-Tax 401(k) Contributions Explained — explainer — investing-guides (retirement) (check backdoor-roth-ira.html and roth-conversion-explained.html first)
+- [x] rule-72t-sepp — Rule 72(t): Early Withdrawals With Substantially Equal Payments — explainer — investing-guides (retirement)
+- [x] rule-of-55 — The Rule of 55: Penalty-Free 401(k) Withdrawals After Leaving a Job — explainer — investing-guides (retirement) (check 401k-loan-vs-hardship-withdrawal.html first)
 - [ ] social-security-spousal-benefits — Social Security Spousal Benefits: How Much a Spouse Can Get — explainer — money-guides (planning)
 - [ ] social-security-earnings-limit-2026 — Social Security Earnings Limit if You Work While Claiming — explainer — money-guides (planning) (check social-security-cola-2027.html first)
 - [ ] home-office-deduction — Home Office Deduction: Simplified vs. Regular Method — explainer — money-guides (taxes) (check self-employment-tax-2026.html first)
