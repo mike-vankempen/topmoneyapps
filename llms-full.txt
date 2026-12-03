@@ -1257,6 +1257,15 @@ Summary: The 2027 Social Security cost-of-living adjustment from the SSA (announ
 Key facts: COLA 3.6% for 2027 (2.8% for 2026). Applies to Social Security benefits payable January 2027 (nearly 72 million people) and SSI payments from December 31, 2026 (about 7.3 million); about 76 million total. Average retired worker $2,095 to $2,170/month (+$75); aged couple $3,238 to $3,355; aged widow(er) $1,936 to $2,005; all disabled workers $1,642 to $1,701. Taxable maximum $184,500 to $192,300. Earnings test under FRA $24,480 to $25,560 ($1 per $2); year reaching FRA $65,160 to $67,920 ($1 per $3). Max benefit at FRA $4,152 to $4,188. SSI individual $994 to $1,029, couple $1,491 to $1,544. Calculated from CPI-W Q3 2025 to Q3 2026.
 Key FAQs: What is the Social Security COLA for 2027? How much will my Social Security check go up in 2027? When will I get my 2027 COLA notice? What is the Social Security wage base for 2027? How is the Social Security COLA calculated?
 
+### Social Security Spousal Benefits: How Much a Spouse Can Get
+URL: https://topmoneyapps.com/social-security-spousal-benefits.html
+Title: Social Security Spousal Benefits: How Much a Spouse Can Get | TopMoneyApps
+Author: Mike Van Kempen
+Updated: December 2026
+Summary: A spouse can get up to 50% of the worker's primary insurance amount (benefit at full retirement age); claiming early permanently reduces it, to 32.5% at 62 for those born 1960 or later.
+Key facts: Eligibility: married at least 1 year and age 62+, or any age caring for the worker's child under 16 or disabled before 22; worker must be receiving benefits (SSA). Reduction 25/36 of 1% per month for up to 36 months before FRA, 5/12 of 1% per extra month (SSA Handbook 724); share of PIA for 1960+ births: 62 32.5%, 63 35.0%, 64 37.5%, 65 41.7%, 66 45.8%, 67 50.0% (SSA). Worker's delayed retirement credits don't raise the spousal benefit; spouse payments don't reduce the worker's benefit (SSA). Deemed filing for those born on or after Jan 2, 1954 (BBA 2015; POMS GN 00204.035). Divorced spouse: married 10+ years, 62+, unmarried; can apply on ex's record if divorced 2+ years even if ex hasn't applied (SSA, Oct 27, 2026). Social Security Fairness Act (signed Jan 5, 2025) ended GPO and WEP for benefits payable for Jan 2024 and later. 2027 earnings test $25,560/yr ($1 withheld per $2 over), $67,920 in FRA year ($1 per $3). Oct 2026: about 2.1 million spouses of retired workers averaged $988.19/mo; retired workers $2,092.17 (SSA snapshot). 2027 COLA 3.6%.
+Key FAQs: How much is the Social Security spousal benefit? Can I get my own benefit and a spousal benefit at the same time? Does my spouse have to be collecting for me to get spousal benefits? Does a spousal benefit reduce my husband's or wife's check? Should a spouse wait until 70 to claim spousal benefits?
+
 
 ---
 
@@ -2307,6 +2316,24 @@ Updated: December 2026
 Summary: Explainer on the 2026 self-employment tax: rate, who pays, the 92.35% factor, Social Security wage base, Additional Medicare Tax, step-by-step Schedule SE math with examples, the deduction for half of SE tax, QBI, estimated tax due dates and safe harbors, and optional methods.
 Key facts: SE tax 15.3% = 12.4% Social Security + 2.9% Medicare (IRS). Owed if net SE earnings are $400 or more ($108.28 church employee income). Applies to 92.35% of net earnings. Social Security wage base $184,500 (2026), $192,300 (2027) (SSA); W-2 Social Security wages count first. Medicare has no cap; Additional Medicare Tax 0.9% above $200,000 single/HOH, $250,000 MFJ, $125,000 MFS. Deduct one-half of SE tax on Schedule 1; QBI deduction does not reduce SE tax and is permanent under the 2025 law. Examples (TopMoneyApps math): $50,000 net profit = $7,064.78; $250,000 = $29,573.38 plus $277.88 Additional Medicare Tax (single). 2026 estimated tax due dates: Apr 15, Jun 15, Sep 15, 2026 and Jan 15, 2027; required if you expect to owe $1,000+; safe harbor 90% of 2026 tax or 100% of 2025 tax (110% if 2025 AGI over $150,000). 2026 optional methods cap $7,560. BLS: about 8.7 million unincorporated self-employed nonagricultural workers, October 2026.
 Key FAQs: What is the self-employment tax rate for 2026? Do I pay self-employment tax if I earn less than $400? Is self-employment tax in addition to income tax? Can I deduct self-employment tax? What is the Social Security wage base for 2027?
+
+### Home Office Deduction: Simplified vs. Regular Method
+URL: https://topmoneyapps.com/home-office-deduction.html
+Title: Home Office Deduction: Simplified vs. Regular Method | TopMoneyApps
+Author: Mike Van Kempen
+Updated: December 2026
+Summary: Self-employed people who use part of their home regularly and exclusively as their principal place of business can deduct it with the simplified method ($5 per square foot, up to 300 square feet, max $1,500) or the regular method (actual expenses on Form 8829); W-2 employees can't.
+Key facts: Simplified method $5/sq ft, max 300 sq ft ($1,500/yr); no depreciation, no carryover of excess over the gross income limit; mortgage interest and real estate taxes claimed in full on Schedule A (IRS). Regular method: business % = office area / home area; direct vs. indirect expenses; 39-year straight-line depreciation, land not depreciable (Pub 587); excess over income limit carries over (Form 8829 instructions); deduction reported on Schedule C line 30. Can switch methods year to year but not within a year (Topic 509). Daycare and inventory storage are exceptions to exclusive use. Home sale: up to $250,000/$500,000 exclusion, but gain equal to depreciation after May 6, 1997 can't be excluded (Pub 587). Employees can't claim a home office deduction; P.L. 119-21 made the suspension of miscellaneous itemized deductions permanent (IRS; CRS R48611).
+Key FAQs: How much is the simplified home office deduction? Can I take the home office deduction if I work from home for my employer? Can I switch between the simplified and regular methods? Does my home office have to be a separate room? Does the home office deduction affect taxes when I sell my house?
+
+### IRS Mileage Rate 2026: 72.5 and 76 Cents Per Mile
+URL: https://topmoneyapps.com/irs-mileage-rate-2026.html
+Title: IRS Mileage Rate 2026: 72.5 and 76 Cents Per Mile | TopMoneyApps
+Author: Mike Van Kempen
+Updated: December 2026
+Summary: The 2026 IRS business standard mileage rate is 72.5 cents per mile for Jan 1-Jun 30, 2026 and 76 cents from Jul 1, 2026 (Announcement 2026-11, fuel prices); medical/military moving 20.5 then 23.5 cents; charity 14 cents (set by Sec. 170(i)). No 2027 rate announced as of Dec 3, 2026.
+Key facts: Rates by year (business/medical-moving/charity, cents): 2026 H2 76/23.5/14; 2026 H1 72.5/20.5/14; 2025 70/21/14; 2024 67/21/14; 2023 65.5/22/14; 2022 H2 62.5/22/14; 2022 H1 58.5/18/14 (IRS). Depreciation component 35 cents for 2026, 33 for 2025; FAVR max vehicle cost $61,700 (Notice 2026-10). Must choose standard rate in first year for an owned car; not allowed with 5+ cars used at once or after section 179/special depreciation; parking and tolls deductible separately (Pub 463, Topic 510). Most employees can't deduct unreimbursed car expenses; exceptions: Armed Forces reservists, qualified performing artists, fee-basis state/local officials, impairment-related work expenses (Pub 529, Rev. Dec 2026). Example: 5,000 miles each half of 2026 = $7,425.
+Key FAQs: What is the IRS mileage rate for 2026? Why are there two mileage rates in 2026? What is the 2027 IRS mileage rate? Can W-2 employees deduct mileage in 2026? Can I deduct parking and tolls on top of the standard mileage rate?
 
 ### How to Amend a Tax Return (Form 1040-X), Step by Step
 URL: https://topmoneyapps.com/how-to-amend-a-tax-return.html
