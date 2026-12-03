@@ -1,5 +1,11 @@
 # Social posting rules (Pinterest 4 pins a day, TikTok twice a day; Threads and X stopped)
 
+**ALL SOCIAL POSTING IS PAUSED (2026-12-02).** At Mike's request every scheduled post in
+Buffer (Pinterest, TikTok, Threads) was deleted and the scheduled social refill task was
+turned off. Mike is moving this Buffer account to his QuakeOdds site and unlinking the
+TopMoneyApps channels, so the channel IDs below no longer apply. Do not schedule any
+TopMoneyApps post in Buffer until Mike sets this up again.
+
 **Threads is stopped (2026-12-02).** At Mike's request, after Buffer lost authorization
 to post (the account may have been banned), every Threads post was deleted from Buffer
 and Threads was removed from the scheduled refill. Never schedule anything on Threads
