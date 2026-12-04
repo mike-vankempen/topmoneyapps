@@ -211,9 +211,9 @@ described neutrally from its own site: no score or rank, it is not in scores.jso
 - [x] salt-deduction-cap-2026 — SALT Deduction Cap 2026: How Much State and Local Tax You Can Deduct — explainer — money-guides (taxes)
 - [x] student-loan-interest-deduction — Student Loan Interest Deduction: Limits and Income Phase-Outs — explainer — money-guides (taxes)
 - [x] dependent-care-fsa — Dependent Care FSA: Limit and How It Works — explainer — money-guides (taxes) (check hsa-vs-fsa.html first)
-- [ ] taxes-on-savings-interest — Do You Pay Taxes on Savings Account Interest? — explainer — money-guides (taxes)
-- [ ] how-to-read-a-credit-card-statement — How to Read a Credit Card Statement — how-to — money-guides (credit) (check credit-card-minimum-payment.html and credit-card-grace-period.html first)
-- [ ] charge-off-vs-collections — Charge-Offs vs. Collections: How They Affect Your Credit — explainer — money-guides (credit)
+- [x] taxes-on-savings-interest — Do You Pay Taxes on Savings Account Interest? — explainer — money-guides (taxes)
+- [x] how-to-read-a-credit-card-statement — How to Read a Credit Card Statement — how-to — money-guides (credit) (check credit-card-minimum-payment.html and credit-card-grace-period.html first)
+- [x] charge-off-vs-collections — Charge-Offs vs. Collections: How They Affect Your Credit — explainer — money-guides (credit)
 - [ ] long-term-care-insurance-explained — Long-Term Care Insurance Explained: Costs and Coverage — explainer — money-guides (insurance)
 - [ ] pet-insurance-explained — Pet Insurance Explained: What It Covers and Costs — explainer — money-guides (insurance) (check average-cost-of-owning-a-dog-2026.html first)
 
