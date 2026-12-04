@@ -2451,3 +2451,30 @@ Updated: December 2026
 Summary: Federal deduction of up to $10,000 a year (per return) of interest on a loan for a new, personal-use passenger vehicle with final assembly in the U.S., for tax years 2025-2028, loans originated after Dec 31, 2024; available whether or not you itemize; claimed in Part IV of Schedule 1-A with the VIN.
 Key facts: Phase-out: reduced by $200 per $1,000 (or portion) of MAGI over $100,000 ($200,000 joint); full $10,000 gone above $149,000/$249,000 MAGI because partial $1,000 units round up (TopMoneyApps arithmetic). Final regs T.D. 10054 published Sep 8, 2026, effective Nov 9, 2026. Vehicles: cars, minivans, vans, SUVs, pickups, motorcycles under 14,000 lbs GVWR; original use must start with taxpayer (used vehicles excluded); >50% expected personal use; loan secured by a first lien. Excluded: leases, fleet loans, commercial vehicles not used personally, related-party loans, negative equity from trade-ins. Refinance qualifies only up to the refinanced balance. Check U.S. final assembly via the window sticker or NHTSA VIN Decoder. Lenders receiving $600+ interest per loan report on Form 1098-VLI (2026+); 2025 transition relief via statements/portals (Notice 2025-57). Minnesota says no state effect; most states not automatically conforming (Marketplace, Feb 2026).
 Key FAQs: How much car loan interest can I deduct? Does the car loan interest deduction apply to used cars? Can I deduct interest on a leased car? How do I know if my car was assembled in the United States? Do I need to itemize to claim the car loan interest deduction? Does refinancing my car loan affect the deduction?
+
+### SALT Deduction Cap 2026: The $40,400 Limit Explained
+URL: https://topmoneyapps.com/salt-deduction-cap-2026.html
+Title: SALT Deduction Cap 2026: The $40,400 Limit Explained | TopMoneyApps
+Author: Mike Van Kempen
+Updated: December 2026
+Summary: The federal itemized deduction for state and local taxes (Schedule A line 5) is capped at $40,400 for 2026 ($20,200 married filing separately) and $40,000 for 2025 ($20,000 MFS); only helps if you itemize
+Key facts: Cap reduced by 30% of MAGI over $505,000 in 2026 ($500,000 in 2025; $252,500/$250,000 MFS), not below $10,000 ($5,000 MFS); fully reduced at about $606,333 MAGI in 2026 (TopMoneyApps math). Cap and threshold rise 1% a year through 2029 (2027: $40,804 per Schwab; no IRS figure yet) and revert to $10,000 in 2030 (CRS). Income tax or sales tax, not both; real estate and value-based personal property taxes count. Only 9.5% of returns itemized for 2022 (IRS SOI). Printed 2026 Form 1040-ES has a wrong SALT figure (IRS correction notice). PTET workaround retained per RSM/The Tax Adviser.
+Key FAQs: What is the SALT deduction cap for 2026? What was the SALT cap for 2025? Do I need to itemize to take the SALT deduction? Can I deduct both state income tax and sales tax? When does the SALT cap go back to $10,000?
+
+### Student Loan Interest Deduction: $2,500 Limit and Phase-Outs
+URL: https://topmoneyapps.com/student-loan-interest-deduction.html
+Title: Student Loan Interest Deduction: $2,500 Limit and Phase-Outs | TopMoneyApps
+Author: Mike Van Kempen
+Updated: December 2026
+Summary: Deduct the lesser of $2,500 or the interest actually paid on a qualified student loan, as an adjustment to income on Schedule 1 (no itemizing needed); not available for married filing separately or if someone can claim you as a dependent
+Key facts: MAGI phase-outs: 2025 $85,000-$100,000 single / $170,000-$200,000 joint (Pub 970); 2026 $85,000-$100,000 / $175,000-$205,000 (Rev. Proc. 2025-32); 2027 $90,000-$105,000 / $180,000-$210,000 (Rev. Proc. 2026-35). Includes required and voluntary interest, capitalized interest as principal is repaid. Form 1098-E sent if $600+ paid. Employer section 127 exclusion $5,250 (2025-2026), $5,400 (2027); employer-paid interest can't also be deducted. 3.93 million returns claimed about $3.81 billion for tax year 2022 (IRS SOI preliminary).
+Key FAQs: How much student loan interest can I deduct? What are the 2026 income limits for the student loan interest deduction? Do I have to itemize to deduct student loan interest? Can married couples filing separately deduct student loan interest? Can my parents deduct interest they pay on my student loan? What if I didn't get a Form 1098-E?
+
+### Dependent Care FSA: The $7,500 Limit and How It Works
+URL: https://topmoneyapps.com/dependent-care-fsa.html
+Title: Dependent Care FSA: The $7,500 Limit and How It Works | TopMoneyApps
+Author: Mike Van Kempen
+Updated: December 2026
+Summary: Dependent care FSA (dependent care assistance program) limit is $7,500 a year starting 2026 ($3,750 married filing separately), up from $5,000 ($2,500) in 2025 (IRS Pub 15-B); covers work-related care for a child under 13 or a spouse/other person who can't care for themselves
+Key facts: Exclusion capped at the lower-earning spouse's earned income (student/disabled spouse deemed $250/$500 a month). Day camp, preschool, before/after-school care and in-home babysitters while you work count; overnight camp and kindergarten+ tuition don't. FSA amounts reduce the Child and Dependent Care Credit's $3,000/$6,000 expense limit dollar for dollar; credit rate 50% max from 2026 (down to 35%, then 20% at higher AGI; 26 U.S.C. 21). Reported in W-2 box 10 and Form 2441 Part III; provider SSN/ITIN/EIN required. 46% of civilian workers had access in 2026 (BLS).
+Key FAQs: What is the dependent care FSA limit for 2026? Can I use a dependent care FSA and the Child and Dependent Care Credit? Does summer camp count for a dependent care FSA? Can I pay a grandparent with my dependent care FSA? What happens to money left in a dependent care FSA?
