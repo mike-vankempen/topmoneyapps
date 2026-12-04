@@ -221,9 +221,9 @@ described neutrally from its own site: no score or rank, it is not in scores.jso
 
 - [-] irmaa-brackets-2027 — Medicare IRMAA Brackets for 2027: Income Limits and Surcharges — explainer — money-guides (planning) (check medicare-part-b-premium-2027.html first) — skipped 2026-12-04: main query overlaps medicare-part-b-premium-2027.html (title and H2 "2027 IRMAA Brackets" with full Part B/Part D bracket tables)
 - [x] estimated-tax-payments-2027 — Estimated Tax Payments: 2027 Due Dates and Safe Harbor Rules — explainer — money-guides (taxes) — published 2026-12-04 as estimated-tax-payments.html (safe harbor/penalty focus, 2026 tax-year dates only; 2027 Form 1040-ES not yet out; 2027 calendar left to tax-filing-deadline-2027.html)
-- [ ] w2-vs-1099 — W-2 vs. 1099: How Employees and Contractors Are Taxed — explainer — money-guides (taxes) (check self-employment-tax-2026.html first)
-- [ ] kiddie-tax-2026 — Kiddie Tax 2026: How a Child's Investment Income Is Taxed — explainer — money-guides (taxes)
-- [ ] roth-ira-income-limits-2027 — Roth IRA Income Limits for 2027 — explainer — investing-guides (retirement) (check 2026-contribution-limits.html first)
+- [x] w2-vs-1099 — W-2 vs. 1099: How Employees and Contractors Are Taxed — explainer — money-guides (taxes) (check self-employment-tax-2026.html first)
+- [x] kiddie-tax-2026 — Kiddie Tax 2026: How a Child's Investment Income Is Taxed — explainer — money-guides (taxes)
+- [x] roth-ira-income-limits-2027 — Roth IRA Income Limits for 2027 — explainer — investing-guides (retirement) (check 2026-contribution-limits.html first)
 - [ ] ira-contribution-deadline — IRA Contribution Deadline: Contributing for Last Year by April — explainer — investing-guides (retirement)
 - [ ] hsa-contribution-limits-2027 — HSA Contribution Limits for 2027 — explainer — money-guides (taxes) (check hsa-vs-fsa.html first)
 - [ ] cd-ladder — How to Build a CD Ladder — how-to — money-guides (saving) (check best-cd-rates.html first)
