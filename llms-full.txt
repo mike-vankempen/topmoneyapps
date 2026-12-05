@@ -2551,6 +2551,33 @@ Summary: The kiddie tax taxes part of a child's unearned (investment) income at 
 Key facts: 2026 kiddie tax amount $1,350 (Rev. Proc. 2025-32); 2027 amount $1,400 (Rev. Proc. 2026-35), making the 2027 threshold $2,800 (TopMoneyApps math). Applies to children under 18, and to 18-year-olds and full-time students 19-23 whose earned income was not more than half their support, if at least one parent is alive and the child doesn't file jointly (IRS Topic 553). Form 8814 election lets parents report a child's interest and dividends if gross income is more than $1,350 and less than $13,500 (2026): first $1,350 untaxed, next $1,350 taxed at 10%, rest added to the parent's income; can cost up to $135 more and reduce some parental deductions and credits. 2026 dependent standard deduction: greater of $1,350 or earned income plus $450. 3.8% net investment income tax may also apply (Form 8960).
 Key FAQs: What is the kiddie tax threshold for 2026? Who has to pay the kiddie tax? Can I report my child's investment income on my own return? Does the kiddie tax apply to a child's wages? What are the 2027 kiddie tax amounts?
 
+### American Opportunity vs. Lifetime Learning Credit (2026)
+URL: https://topmoneyapps.com/education-tax-credits-2026.html
+Title: American Opportunity vs. Lifetime Learning Credit (2026) | TopMoneyApps
+Author: Mike Van Kempen
+Updated: December 2026
+Summary: The American Opportunity Tax Credit (AOTC) is worth up to $2,500 per eligible student (100% of the first $2,000 of qualified expenses plus 25% of the next $2,000), up to 40% ($1,000) refundable, only for the first four years of postsecondary education and four tax years per student. The Lifetime Learning Credit (LLC) is 20% of the first $10,000 of expenses, up to $2,000 per return, nonrefundable, with no limit on years.
+Key facts: Both phase out at MAGI of $80,000-$90,000 ($160,000-$180,000 married filing jointly); married filing separately can't claim; limits are not indexed for inflation (26 U.S.C. 25A). AOTC requires at least half-time enrollment in a degree or credential program and no felony drug conviction; AOTC course materials count even if not bought from the school, LLC materials only if paid to the school. Only one credit per student per year. Starting in tax year 2026, the claimant (and spouse if joint) and a dependent student need an SSN valid for work issued before the return's due date including extensions (IRS). Form 1098-T generally required; claimed on Form 8863.
+Key FAQs: Can you claim both the American Opportunity and Lifetime Learning credits? What are the income limits for education credits in 2026? Is the American Opportunity Tax Credit refundable? Can graduate students claim an education credit? Do I need a Form 1098-T to claim an education credit?
+
+### Child and Dependent Care Credit 2026: Rates and Limits
+URL: https://topmoneyapps.com/child-and-dependent-care-credit-2026.html
+Title: Child and Dependent Care Credit 2026: Rates and Limits | TopMoneyApps
+Author: Mike Van Kempen
+Updated: December 2026
+Summary: For tax year 2026 the Child and Dependent Care Credit is 20% to 50% of up to $3,000 of work-related care expenses for one qualifying person or $6,000 for two or more, so the maximum is $1,500 or $3,000. It is nonrefundable and claimed on Form 2441.
+Key facts: Under 26 U.S.C. 21 as amended by Public Law 119-21, the rate is 50%, reduced 1 point per $2,000 (or fraction) of AGI over $15,000 to 35%, then reduced 1 point per $2,000 ($4,000 joint) over $75,000 ($150,000 joint) to a 20% floor; amounts are not indexed for inflation. 2025 rate was 35% falling to 20% over $43,000 AGI (Pub 503). Qualifying persons: dependent child under 13, or a spouse or dependent unable to care for themselves who lived with you over half the year. Overnight camp and kindergarten-or-higher schooling don't qualify; day camp can. Expenses limited to the lower earner's earned income ($250/$500 per month deemed for a full-time student or incapable spouse). Dependent care FSA exclusions (up to $7,500 in 2026, $3,750 MFS) reduce the expense limit dollar for dollar. Examples (TopMoneyApps math): AGI $30,000 single with one child = 42% rate, $1,260 credit.
+Key FAQs: How much is the child and dependent care credit for 2026? Is the child and dependent care credit refundable? How old does a child have to be for the dependent care credit? Does summer camp qualify for the dependent care credit? Can I use a dependent care FSA and the credit in the same year?
+
+### COBRA Insurance Explained: Cost, Deadlines, Alternatives
+URL: https://topmoneyapps.com/cobra-insurance-explained.html
+Title: COBRA Insurance Explained: Cost, Deadlines, Alternatives | TopMoneyApps
+Author: Mike Van Kempen
+Updated: December 2026
+Summary: COBRA lets workers and families keep an employer's group health plan after a qualifying event: 18 months after job loss or reduced hours, 29 months with a Social Security-determined disability, and 36 months for a spouse and children after the employee's death, divorce or legal separation, or Medicare enrollment (36 months for a child losing dependent status). Federal COBRA applies to private employers and unions with 20 or more employees; many states have mini-COBRA laws (DOL).
+Key facts: Premiums can be up to 102% of the plan's total cost (150% for the disabled person during the disability extension). KFF 2026 average premiums are $9,804 single and $28,303 family, so 102% is about $833 and $2,406 a month (TopMoneyApps math). At least 60 days to elect, 45 days after electing for the first payment, 30-day grace period after. Losing job-based coverage opens a 60-day HealthCare.gov special enrollment period before or after; no Marketplace premium savings while enrolled in COBRA, but you may qualify if you decline or end it; voluntarily stopping COBRA payments doesn't qualify for a special enrollment period. 30 days to join a spouse's or parent's plan; Medicaid/CHIP any time; COBRA isn't current-employment coverage for Medicare. 2027 Open Enrollment: Nov 1 to Jan 15 (Dec 15 for Jan 1 start).
+Key FAQs: How long does COBRA coverage last? How much does COBRA cost? How long do I have to sign up for COBRA? Can I switch from COBRA to a Marketplace plan? Can I get a premium tax credit if I have COBRA?
+
 ### Roth IRA Income Limits for 2027: Phase-Out Ranges
 URL: https://topmoneyapps.com/roth-ira-income-limits-2027.html
 Title: Roth IRA Income Limits for 2027: Phase-Out Ranges | TopMoneyApps

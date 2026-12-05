@@ -242,11 +242,11 @@ described neutrally from its own site: no score or rank, it is not in scores.jso
 
 ## Added 2026-12-04 (check overlap with existing pages before claiming)
 
-- [ ] 529-to-roth-ira-rollover — 529 to Roth IRA Rollover: Rules and the $35,000 Limit — explainer — investing-guides (retirement) (check 529-plan-explained.html first)
-- [ ] debt-avalanche-vs-snowball — Debt Avalanche vs. Debt Snowball: Which Payoff Method Costs Less — explainer — money-guides (budgeting) (check debt-payoff-calculator.html first)
-- [ ] education-tax-credits-2026 — American Opportunity vs. Lifetime Learning Credit (2026) — explainer — money-guides (taxes) (check average-cost-of-college-2026.html first)
-- [ ] child-and-dependent-care-credit-2026 — Child and Dependent Care Credit 2026 — explainer — money-guides (taxes) (check dependent-care-fsa.html first)
-- [ ] cobra-insurance-explained — COBRA Health Insurance Explained: Cost, Deadlines and Alternatives — explainer — money-guides (insurance) (check open-enrollment-checklist.html first)
+- [-] 529-to-roth-ira-rollover — 529 to Roth IRA Rollover: Rules and the $35,000 Limit — explainer — investing-guides (retirement) — skipped 2026-12-05: 529-plan-explained.html answers the main query ("Can you roll a 529 plan into a Roth IRA?" FAQ, takeaway and 'If the Money Is Not Needed' section with the 15-year, $35,000 and 5-year rules)
+- [-] debt-avalanche-vs-snowball — Debt Avalanche vs. Debt Snowball: Which Payoff Method Costs Less — explainer — money-guides (budgeting) — skipped 2026-12-05: overlaps debt-payoff-calculator.html (title "Avalanche vs. Snowball Method"); same topic was skipped 2026-11-25 and 2026-12-02
+- [x] education-tax-credits-2026 — American Opportunity vs. Lifetime Learning Credit (2026) — explainer — money-guides (taxes) (check average-cost-of-college-2026.html first)
+- [x] child-and-dependent-care-credit-2026 — Child and Dependent Care Credit 2026 — explainer — money-guides (taxes) (check dependent-care-fsa.html first)
+- [x] cobra-insurance-explained — COBRA Health Insurance Explained: Cost, Deadlines and Alternatives — explainer — money-guides (insurance) (check open-enrollment-checklist.html first)
 - [ ] flood-insurance-explained — Flood Insurance Explained: NFIP vs. Private Coverage — explainer — money-guides (insurance) (check renters-insurance-explained.html first)
 - [ ] how-to-invest-your-hsa — How to Invest Your HSA — how-to — investing-guides (retirement) (check hsa-vs-fsa.html first)
 - [ ] tax-loss-harvesting — Tax-Loss Harvesting Explained — explainer — investing-guides (by strategy) (check capital-gains-tax-rates-2026.html and wash-sale-rule.html first)
