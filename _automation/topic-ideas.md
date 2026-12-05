@@ -233,12 +233,12 @@ described neutrally from its own site: no score or rank, it is not in scores.jso
 - [x] social-security-survivor-benefits — Social Security Survivor Benefits: Who Qualifies and How Much — explainer — money-guides (planning)
 - [-] spousal-rollover-ira — Inheriting an IRA From a Spouse: Rollover vs. Inherited IRA — explainer — investing-guides (retirement) (check inherited-ira-rules.html first) — skipped 2026-12-05: overlaps inherited-ira-rules.html ("Options for a Surviving Spouse" section covering treat-as-own, rollover and remaining a beneficiary)
 - [x] tax-on-crypto-2026 — How Crypto Is Taxed in 2026, Including Form 1099-DA — explainer — investing-guides (by strategy)
-- [ ] treasury-i-bond-vs-tips — I Bonds vs. TIPS: Inflation Protection Compared — explainer — investing-guides (getting started) (check i-bonds.html and treasury-bills.html first)
-- [ ] average-gas-bill-by-state-2026 — Average Natural Gas Bill by State (EIA data) — stats — stats (check average-heating-bill-winter-2026.html first)
-- [ ] household-debt-statistics-2026 — Household Debt Statistics (New York Fed data) — stats — stats (check average-american-debt-2026.html first)
-- [ ] personal-loan-interest-rates-2026 — Average Personal Loan Interest Rates (Federal Reserve G.19) — stats — stats (check personal-loan-explained.html first)
-- [ ] vanguard-vs-schwab — Vanguard vs. Charles Schwab — comparison — comparisons (check fidelity-vs-vanguard.html first)
-- [ ] rocket-money-vs-empower — Rocket Money vs. Empower — comparison — comparisons
+- [x] treasury-i-bond-vs-tips — I Bonds vs. TIPS: Inflation Protection Compared — explainer — investing-guides (getting started) (check i-bonds.html and treasury-bills.html first) — published 2026-12-05 as i-bonds-vs-tips.html
+- [x] average-gas-bill-by-state-2026 — Average Natural Gas Bill by State (EIA data) — stats — stats (check average-heating-bill-winter-2026.html first) — published 2026-12-05 as average-natural-gas-bill-by-state-2026.html
+- [-] household-debt-statistics-2026 — Household Debt Statistics (New York Fed data) — stats — stats (check average-american-debt-2026.html first) — skipped 2026-12-05: overlaps average-american-debt-2026.html ("Total US Household Debt by Type" section with Q3 2026 New York Fed data)
+- [-] personal-loan-interest-rates-2026 — Average Personal Loan Interest Rates (Federal Reserve G.19) — stats — stats (check personal-loan-explained.html first) — skipped 2026-12-05: overlaps personal-loan-explained.html (title "How Personal Loans Work: Rates, Fees and Terms", "How Personal Loan Rates Work" section citing the G.19 Q3 2026 rate)
+- [-] vanguard-vs-schwab — Vanguard vs. Charles Schwab — comparison — comparisons (check fidelity-vs-vanguard.html first) — skipped 2026-12-05: overlaps fidelity-vs-vanguard.html (title "Fidelity vs Vanguard vs Schwab", three-way comparison incl. VTI vs SCHB)
+- [x] rocket-money-vs-empower — Rocket Money vs. Empower — comparison — comparisons — published 2026-12-05
 
 ## Added 2026-12-04 (check overlap with existing pages before claiming)
 
@@ -262,3 +262,28 @@ described neutrally from its own site: no score or rank, it is not in scores.jso
 - [ ] medicare-enrollment-periods — Medicare Enrollment Periods Explained — explainer — money-guides (planning) (check medicare-part-b-premium-2027.html first)
 - [ ] mortgage-preapproval — How to Get Preapproved for a Mortgage — how-to — money-guides (housing) (check fha-vs-conventional-loan.html first)
 - [ ] consumer-price-index-explained — What Is the Consumer Price Index (CPI)? — explainer — money-guides (planning) (check inflation-rate-by-year.html first)
+
+## Added 2026-12-05 (check overlap with existing pages before claiming)
+
+- [ ] what-is-a-roth-ira-five-year-rule — The Roth IRA 5-Year Rules Explained — explainer — investing-guides (retirement) (check backdoor-roth-ira.html and roth-conversion-explained.html first)
+- [ ] how-to-open-a-roth-ira — How to Open a Roth IRA, Step by Step — how-to — investing-guides (retirement) (check best-investing-app-roth-ira.html first)
+- [ ] w9-form-explained — Form W-9 Explained: When You Need One and What to Enter — explainer — money-guides (taxes) (check w2-vs-1099.html first)
+- [ ] form-1099-int-explained — Form 1099-INT: Reporting Interest Income — explainer — money-guides (taxes) (check taxes-on-savings-interest.html first)
+- [ ] how-to-check-your-tax-refund-status — How to Check Your Tax Refund Status — how-to — money-guides (taxes) (check average-tax-refund-by-state-2026.html first)
+- [ ] head-of-household-filing-status — Head of Household Filing Status: Who Qualifies — explainer — money-guides (taxes) (check standard-deduction-2026.html first)
+- [ ] marginal-vs-effective-tax-rate — Marginal vs. Effective Tax Rate — explainer — money-guides (taxes) (check tax-brackets-2026.html first)
+- [ ] itemized-vs-standard-deduction — Itemized vs. Standard Deduction: How to Choose — explainer — money-guides (taxes) (check standard-deduction-2026.html and salt-deduction-cap-2026.html first)
+- [ ] credit-card-late-fee-rules — Credit Card Late Fees: What Card Issuers Can Charge — explainer — money-guides (credit) (check goodwill-letter-late-payment.html first)
+- [ ] what-is-a-credit-builder-loan — Credit-Builder Loans: How They Work and What They Cost — explainer — money-guides (credit) (check how-to-build-credit-from-scratch.html first)
+- [ ] average-car-insurance-cost-by-age-2026 — Average Car Insurance Cost by Age — stats — stats (check average-car-insurance-by-state-2026.html first)
+- [ ] average-propane-price-by-state-2026 — Average Propane Price by State (EIA data) — stats — stats (check average-heating-bill-winter-2026.html first)
+- [ ] consumer-price-index-explained — What Is the CPI and How Is Inflation Measured — explainer — money-guides (planning) (check inflation-rate-by-year.html first)
+- [ ] what-is-escheatment-unclaimed-money — How to Find Unclaimed Money in Your Name — how-to — money-guides (saving)
+- [ ] hysa-vs-cd — High-Yield Savings vs. CD: Which Pays More — explainer — money-guides (saving) (check best-cd-rates.html and best-high-yield-savings.html first)
+- [ ] brokered-cds-explained — Brokered CDs Explained — explainer — investing-guides (getting started) (check best-cd-rates.html first)
+- [ ] money-market-fund-vs-money-market-account — Money Market Fund vs. Money Market Account — explainer — investing-guides (getting started) (check money-market-account-vs-high-yield-savings.html first)
+- [ ] form-1098-t-explained — Form 1098-T: What It Shows and How It Affects Education Credits — explainer — money-guides (taxes) (check education-tax-credits-2026 idea first)
+- [ ] pension-lump-sum-vs-annuity — Pension Lump Sum vs. Monthly Annuity Payments — explainer — investing-guides (retirement) (check pension-vs-401k.html and what-is-an-annuity.html first)
+- [ ] betterment-vs-schwab-intelligent-portfolios — Betterment vs. Schwab Intelligent Portfolios — comparison — comparisons (check best-app-robo-advisor.html first)
+- [ ] how-to-negotiate-a-medical-bill — How to Negotiate a Medical Bill — how-to — money-guides (planning)
+- [ ] sofi-invest-vs-fidelity — SoFi Invest vs. Fidelity — comparison — comparisons
