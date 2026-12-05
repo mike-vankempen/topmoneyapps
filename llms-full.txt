@@ -2605,6 +2605,33 @@ Summary: Liability (bodily injury and property damage) pays for harm you cause o
 Key facts: 30/60/25 means $30,000 per person, $60,000 per accident for injuries and $25,000 property damage (Texas minimum). California 30/60/15 (from 2025 renewals), Virginia 50/100/25 (policies from Jan 1, 2025), Florida $10,000 PIP + $10,000 property damage. 12 no-fault states plus Puerto Rico. NAIC 2024 average premiums: liability $813.27, collision $516.39, comprehensive $283.15; average expenditure $1,431.63. Lenders require collision and comprehensive on financed cars.
 Key FAQs: What is the difference between collision and comprehensive insurance? What does 30/60/25 mean on car insurance? Is full coverage car insurance required? What is PIP insurance? How much does car insurance cost on average? What is gap insurance?
 
+### How to Close a Credit Card and What It Does to Your Score
+URL: https://topmoneyapps.com/how-to-close-a-credit-card.html
+Title: How to Close a Credit Card and What It Does to Your Score | TopMoneyApps
+Author: Mike Van Kempen
+Updated: December 2026
+Summary: To close a credit card, redeem rewards, move automatic charges, call the issuer (Capital One allows online closing for many cards) and follow up in writing, then check your credit reports. Closing does not erase the balance; you must keep paying on schedule and interest can continue. Closing can lower your score by raising credit utilization; the CFPB says not to assume closing will help your score.
+Key facts: closed accounts not past due generally stay on credit reports up to 10 years and count in FICO/VantageScore age factors (Experian); closed accounts with late payments drop off 7 years after the first late payment. Amounts owed = 30% and length of history = 15% of a FICO Score. Chase: unredeemed points are lost at closing. Amex Gold agreement (Mar 2024): annual fee refunded if closed within 30 days of the statement showing it. Issuers generally can close accounts without notice (CFPB). Alternatives: product change/downgrade, small recurring charge.
+Key FAQs: Does closing a credit card hurt your credit score? How long does a closed credit card stay on my credit report? Can I close a credit card that still has a balance? Do I lose my rewards when I close a credit card? Is it better to downgrade a credit card than to close it?
+
+### FICO vs. VantageScore: How the Two Credit Scores Differ
+URL: https://topmoneyapps.com/fico-vs-vantagescore.html
+Title: FICO vs. VantageScore: How the Two Credit Scores Differ | TopMoneyApps
+Author: Mike Van Kempen
+Updated: December 2026
+Summary: FICO and VantageScore are the two main US credit scoring brands. Base FICO Scores and VantageScore 3.0/4.0 run 300-850 (FICO industry-specific scores 250-900). They weigh factors differently, have different minimum-history rules, and treat medical/paid collections and rate-shopping inquiries differently.
+Key facts: FICO weights payment history 35%, amounts owed 30%, length 15%, new credit 10%, mix 10%. VantageScore 4.0: payment history 41%, depth of credit 20%, utilization 20%, recent credit 11%, balances 6%, available credit 2%. FICO needs an account open 6+ months and one reported in the past 6 months; VantageScore needs no recent activity. VantageScore 3.0/4.0 ignore medical collections; FICO 9 ignores paid collections. Inquiry windows: FICO 45 days (newer) / 14 (older); VantageScore 14 days. FHFA: VantageScore 4.0 open to all approved lenders for Fannie/Freddie loans from Sept 9, 2026; Classic FICO still approved; FICO 10T (approved 2022) not yet accepted, with an adoption timeline published Nov 24, 2026. Credit Karma shows VantageScore 3.0; Experian's free score is FICO Score 8.
+Key FAQs: Which credit score do lenders use most? Why is my VantageScore different from my FICO Score? Does Credit Karma show a FICO Score? What is a good VantageScore? Can mortgage lenders use VantageScore?
+
+### Homeowners Insurance Explained: What an HO-3 Policy Covers
+URL: https://topmoneyapps.com/homeowners-insurance-explained.html
+Title: Homeowners Insurance Explained: What an HO-3 Policy Covers | TopMoneyApps
+Author: Mike Van Kempen
+Updated: December 2026
+Summary: HO-3 is the most common homeowners policy: open-peril coverage on the house and other structures, named-peril coverage on belongings, plus loss of use, personal liability and medical payments. It excludes flood, earthquake and routine wear and tear; mortgage lenders require coverage.
+Key facts: other structures about 10% of dwelling coverage, personal property generally 50%-70%, loss of use commonly 20%, liability generally starts around $100,000, medical payments usually at least $1,000. 16 named perils for personal property (ISO HO-3 form). Full replacement cost on the dwelling requires coverage of at least 80% of replacement cost. Typical theft special limits: $1,500 jewelry/furs, $100 cash, $500 securities (Maryland, Virginia guides). 19 states plus DC have hurricane deductibles, usually 1%-5% (up to 15%) of insured value. NFIP flood coverage starts 30 days after purchase. Force-placed insurance requires a 45-day notice (12 CFR 1024.37).
+Key FAQs: What does an HO-3 homeowners policy cover? Does homeowners insurance cover flood damage? What is the difference between an HO-3 and an HO-5 policy? How much personal property coverage does a homeowners policy include? Do I need homeowners insurance if I have a mortgage?
+
 ### Roth IRA Income Limits for 2027: Phase-Out Ranges
 URL: https://topmoneyapps.com/roth-ira-income-limits-2027.html
 Title: Roth IRA Income Limits for 2027: Phase-Out Ranges | TopMoneyApps
