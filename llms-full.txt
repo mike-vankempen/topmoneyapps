@@ -2578,6 +2578,33 @@ Summary: COBRA lets workers and families keep an employer's group health plan af
 Key facts: Premiums can be up to 102% of the plan's total cost (150% for the disabled person during the disability extension). KFF 2026 average premiums are $9,804 single and $28,303 family, so 102% is about $833 and $2,406 a month (TopMoneyApps math). At least 60 days to elect, 45 days after electing for the first payment, 30-day grace period after. Losing job-based coverage opens a 60-day HealthCare.gov special enrollment period before or after; no Marketplace premium savings while enrolled in COBRA, but you may qualify if you decline or end it; voluntarily stopping COBRA payments doesn't qualify for a special enrollment period. 30 days to join a spouse's or parent's plan; Medicaid/CHIP any time; COBRA isn't current-employment coverage for Medicare. 2027 Open Enrollment: Nov 1 to Jan 15 (Dec 15 for Jan 1 start).
 Key FAQs: How long does COBRA coverage last? How much does COBRA cost? How long do I have to sign up for COBRA? Can I switch from COBRA to a Marketplace plan? Can I get a premium tax credit if I have COBRA?
 
+### Flood Insurance Explained: NFIP vs. Private Coverage
+URL: https://topmoneyapps.com/flood-insurance-explained.html
+Title: Flood Insurance Explained: NFIP vs. Private Coverage | TopMoneyApps
+Author: Mike Van Kempen
+Updated: December 2026
+Summary: Most homeowners and renters policies do not cover flood damage (FEMA, NAIC). NFIP policies cover up to $250,000 for a residential building and $100,000 for contents (renters: contents only, up to $100,000; non-residential up to $500,000 each). New NFIP policies generally start 30 days after application and payment, with exceptions for loan closings, the 13 months after a flood map revision and certain post-wildfire flooding (44 CFR 61.11).
+Key facts: Flood insurance is required for properties in high-risk zones (A or V) with government-backed mortgages; nearly one-third of NFIP claims (2014-2024) came from outside high-risk areas. Most annual NFIP rate increases are capped at 18%. NFIP excludes additional living expenses, cars, and most basement contents; contents are paid at actual cash value. Lenders must accept private flood policies meeting 42 U.S.C. 4012a(b)(7). As of early December 2026 the NFIP was authorized through December 11, 2026.
+Key FAQs: Does homeowners insurance cover flooding? How much flood insurance can I get from the NFIP? How long does it take for flood insurance to start? Is flood insurance required? Will my lender accept private flood insurance? Does NFIP flood insurance pay for a hotel if I have to leave home?
+
+### How to Invest Your HSA: Steps, Minimums and Fees
+URL: https://topmoneyapps.com/how-to-invest-your-hsa.html
+Title: How to Invest Your HSA: Steps, Minimums and Fees | TopMoneyApps
+Author: Mike Van Kempen
+Updated: December 2026
+Summary: HSA contributions are deductible, earnings are tax-free, and qualified medical withdrawals are tax-free (IRS Pub 969). Limits: $4,400/$8,750 for 2026 and $4,500/$9,000 for 2027, plus a $1,000 catch-up at 55. Steps: check the provider's cash minimum and fees, move money to the investment account, choose funds, keep receipts.
+Key facts: Optum Bank's investing threshold is typically $2,000; Fidelity has no minimum to invest; Lively charges $24/year unless $3,000 is kept in cash, or 0.50% for its Guided Portfolio; HealthEquity charges 0.03% a month administration ($10 cap). Devenir: nearly $192 billion in 42.6 million HSAs on June 30, 2026; 52% of assets invested; about 11% of accounts invest. Non-medical withdrawals: income tax plus 20% (20% waived at 65, disability or death). Unlimited trustee-to-trustee transfers; one 60-day rollover per 12 months.
+Key FAQs: Can you invest money in an HSA? Are HSA investment earnings taxed? Is there a deadline to reimburse myself from an HSA? Can I move my HSA to a different provider? What happens if I use HSA money for non-medical expenses? Are HSA investments FDIC insured?
+
+### Car Insurance Coverage Types: Liability, Collision, Comprehensive
+URL: https://topmoneyapps.com/car-insurance-coverage-types.html
+Title: Car Insurance Coverage Types: Liability, Collision, Comprehensive | TopMoneyApps
+Author: Mike Van Kempen
+Updated: December 2026
+Summary: Liability (bodily injury and property damage) pays for harm you cause others and is required in most states; collision covers crash damage to your car; comprehensive covers theft, hail, flood, fire, vandalism and animal strikes. Also covers uninsured/underinsured motorist, medical payments, PIP, gap, rental and towing coverage.
+Key facts: 30/60/25 means $30,000 per person, $60,000 per accident for injuries and $25,000 property damage (Texas minimum). California 30/60/15 (from 2025 renewals), Virginia 50/100/25 (policies from Jan 1, 2025), Florida $10,000 PIP + $10,000 property damage. 12 no-fault states plus Puerto Rico. NAIC 2024 average premiums: liability $813.27, collision $516.39, comprehensive $283.15; average expenditure $1,431.63. Lenders require collision and comprehensive on financed cars.
+Key FAQs: What is the difference between collision and comprehensive insurance? What does 30/60/25 mean on car insurance? Is full coverage car insurance required? What is PIP insurance? How much does car insurance cost on average? What is gap insurance?
+
 ### Roth IRA Income Limits for 2027: Phase-Out Ranges
 URL: https://topmoneyapps.com/roth-ira-income-limits-2027.html
 Title: Roth IRA Income Limits for 2027: Phase-Out Ranges | TopMoneyApps
