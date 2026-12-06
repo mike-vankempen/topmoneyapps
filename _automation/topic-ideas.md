@@ -254,9 +254,9 @@ described neutrally from its own site: no score or rank, it is not in scores.jso
 - [x] how-to-close-a-credit-card — How to Close a Credit Card and What It Does to Your Score — how-to — money-guides (credit) (check how-credit-utilization-works.html first)
 - [x] fico-vs-vantagescore — FICO vs. VantageScore: How the Two Credit Scores Differ — explainer — money-guides (credit) (check average-credit-score-by-age-2026.html first)
 - [x] homeowners-insurance-explained — Homeowners Insurance Explained: What an HO-3 Policy Covers — explainer — money-guides (insurance) (check renters-insurance-explained.html first)
-- [ ] medicare-advantage-vs-medigap — Medicare Advantage vs. Medigap — explainer — money-guides (planning) (check medicare-part-b-premium-2027.html first)
-- [ ] ssi-vs-ssdi — SSI vs. SSDI: Who Qualifies and How Much They Pay — explainer — money-guides (planning) (check disability-insurance-explained.html first)
-- [ ] how-to-read-a-w2 — How to Read Your W-2, Box by Box — how-to — money-guides (taxes) (check w4-form-explained.html and how-to-read-a-pay-stub.html first)
+- [x] medicare-advantage-vs-medigap — Medicare Advantage vs. Medigap — explainer — money-guides (planning) (check medicare-part-b-premium-2027.html first) — published 2026-12-06
+- [x] ssi-vs-ssdi — SSI vs. SSDI: Who Qualifies and How Much They Pay — explainer — money-guides (planning) (check disability-insurance-explained.html first) — published 2026-12-06
+- [x] how-to-read-a-w2 — How to Read Your W-2, Box by Box — how-to — money-guides (taxes) (check w4-form-explained.html and how-to-read-a-pay-stub.html first) — published 2026-12-06
 - [ ] agi-vs-magi — AGI vs. MAGI: What Each Means on Your Tax Return — explainer — money-guides (taxes)
 - [ ] how-to-file-a-tax-extension — How to File a Tax Extension (Form 4868) — how-to — money-guides (taxes) (check tax-filing-deadline-2027.html first)
 - [ ] medicare-enrollment-periods — Medicare Enrollment Periods Explained — explainer — money-guides (planning) (check medicare-part-b-premium-2027.html first)

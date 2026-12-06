@@ -2721,3 +2721,30 @@ Updated: December 2026
 Summary: Empower (TopMoneyApps score 4.33/5) offers a free Personal Dashboard for net worth, budgeting/cash flow, retirement planning and portfolio analysis; Rocket Money (3.48/5) focuses on subscriptions, budgets and bills, with a free tier, pay-what-you-choose Premium (Rocket Money cites about $7-$14/month) and Premium+ at $15/month
 Key facts: Since Nov 2, 2026, Rocket Money bill negotiation is Premium+ only with no success fee (previously 35%-60% of first-year savings). Rocket Money cancels subscriptions for Premium members, typically in 2-10 business days; Financial Goals savings are non-interest-bearing. Empower advisory fees: 0.89% for Investment Services ($100,000-$249,999) and Wealth Management ($250,000-$999,999); Private Client 0.79%-0.49% tiers. Empower Personal Cash 3.50% APY as of Sep 17, 2026, up to $5 million total FDIC coverage across program banks. App Store (Dec 2026): Empower Personal Dashboard 4.6 (47K ratings), Rocket Money 4.5 (400K+ ratings).
 Key FAQs: Is Rocket Money or Empower better? Is Empower really free? How much does Rocket Money Premium cost? Does Rocket Money still charge a fee for bill negotiation? Can I use Rocket Money and Empower together?
+
+### Medicare Advantage vs. Medigap: Costs, Rules and Trade-Offs
+URL: https://topmoneyapps.com/medicare-advantage-vs-medigap.html
+Title: Medicare Advantage vs. Medigap: Costs, Rules and Trade-Offs | TopMoneyApps
+Author: Mike Van Kempen
+Updated: December 2026
+Summary: Medicare Advantage (Part C) is a Medicare-approved private plan that replaces Original Medicare, usually with a network, a yearly out-of-pocket cap and drug coverage; Medigap is a standardized private policy (plans A-D, F, G, K-N in most states) that helps pay Original Medicare's deductibles and coinsurance. You can't be sold Medigap while in Medicare Advantage.
+Key facts: 2027 MA out-of-pocket maximum $9,850 in-network / $14,800 combined (KFF); KFF-estimated average in-network limit $5,811. CMS projects average MA premium $12.00/month in 2027 (from $14.37); 68% of plans $0 premium (KFF). 55% of eligible beneficiaries (35.2M of 64.2M) in MA in 2026 (KFF). 2027 Part B premium $209.40, deductible $292. Medigap Plan K/L 2027 OOP limits $8,360/$4,180; high-deductible F/G/J deductible $3,050. Plans C and F closed to people new to Medicare on/after Jan 1, 2020. 6-month Medigap Open Enrollment from first month of Part B at 65+; trial right to buy Medigap if you leave MA within the first year after joining when first eligible (or after dropping Medigap to join MA for the first time); Medicare Open Enrollment Oct 15-Dec 7; MA Open Enrollment Jan 1-Mar 31.
+Key FAQs: Can you have Medicare Advantage and Medigap at the same time? What is the out-of-pocket maximum for Medicare Advantage in 2027? When is the best time to buy a Medigap policy? Does Medigap cover prescription drugs? Can I switch from Medicare Advantage back to Original Medicare?
+
+### SSI vs. SSDI: Who Qualifies and How Much They Pay
+URL: https://topmoneyapps.com/ssi-vs-ssdi.html
+Title: SSI vs. SSDI: Who Qualifies and How Much They Pay | TopMoneyApps
+Author: Mike Van Kempen
+Updated: December 2026
+Summary: SSDI pays people with a disability who are insured through Social Security (FICA) payroll taxes, based on their average lifetime earnings; SSI is a needs-based program funded by general revenues for people 65+, blind or disabled with limited income and resources. Both use the same strict disability definition, and people can receive both (concurrent).
+Key facts: 2027 COLA 3.6%. Max federal SSI $994 individual / $1,491 couple (2026) and $1,029 / $1,544 (2027). Average disabled-worker SSDI estimated $1,701 in Jan 2027 ($1,642 before COLA); average SSI $740.07 (Oct 2026). SSI resource limit $2,000 individual / $3,000 couple. SGA $1,770 non-blind / $2,950 blind in 2027 ($1,690 / $2,830 in 2026). Work credit $1,890 (2026), $1,970 (2027); generally 40 credits, 20 in last 10 years. SSDI five-month waiting period; Medicare after 24 months; SSI recipients can get Medicaid in most states. Oct 2026: 6.94M disabled workers, 7.30M SSI recipients, 2.52M receiving both Social Security and SSI.
+Key FAQs: What is the main difference between SSI and SSDI? How much does SSI pay in 2027? What is the average SSDI payment? Can you get SSI and SSDI at the same time? Does SSDI or SSI come with health insurance?
+
+### How to Read Your W-2, Box by Box (2026 Form)
+URL: https://topmoneyapps.com/how-to-read-a-w2.html
+Title: How to Read Your W-2, Box by Box (2026 Form) | TopMoneyApps
+Author: Mike Van Kempen
+Updated: December 2026
+Summary: Box 1 is wages subject to federal income tax, Box 2 federal income tax withheld, Boxes 3-6 Social Security and Medicare wages and taxes. Employers must furnish 2026 W-2s by February 1, 2027. Box 1 is often lower than Boxes 3 and 5 because traditional 401(k)/403(b) deferrals are excluded from Box 1 but included in Social Security and Medicare wages.
+Key facts: 2026 Social Security wage base $184,500 (cap on Boxes 3+7; max Box 4 $11,439 per IRS instructions); 2027 base $192,300. Social Security tax 6.2%; Medicare 1.45% plus 0.9% Additional Medicare Tax withheld on wages over $200,000. Box 12 code DD (health coverage cost) is not taxable. New 2026 codes: TA (employer Trump account contributions), TP (cash tips reported), TT (qualified overtime); Box 14 split into 14a and 14b (tipped occupation code). Box 10 dependent care exclusion $7,500 for 2026. Missing W-2: contact employer, then IRS at 800-829-1040 after end of February; Form 4852; errors corrected on Form W-2c.
+Key FAQs: Why is Box 1 on my W-2 lower than my salary? When do employers have to send W-2s for 2026? What does code DD in Box 12 mean? What are the new W-2 codes TP, TT and TA? What should I do if I never got my W-2?
