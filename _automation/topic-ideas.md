@@ -260,14 +260,14 @@ described neutrally from its own site: no score or rank, it is not in scores.jso
 - [x] agi-vs-magi — AGI vs. MAGI: What Each Means on Your Tax Return — explainer — money-guides (taxes)
 - [x] how-to-file-a-tax-extension — How to File a Tax Extension (Form 4868) — how-to — money-guides (taxes) (check tax-filing-deadline-2027.html first)
 - [x] medicare-enrollment-periods — Medicare Enrollment Periods Explained — explainer — money-guides (planning) (check medicare-part-b-premium-2027.html first)
-- [ ] mortgage-preapproval — How to Get Preapproved for a Mortgage — how-to — money-guides (housing) (check fha-vs-conventional-loan.html first)
-- [ ] consumer-price-index-explained — What Is the Consumer Price Index (CPI)? — explainer — money-guides (planning) (check inflation-rate-by-year.html first)
+- [x] mortgage-preapproval — How to Get Preapproved for a Mortgage — how-to — money-guides (housing) (check fha-vs-conventional-loan.html first) — published 2026-12-07
+- [-] consumer-price-index-explained — What Is the Consumer Price Index (CPI)? — explainer — money-guides (planning) (check inflation-rate-by-year.html first) — skipped 2026-12-07: overlaps inflation-rate-by-year.html ("How CPI Inflation Is Measured" and "CPI vs. PCE" sections)
 
 ## Added 2026-12-05 (check overlap with existing pages before claiming)
 
-- [ ] what-is-a-roth-ira-five-year-rule — The Roth IRA 5-Year Rules Explained — explainer — investing-guides (retirement) (check backdoor-roth-ira.html and roth-conversion-explained.html first)
+- [x] what-is-a-roth-ira-five-year-rule — The Roth IRA 5-Year Rules Explained — explainer — investing-guides (retirement) (check backdoor-roth-ira.html and roth-conversion-explained.html first) — published 2026-12-07 as roth-ira-five-year-rule.html
 - [ ] how-to-open-a-roth-ira — How to Open a Roth IRA, Step by Step — how-to — investing-guides (retirement) (check best-investing-app-roth-ira.html first)
-- [ ] w9-form-explained — Form W-9 Explained: When You Need One and What to Enter — explainer — money-guides (taxes) (check w2-vs-1099.html first)
+- [x] w9-form-explained — Form W-9 Explained: When You Need One and What to Enter — explainer — money-guides (taxes) (check w2-vs-1099.html first) — published 2026-12-07
 - [ ] form-1099-int-explained — Form 1099-INT: Reporting Interest Income — explainer — money-guides (taxes) (check taxes-on-savings-interest.html first)
 - [ ] how-to-check-your-tax-refund-status — How to Check Your Tax Refund Status — how-to — money-guides (taxes) (check average-tax-refund-by-state-2026.html first)
 - [ ] head-of-household-filing-status — Head of Household Filing Status: Who Qualifies — explainer — money-guides (taxes) (check standard-deduction-2026.html first)
@@ -277,7 +277,7 @@ described neutrally from its own site: no score or rank, it is not in scores.jso
 - [ ] what-is-a-credit-builder-loan — Credit-Builder Loans: How They Work and What They Cost — explainer — money-guides (credit) (check how-to-build-credit-from-scratch.html first)
 - [ ] average-car-insurance-cost-by-age-2026 — Average Car Insurance Cost by Age — stats — stats (check average-car-insurance-by-state-2026.html first)
 - [ ] average-propane-price-by-state-2026 — Average Propane Price by State (EIA data) — stats — stats (check average-heating-bill-winter-2026.html first)
-- [ ] consumer-price-index-explained — What Is the CPI and How Is Inflation Measured — explainer — money-guides (planning) (check inflation-rate-by-year.html first)
+- [-] consumer-price-index-explained — What Is the CPI and How Is Inflation Measured — explainer — money-guides (planning) (check inflation-rate-by-year.html first) — skipped 2026-12-07: duplicate idea; overlaps inflation-rate-by-year.html
 - [ ] what-is-escheatment-unclaimed-money — How to Find Unclaimed Money in Your Name — how-to — money-guides (saving)
 - [ ] hysa-vs-cd — High-Yield Savings vs. CD: Which Pays More — explainer — money-guides (saving) (check best-cd-rates.html and best-high-yield-savings.html first)
 - [ ] brokered-cds-explained — Brokered CDs Explained — explainer — investing-guides (getting started) (check best-cd-rates.html first)
@@ -287,3 +287,26 @@ described neutrally from its own site: no score or rank, it is not in scores.jso
 - [ ] betterment-vs-schwab-intelligent-portfolios — Betterment vs. Schwab Intelligent Portfolios — comparison — comparisons (check best-app-robo-advisor.html first)
 - [ ] how-to-negotiate-a-medical-bill — How to Negotiate a Medical Bill — how-to — money-guides (planning)
 - [ ] sofi-invest-vs-fidelity — SoFi Invest vs. Fidelity — comparison — comparisons
+
+## Added 2026-12-07 (check overlap with existing pages before claiming)
+
+- [ ] how-to-get-irs-tax-transcript — How to Get Your IRS Tax Transcript — how-to — money-guides (taxes)
+- [ ] form-1099-r-explained — Form 1099-R: Retirement Distributions and Distribution Codes — explainer — money-guides (taxes) (check how-to-roll-over-a-401k.html first)
+- [ ] form-1099-div-explained — Form 1099-DIV: What Each Box Means — explainer — money-guides (taxes) (check dividend-tax-rates-2026.html first)
+- [ ] form-1099-b-explained — Form 1099-B: Reporting Stock Sales and Cost Basis — explainer — money-guides (taxes) (check capital-gains-tax-rates-2026.html and wash-sale-rule.html first)
+- [ ] cd-ladder — How to Build a CD Ladder — how-to — money-guides (saving) (check best-cd-rates.html first)
+- [ ] fiduciary-financial-advisor — Fiduciary vs. Non-Fiduciary Financial Advisors — explainer — investing-guides (getting started)
+- [ ] deductible-vs-out-of-pocket-maximum — Health Insurance Deductible vs. Out-of-Pocket Maximum — explainer — money-guides (insurance) (check average-health-insurance-cost-2026.html and hsa-vs-fsa.html first)
+- [ ] medicaid-vs-medicare — Medicaid vs. Medicare: Who Qualifies and What Each Covers — explainer — money-guides (planning) (check medicare-enrollment-periods.html first)
+- [ ] donor-advised-fund-explained — Donor-Advised Funds Explained — explainer — money-guides (taxes) (check qualified-charitable-distribution.html first)
+- [ ] 1031-exchange-explained — 1031 Exchanges: Rules and Deadlines — explainer — investing-guides (by strategy)
+- [ ] estimated-tax-penalty — The IRS Underpayment Penalty and Safe Harbor Rules — explainer — money-guides (taxes) (check estimated-tax-payments.html first)
+- [ ] cosigning-a-loan — What Cosigning a Loan Means for Your Credit — explainer — money-guides (credit)
+- [ ] bond-ladder-explained — How a Bond Ladder Works — explainer — investing-guides (by strategy) (check treasury-bills.html first)
+- [ ] municipal-bonds-explained — Municipal Bonds: How They Work and How They're Taxed — explainer — investing-guides (getting started)
+- [ ] irs-payment-plan — How to Set Up an IRS Payment Plan — how-to — money-guides (taxes) (check how-to-file-a-tax-extension.html first)
+- [ ] taxes-on-social-security-benefits — Is Social Security Taxable? How Benefits Are Taxed — explainer — money-guides (planning) (check average-social-security-check-2026.html first)
+- [ ] capital-loss-carryover — Capital Loss Deduction and Carryover Rules — explainer — investing-guides (check wash-sale-rule.html and capital-gains-tax-rates-2026.html first)
+- [ ] brokerage-cash-sweep — Brokerage Cash Sweep Programs Explained — explainer — investing-guides (getting started) (check money-market-account-vs-high-yield-savings.html first)
+- [ ] how-to-read-a-loan-estimate — How to Read a Mortgage Loan Estimate — how-to — money-guides (housing) (check mortgage-closing-costs.html and mortgage-preapproval.html first)
+- [ ] custodial-roth-ira — Custodial Roth IRA for Kids: Rules and Limits — explainer — investing-guides (retirement) (check spousal-ira.html first)
