@@ -2802,3 +2802,27 @@ Updated: December 2026
 Summary: Form W-9 (current revision March 2024) is used by U.S. persons, including resident aliens, to give their correct name and taxpayer identification number to a person required to file an information return (Forms 1099-NEC, 1099-MISC, 1099-INT, 1099-DIV, 1099-B, 1099-K, 1099-S, 1098, 1098-E, 1098-T, 1099-C, 1099-A). Give it to the requester, not the IRS. Line-by-line: line 1 name (owner's name for a disregarded entity), line 2 business name, line 3a tax classification, line 3b (new in 2024) foreign partners/owners, line 4 exemption codes, lines 5-6 address, Part I SSN/ITIN/EIN, Part II certification.
 Key facts: backup withholding is a flat 24% if you don't provide a correct TIN; $50 penalty per failure to furnish a correct TIN; $500 civil penalty for a false statement; foreign persons use Form W-8 or 8233. IRS says keep contractors' W-9s four years. For payments after December 31, 2025, Form 1099-NEC threshold is $2,000 (was $600), may be inflation-adjusted from 2027; 1099-NEC due January 31. The IRS does not initiate contact with taxpayers by email.
 Key FAQs: What is a W-9 used for? Do I send it to the IRS? What happens if I don't fill one out? SSN or EIN? Do foreign workers fill out a W-9?
+
+### How to Open a Roth IRA, Step by Step
+URL: https://topmoneyapps.com/how-to-open-a-roth-ira.html
+Title: How to Open a Roth IRA, Step by Step | TopMoneyApps
+Author: Mike Van Kempen
+Updated: December 2026
+Summary: Six steps to open a Roth IRA: check eligibility, choose a provider type (brokerage, robo-advisor, bank, mutual fund or insurance company), gather your Social Security number, ID, bank and beneficiary details, apply and designate the account as a Roth IRA when you open it (IRS Publication 590-A), fund it and name the tax year, then invest the cash. 2026 limit: $7,500 ($8,600 at 50+), contributions for 2026 accepted through April 15, 2027 (IRS Form 5498). 2026 Roth phase-outs: $153,000-$168,000 single/head of household, $242,000-$252,000 married filing jointly. 2027 limit stays $7,500 with $1,100 catch-up; phase-outs $158,000-$173,000 and $250,000-$260,000 (IR-2026-136). Excess contributions face a 6% tax for each year they remain. FDIC covers IRA deposits up to $250,000 per owner per bank; SIPC covers up to $500,000 (including $250,000 cash) at member brokerages but not market losses.
+Key FAQs: What do I need to open a Roth IRA? Can I still make a 2026 Roth IRA contribution in 2027? Can I open a Roth IRA if my income is too high? What happens if I contribute too much? Is the money insured?
+
+### How to Check Your Tax Refund Status
+URL: https://topmoneyapps.com/how-to-check-your-tax-refund-status.html
+Title: How to Check Your Tax Refund Status (Where's My Refund) | TopMoneyApps
+Author: Mike Van Kempen
+Updated: December 2026
+Summary: Check a federal refund with the IRS Where's My Refund tool on IRS.gov or the IRS2Go app using your SSN or ITIN, filing status and exact whole-dollar refund amount. Status appears within 24 hours of e-filing a current-year return, 3 or 4 days after e-filing a prior-year return, and 4 weeks after mailing a paper return; the IRS says the tools update once a day, usually overnight. Stages: Return Received, Refund Approved, Refund Sent. Most e-filed refunds arrive in under 21 days (about 3 weeks); paper returns take 6 weeks or more. By law, refunds claiming the EITC or ACTC are held until mid-February (2026 season: most by March 2, 2026). Under Executive Order 14247 the IRS began phasing out paper refund checks on Sept. 30, 2025; returns without bank details may get a CP53E notice with 30 days to respond. Offsets for past-due debts run through the Treasury Offset Program (800-304-3107). Amended returns: Where's My Amended Return shows status 3 weeks after filing; processing takes 8 to 12 weeks, up to 16.
+Key FAQs: How soon can I check my refund status? What information do I need? How often does Where's My Refund update? Why is my EITC/ACTC refund held? Can I check an amended return? When should I call the IRS?
+
+### Head of Household Filing Status: Who Qualifies
+URL: https://topmoneyapps.com/head-of-household-filing-status.html
+Title: Head of Household Filing Status: Who Qualifies | TopMoneyApps
+Author: Mike Van Kempen
+Updated: December 2026
+Summary: You can file as head of household if you are unmarried or considered unmarried on the last day of the year, paid more than half the cost of keeping up a home for the year, and a qualifying person lived with you more than half the year (IRS Publication 501); a dependent parent need not live with you if you paid more than half the cost of the parent's main home. Married people can be considered unmarried if they file separately, their spouse did not live in the home during the last 6 months of the year, and the home was a child's main home for more than half the year. Standard deduction: $23,625 for 2025 and $24,150 for 2026 (single: $15,750 and $16,100). 2026 head of household brackets: 10% to $17,700, 12% to $67,450, 22% to $105,700 (Rev. Proc. 2025-32). Hypothetical: on $60,000 of 2026 wages with the standard deduction and no credits, tax is $3,948 as head of household vs. $5,020 single, $1,072 less.
+Key FAQs: Who qualifies for head of household? Can I file as head of household if I'm still married? What is the 2026 standard deduction for head of household? Can I file HOH if my parent doesn't live with me? Can two people use the same child?

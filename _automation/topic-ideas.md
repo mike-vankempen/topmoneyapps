@@ -266,11 +266,11 @@ described neutrally from its own site: no score or rank, it is not in scores.jso
 ## Added 2026-12-05 (check overlap with existing pages before claiming)
 
 - [x] what-is-a-roth-ira-five-year-rule — The Roth IRA 5-Year Rules Explained — explainer — investing-guides (retirement) (check backdoor-roth-ira.html and roth-conversion-explained.html first) — published 2026-12-07 as roth-ira-five-year-rule.html
-- [ ] how-to-open-a-roth-ira — How to Open a Roth IRA, Step by Step — how-to — investing-guides (retirement) (check best-investing-app-roth-ira.html first)
+- [x] how-to-open-a-roth-ira — How to Open a Roth IRA, Step by Step — how-to — investing-guides (retirement) (check best-investing-app-roth-ira.html first) — published 2026-12-07
 - [x] w9-form-explained — Form W-9 Explained: When You Need One and What to Enter — explainer — money-guides (taxes) (check w2-vs-1099.html first) — published 2026-12-07
-- [ ] form-1099-int-explained — Form 1099-INT: Reporting Interest Income — explainer — money-guides (taxes) (check taxes-on-savings-interest.html first)
-- [ ] how-to-check-your-tax-refund-status — How to Check Your Tax Refund Status — how-to — money-guides (taxes) (check average-tax-refund-by-state-2026.html first)
-- [ ] head-of-household-filing-status — Head of Household Filing Status: Who Qualifies — explainer — money-guides (taxes) (check standard-deduction-2026.html first)
+- [-] form-1099-int-explained — Form 1099-INT: Reporting Interest Income — explainer — money-guides (taxes) (check taxes-on-savings-interest.html first) — skipped 2026-12-07: main query overlaps taxes-on-savings-interest.html, which has an H2 "Form 1099-INT: What Your Bank Sends You" with a box 1/2/3/8 table, the $10 threshold and a no-form FAQ
+- [x] how-to-check-your-tax-refund-status — How to Check Your Tax Refund Status — how-to — money-guides (taxes) (check average-tax-refund-by-state-2026.html first) — published 2026-12-07
+- [x] head-of-household-filing-status — Head of Household Filing Status: Who Qualifies — explainer — money-guides (taxes) (check standard-deduction-2026.html first) — published 2026-12-07
 - [ ] marginal-vs-effective-tax-rate — Marginal vs. Effective Tax Rate — explainer — money-guides (taxes) (check tax-brackets-2026.html first)
 - [ ] itemized-vs-standard-deduction — Itemized vs. Standard Deduction: How to Choose — explainer — money-guides (taxes) (check standard-deduction-2026.html and salt-deduction-cap-2026.html first)
 - [ ] credit-card-late-fee-rules — Credit Card Late Fees: What Card Issuers Can Charge — explainer — money-guides (credit) (check goodwill-letter-late-payment.html first)
