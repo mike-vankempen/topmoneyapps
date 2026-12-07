@@ -257,9 +257,9 @@ described neutrally from its own site: no score or rank, it is not in scores.jso
 - [x] medicare-advantage-vs-medigap — Medicare Advantage vs. Medigap — explainer — money-guides (planning) (check medicare-part-b-premium-2027.html first) — published 2026-12-06
 - [x] ssi-vs-ssdi — SSI vs. SSDI: Who Qualifies and How Much They Pay — explainer — money-guides (planning) (check disability-insurance-explained.html first) — published 2026-12-06
 - [x] how-to-read-a-w2 — How to Read Your W-2, Box by Box — how-to — money-guides (taxes) (check w4-form-explained.html and how-to-read-a-pay-stub.html first) — published 2026-12-06
-- [ ] agi-vs-magi — AGI vs. MAGI: What Each Means on Your Tax Return — explainer — money-guides (taxes)
-- [ ] how-to-file-a-tax-extension — How to File a Tax Extension (Form 4868) — how-to — money-guides (taxes) (check tax-filing-deadline-2027.html first)
-- [ ] medicare-enrollment-periods — Medicare Enrollment Periods Explained — explainer — money-guides (planning) (check medicare-part-b-premium-2027.html first)
+- [x] agi-vs-magi — AGI vs. MAGI: What Each Means on Your Tax Return — explainer — money-guides (taxes)
+- [x] how-to-file-a-tax-extension — How to File a Tax Extension (Form 4868) — how-to — money-guides (taxes) (check tax-filing-deadline-2027.html first)
+- [x] medicare-enrollment-periods — Medicare Enrollment Periods Explained — explainer — money-guides (planning) (check medicare-part-b-premium-2027.html first)
 - [ ] mortgage-preapproval — How to Get Preapproved for a Mortgage — how-to — money-guides (housing) (check fha-vs-conventional-loan.html first)
 - [ ] consumer-price-index-explained — What Is the Consumer Price Index (CPI)? — explainer — money-guides (planning) (check inflation-rate-by-year.html first)
 
