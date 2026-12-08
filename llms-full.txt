@@ -2937,3 +2937,27 @@ Author: Mike Van Kempen
 Updated: December 2026
 Summary: Steps (CFPB): confirm you owe it; ask for an itemized list of charges or a superbill; compare with the explanation of benefits and use internal appeal/external review; ask about financial assistance (ACA requires 501(c)(3) hospitals to have programs); negotiate to an affordable amount or an interest-free payment plan; avoid credit cards and medical credit cards (high interest, may lose ability to negotiate). No Surprises Act (effective Jan 1, 2022) protects insured patients from surprise out-of-network bills; ground ambulance not covered; unmet deductibles are not violations. Uninsured/self-pay: good faith estimate when care is scheduled 3+ business days ahead; dispute if bill is $400+ over the estimate, within 120 calendar days, $25 fee (deducted if you win); no collections during dispute. Medicare 1-800-633-4227; CFPB (855) 411-2372.
 Key FAQs: Can you negotiate a hospital bill?; What is a good faith estimate?; Can I dispute a medical bill that is higher than my good faith estimate?; Should I put a medical bill on a credit card?
+
+### How to Get Your IRS Tax Transcript: Online, Mail or Phone
+URL: https://topmoneyapps.com/how-to-get-irs-tax-transcript.html
+Title: How to Get Your IRS Tax Transcript: Online, Mail or Phone | TopMoneyApps
+Author: Mike Van Kempen
+Updated: December 2026
+Summary: IRS transcripts are free. Five types: tax return (original return as filed; current + 3 prior years; usually meets mortgage lenders' needs), tax account (filing status, taxable income, payments, later changes; generally current + 9 prior years online, current + 3 by mail/phone), record of account (both combined; current + 3), wage and income (W-2, 1098, 1099, 5498 data; current + 9; about 85-document limit; current-year data generally available first week of February), verification of non-filing letter (after June 15 for current year; anytime for prior 3). Ways to order: IRS Individual Online Account via Login.gov or ID.me (all types, immediate); Get transcript by mail or 800-908-9946 (tax return or account only; 5 to 10 calendar days to the address on file); Form 4506-T (all types, older years). Current-year availability: e-filed refund/no balance due 2-3 weeks; paper 6-8 weeks. Copy of a return needs Form 4506: $30 per return, up to 75 calendar days, Form 1040 copies generally kept 7 years (Rev. 4-2025). Moved? File Form 8822 first (four to six weeks).
+Key FAQs: How long does it take to get an IRS transcript?; Is an IRS tax transcript free?; Which transcript do I need for a mortgage?; How many years back can I get a transcript?
+
+### Form 1099-R Explained: Boxes and Distribution Codes
+URL: https://topmoneyapps.com/form-1099-r-explained.html
+Title: Form 1099-R Explained: Boxes and Distribution Codes | TopMoneyApps
+Author: Mike Van Kempen
+Updated: December 2026
+Summary: Form 1099-R reports distributions of $10 or more from retirement and profit-sharing plans, IRAs, pensions, annuities and insurance contracts (2026 IRS instructions). Recipient copies are due January 31; for tax year 2026 that falls on Sunday, so the deadline is Monday, February 1, 2027 (Pub. 1099 weekend rule). 2026 changes: Box 7 split into 7a (distribution codes) and 7b (IRA/SEP/SIMPLE), new 7c (Trump account) and 7d (earnings on excess contributions); Box 8 split into 8a/8b; code Y for QCDs optional for 2026. Key boxes: 1 gross distribution, 2a taxable amount, 2b taxable amount not determined / total distribution, 4 federal tax withheld, 5 after-tax or Roth basis, 6 NUA, 11 first year of designated Roth. Codes include 1 early no exception, 2 early with exception, 4 death, 7 normal, B designated Roth, G direct rollover, H Roth 401(k) to Roth IRA rollover, J early Roth IRA, L loan treated as distribution, M plan loan offset, Q qualified Roth IRA, Y QCD. Direct rollover: Box 2a zero, code G. Eligible rollover distributions paid to the recipient have mandatory 20% withholding; IRA distributions are not subject to that rule.
+Key FAQs: When will I get my Form 1099-R?; What does code 7 mean on Form 1099-R?; What does code G mean on Form 1099-R?; What changed on the 2026 Form 1099-R?
+
+### SoFi Invest vs. Fidelity (2026): Fees, Robo and Margin
+URL: https://topmoneyapps.com/sofi-invest-vs-fidelity.html
+Title: SoFi Invest vs. Fidelity (2026): Fees, Robo and Margin | TopMoneyApps
+Author: Mike Van Kempen
+Updated: December 2026
+Summary: Both charge $0 commissions on online U.S. stock and ETF trades. Options: Fidelity $0.65 per contract; SoFi $0 commission plus $0.02/contract Options Regulatory Fee (SoFi fee schedule, Dec 1, 2026). Robo: Fidelity Go $0 advisory fee under $25,000, 0.35% at $25,000+, $10 to start; SoFi 0.25% a year, $50 to begin. Minimums: Fidelity none; SoFi $5 to begin investing. Margin (smallest tier): SoFi 9.75% up to $50,000; Fidelity 12.075% under $25,000 (base 10.825% since Sep 18, 2026). Fees: SoFi $100 outgoing ACAT, $25 inactivity fee per 6 months of login inactivity, mutual fund fee 0.2% capped at $20 on certain funds; Fidelity $0 transfer of assets, $49.95 on transaction-fee funds. SoFi Crypto trading fee 0.90%-1.90% by monthly volume (Oct 5, 2026). Fractional shares from $1 at both. Not ranked; SoFi Invest appears in the TopMoneyApps beginners guide.
+Key FAQs: Does Fidelity charge for options trades?; Which robo-advisor costs less, SoFi or Fidelity Go?; Does SoFi Invest charge a fee to transfer out?

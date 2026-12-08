@@ -286,12 +286,12 @@ described neutrally from its own site: no score or rank, it is not in scores.jso
 - [x] pension-lump-sum-vs-annuity — Pension Lump Sum vs. Monthly Annuity Payments — explainer — investing-guides (retirement) (check pension-vs-401k.html and what-is-an-annuity.html first) — published 2026-12-08
 - [x] betterment-vs-schwab-intelligent-portfolios — Betterment vs. Schwab Intelligent Portfolios — comparison — comparisons (check best-app-robo-advisor.html first) — published 2026-12-08
 - [x] how-to-negotiate-a-medical-bill — How to Negotiate a Medical Bill — how-to — money-guides (planning) — published 2026-12-08
-- [ ] sofi-invest-vs-fidelity — SoFi Invest vs. Fidelity — comparison — comparisons
+- [x] sofi-invest-vs-fidelity — SoFi Invest vs. Fidelity — comparison — comparisons — published 2026-12-08
 
 ## Added 2026-12-07 (check overlap with existing pages before claiming)
 
-- [ ] how-to-get-irs-tax-transcript — How to Get Your IRS Tax Transcript — how-to — money-guides (taxes)
-- [ ] form-1099-r-explained — Form 1099-R: Retirement Distributions and Distribution Codes — explainer — money-guides (taxes) (check how-to-roll-over-a-401k.html first)
+- [x] how-to-get-irs-tax-transcript — How to Get Your IRS Tax Transcript — how-to — money-guides (taxes) — published 2026-12-08
+- [x] form-1099-r-explained — Form 1099-R: Retirement Distributions and Distribution Codes — explainer — money-guides (taxes) (check how-to-roll-over-a-401k.html first) — published 2026-12-08
 - [ ] form-1099-div-explained — Form 1099-DIV: What Each Box Means — explainer — money-guides (taxes) (check dividend-tax-rates-2026.html first)
 - [ ] form-1099-b-explained — Form 1099-B: Reporting Stock Sales and Cost Basis — explainer — money-guides (taxes) (check capital-gains-tax-rates-2026.html and wash-sale-rule.html first)
 - [ ] cd-ladder — How to Build a CD Ladder — how-to — money-guides (saving) (check best-cd-rates.html first)
