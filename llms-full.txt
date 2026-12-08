@@ -2913,3 +2913,27 @@ Author: Mike Van Kempen
 Updated: December 2026
 Summary: A money market account is a bank or credit union deposit account insured by the FDIC or NCUA up to $250,000 (CFPB); it may require a minimum deposit and limit transactions. Chase cites a 0.63% average money market account rate for September 2026. A money market fund is a mutual fund investing in short-term debt such as Treasury bills and commercial paper; it is not FDIC-insured and can lose money (Investor.gov). Most funds seek a stable $1.00 NAV; institutional prime and tax-exempt funds float. Types: government, prime, tax-exempt. SIPC covers fund shares up to $500,000 if a brokerage fails, not investment losses (FINRA). The 2008 Reserve Primary Fund broke the buck after holding $785 million of Lehman paper.
 Key FAQs: Can you lose money in a money market fund?; Is a money market account FDIC-insured?; Does SIPC protect money market funds?
+
+### Pension Lump Sum vs. Monthly Annuity: How to Choose
+URL: https://topmoneyapps.com/pension-lump-sum-vs-annuity.html
+Title: Pension Lump Sum vs. Monthly Annuity: How to Choose | TopMoneyApps
+Author: Mike Van Kempen
+Updated: December 2026
+Summary: A pension annuity pays a fixed monthly amount for life (single life, term certain, or 50%/100% joint and survivor); a lump sum pays the benefit's value once and shifts investing, inflation and longevity risk to you. The CFPB calls it a one-time choice; if PBGC pays the benefit, the selection cannot be changed after the first payment. PBGC insures private-sector pensions up to a limit: for plans terminating in 2027, $8,113.64/month straight-life at 65, $7,302.28 joint-and-50%-survivor at 65, $2,028.41 at 45. A lump sum loses PBGC and certain creditor protections (CFPB). Taxes: lump sums are generally ordinary income; 20% mandatory withholding if paid to you, none on a direct rollover; 60 days to roll over and you must replace the 20% (IRS $10,000/$2,000 example); 10% additional tax under 59½ unless an exception applies. Schwab example: $1,470/month vs. $300,000 at 65 needs ~0.6%/yr over 18 years, 3.2% to age 90, 4.1% to 95.
+Key FAQs: Is it better to take a pension lump sum or monthly payments?; How is a pension lump sum taxed?; How do I avoid the 20% withholding on a pension lump sum?; Is my pension protected if my employer goes bankrupt?
+
+### Betterment vs. Schwab Intelligent Portfolios (2026)
+URL: https://topmoneyapps.com/betterment-vs-schwab-intelligent-portfolios.html
+Title: Betterment vs. Schwab Intelligent Portfolios (2026) | TopMoneyApps
+Author: Mike Van Kempen
+Updated: December 2026
+Summary: TopMoneyApps scores: Charles Schwab 4.93/5, Betterment 4.13/5 (investing). Schwab Intelligent Portfolios: $5,000 minimum, no advisory fee or commissions, ETF expenses apply; sample portfolios hold 6.9%-15.0% cash swept to Schwab Bank (rate tied to SWGXX 7-day yield, reset monthly), and Schwab Bank earns more the larger the cash allocation; tax-loss harvesting for taxable accounts with $50,000+; Premium $300 one-time plus $30/month. Betterment (Dec 1, 2026): no minimum balance; Digital 0.25%/yr with $24,000+ balance or $200+/month deposits, else $5/month; 0.15% on $1M-$2M, 0.10% above $2M; ~0.5% operational cash target; Premium 0.65% under $1M with $100,000 minimum and CFP access; $100 outbound transfer fee; Cash Reserve 3.50% APY as of Sep 21, 2026.
+Key FAQs: Is Schwab Intelligent Portfolios really free?; How much does Betterment cost?; Does Schwab Intelligent Portfolios offer tax-loss harvesting?; How much cash does Schwab Intelligent Portfolios hold?
+
+### How to Negotiate a Medical Bill, Step by Step
+URL: https://topmoneyapps.com/how-to-negotiate-a-medical-bill.html
+Title: How to Negotiate a Medical Bill, Step by Step | TopMoneyApps
+Author: Mike Van Kempen
+Updated: December 2026
+Summary: Steps (CFPB): confirm you owe it; ask for an itemized list of charges or a superbill; compare with the explanation of benefits and use internal appeal/external review; ask about financial assistance (ACA requires 501(c)(3) hospitals to have programs); negotiate to an affordable amount or an interest-free payment plan; avoid credit cards and medical credit cards (high interest, may lose ability to negotiate). No Surprises Act (effective Jan 1, 2022) protects insured patients from surprise out-of-network bills; ground ambulance not covered; unmet deductibles are not violations. Uninsured/self-pay: good faith estimate when care is scheduled 3+ business days ahead; dispute if bill is $400+ over the estimate, within 120 calendar days, $25 fee (deducted if you win); no collections during dispute. Medicare 1-800-633-4227; CFPB (855) 411-2372.
+Key FAQs: Can you negotiate a hospital bill?; What is a good faith estimate?; Can I dispute a medical bill that is higher than my good faith estimate?; Should I put a medical bill on a credit card?

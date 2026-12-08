@@ -283,9 +283,9 @@ described neutrally from its own site: no score or rank, it is not in scores.jso
 - [x] brokered-cds-explained — Brokered CDs Explained — explainer — investing-guides (getting started) (check best-cd-rates.html first) — published 2026-12-08
 - [x] money-market-fund-vs-money-market-account — Money Market Fund vs. Money Market Account — explainer — investing-guides (getting started) (check money-market-account-vs-high-yield-savings.html first) — published 2026-12-08
 - [x] form-1098-t-explained — Form 1098-T: What It Shows and How It Affects Education Credits — explainer — money-guides (taxes) (check education-tax-credits-2026 idea first) — published 2026-12-08
-- [ ] pension-lump-sum-vs-annuity — Pension Lump Sum vs. Monthly Annuity Payments — explainer — investing-guides (retirement) (check pension-vs-401k.html and what-is-an-annuity.html first)
-- [ ] betterment-vs-schwab-intelligent-portfolios — Betterment vs. Schwab Intelligent Portfolios — comparison — comparisons (check best-app-robo-advisor.html first)
-- [ ] how-to-negotiate-a-medical-bill — How to Negotiate a Medical Bill — how-to — money-guides (planning)
+- [x] pension-lump-sum-vs-annuity — Pension Lump Sum vs. Monthly Annuity Payments — explainer — investing-guides (retirement) (check pension-vs-401k.html and what-is-an-annuity.html first) — published 2026-12-08
+- [x] betterment-vs-schwab-intelligent-portfolios — Betterment vs. Schwab Intelligent Portfolios — comparison — comparisons (check best-app-robo-advisor.html first) — published 2026-12-08
+- [x] how-to-negotiate-a-medical-bill — How to Negotiate a Medical Bill — how-to — money-guides (planning) — published 2026-12-08
 - [ ] sofi-invest-vs-fidelity — SoFi Invest vs. Fidelity — comparison — comparisons
 
 ## Added 2026-12-07 (check overlap with existing pages before claiming)
