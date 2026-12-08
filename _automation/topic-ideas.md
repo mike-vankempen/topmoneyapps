@@ -279,10 +279,10 @@ described neutrally from its own site: no score or rank, it is not in scores.jso
 - [x] average-propane-price-by-state-2026 — Average Propane Price by State (EIA data) — stats — stats (check average-heating-bill-winter-2026.html first)
 - [-] consumer-price-index-explained — What Is the CPI and How Is Inflation Measured — explainer — money-guides (planning) (check inflation-rate-by-year.html first) — skipped 2026-12-07: duplicate idea; overlaps inflation-rate-by-year.html
 - [x] what-is-escheatment-unclaimed-money — How to Find Unclaimed Money in Your Name — how-to — money-guides (saving) — published 2026-12-08 as how-to-find-unclaimed-money.html
-- [ ] hysa-vs-cd — High-Yield Savings vs. CD: Which Pays More — explainer — money-guides (saving) (check best-cd-rates.html and best-high-yield-savings.html first)
-- [ ] brokered-cds-explained — Brokered CDs Explained — explainer — investing-guides (getting started) (check best-cd-rates.html first)
-- [ ] money-market-fund-vs-money-market-account — Money Market Fund vs. Money Market Account — explainer — investing-guides (getting started) (check money-market-account-vs-high-yield-savings.html first)
-- [ ] form-1098-t-explained — Form 1098-T: What It Shows and How It Affects Education Credits — explainer — money-guides (taxes) (check education-tax-credits-2026 idea first)
+- [-] hysa-vs-cd — High-Yield Savings vs. CD: Which Pays More — explainer — money-guides (saving) (check best-cd-rates.html and best-high-yield-savings.html first) — skipped 2026-12-08: main query overlaps best-cd-rates.html (title "...When a CD Beats a High-Yield Savings Account" and H2 "CD vs. High-Yield Savings Account: When to Pick Each")
+- [x] brokered-cds-explained — Brokered CDs Explained — explainer — investing-guides (getting started) (check best-cd-rates.html first) — published 2026-12-08
+- [x] money-market-fund-vs-money-market-account — Money Market Fund vs. Money Market Account — explainer — investing-guides (getting started) (check money-market-account-vs-high-yield-savings.html first) — published 2026-12-08
+- [x] form-1098-t-explained — Form 1098-T: What It Shows and How It Affects Education Credits — explainer — money-guides (taxes) (check education-tax-credits-2026 idea first) — published 2026-12-08
 - [ ] pension-lump-sum-vs-annuity — Pension Lump Sum vs. Monthly Annuity Payments — explainer — investing-guides (retirement) (check pension-vs-401k.html and what-is-an-annuity.html first)
 - [ ] betterment-vs-schwab-intelligent-portfolios — Betterment vs. Schwab Intelligent Portfolios — comparison — comparisons (check best-app-robo-advisor.html first)
 - [ ] how-to-negotiate-a-medical-bill — How to Negotiate a Medical Bill — how-to — money-guides (planning)

@@ -2889,3 +2889,27 @@ Updated: December 2026
 Summary: Standard homeowners insurance does not cover earthquake damage (NAIC); coverage is sold as an endorsement or stand-alone policy and typically covers repairs to the home and attached structures, personal belongings and additional living expenses (FEMA). Not covered: fire caused by an earthquake (homeowners policy typically covers it), vehicles, floods, sinkholes, masonry veneer. Deductibles are usually 2%-20% of insured value (NAIC); a 10% deductible on a $400,000 home is $40,000. QuakeOdds.com (a free Charlie Labs tool) shows short-term odds of an M3+/M4+/M5+ quake within 31 miles of any U.S. ZIP code using USGS data.
 Key facts: Only 11% of American homeowners had earthquake insurance (III poll cited by NAIC); about 10% of Californians; New Madrid region coverage fell from 60.2% (2000) to 11.4% (2021). USGS (Jan 2024): nearly 75% of the U.S. could experience damaging shaking over the next 100 years; NAIC: 42 states at risk. California Earthquake Authority sells through participating insurers; renters policies from about $35 a year; retrofit discounts up to 25%, 21% for mobilehomes.
 Key FAQs: Does homeowners insurance cover earthquakes? How many homeowners have earthquake insurance? How much is the deductible on earthquake insurance? How can I check the earthquake risk where I live? Is earthquake insurance worth it?
+
+### Form 1098-T Explained: What Each Box Means
+URL: https://topmoneyapps.com/form-1098-t-explained.html
+Title: Form 1098-T Explained: What Each Box Means | TopMoneyApps
+Author: Mike Van Kempen
+Updated: December 2026
+Summary: Form 1098-T, Tuition Statement, is filed by eligible colleges, universities and vocational schools to report payments received for qualified tuition and related expenses (Box 1) and scholarships or grants the school administered (Box 5). Boxes 2-3 are reserved; Box 4 and 6 show prior-year adjustments; Box 7 flags payments for a term starting January-March of the next year; Box 8 half-time; Box 9 graduate; Box 10 insurer refunds (2026 IRS instructions). Exceptions: no-credit courses, nonresident aliens unless requested, expenses paid entirely by scholarships, formal billing arrangements. The IRS says students generally get the form by January 31, the law generally requires it to claim the AOTC (up to $2,500 per student) or LLC (up to $2,000 per return), and the Box 1 amount may differ from what you actually paid.
+Key FAQs: When should I get my Form 1098-T?; Do I need a Form 1098-T to claim an education credit?; Why doesn't Box 1 match what I paid?
+
+### Brokered CDs Explained: How They Work and the Risks
+URL: https://topmoneyapps.com/brokered-cds-explained.html
+Title: Brokered CDs Explained: How They Work and the Risks | TopMoneyApps
+Author: Mike Van Kempen
+Updated: December 2026
+Summary: A brokered CD is a bank-issued certificate of deposit sold through a deposit broker such as a brokerage firm; the bank usually issues a master CD to the broker. SEC (Nov 2023): FDIC-insured up to $250,000 per customer, per insured bank, per ownership category, counting other deposits at the same bank; records should show the broker as agent or custodian. Brokered CDs generally have no early withdrawal penalty but are sold on a secondary market, where you may lose money if rates rose; some have no secondary market; sale fees may apply. Maturities range from six months to 30 years; callable CDs can be redeemed by the bank; a 'one-year non-callable' CD may mature in 15 or 20 years. Brokered CDs generally pay simple interest in cash ($1,000 at 5% for 5 years: $1,250 simple vs. $1,276.28 compound).
+Key FAQs: Are brokered CDs FDIC-insured?; Can you lose money on a brokered CD?; Do brokered CDs have early withdrawal penalties?
+
+### Money Market Fund vs. Money Market Account
+URL: https://topmoneyapps.com/money-market-fund-vs-money-market-account.html
+Title: Money Market Fund vs. Money Market Account | TopMoneyApps
+Author: Mike Van Kempen
+Updated: December 2026
+Summary: A money market account is a bank or credit union deposit account insured by the FDIC or NCUA up to $250,000 (CFPB); it may require a minimum deposit and limit transactions. Chase cites a 0.63% average money market account rate for September 2026. A money market fund is a mutual fund investing in short-term debt such as Treasury bills and commercial paper; it is not FDIC-insured and can lose money (Investor.gov). Most funds seek a stable $1.00 NAV; institutional prime and tax-exempt funds float. Types: government, prime, tax-exempt. SIPC covers fund shares up to $500,000 if a brokerage fails, not investment losses (FINRA). The 2008 Reserve Primary Fund broke the buck after holding $785 million of Lehman paper.
+Key FAQs: Can you lose money in a money market fund?; Is a money market account FDIC-insured?; Does SIPC protect money market funds?
