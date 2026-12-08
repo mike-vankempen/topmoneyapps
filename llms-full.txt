@@ -2853,3 +2853,30 @@ Author: Mike Van Kempen
 Updated: December 2026
 Summary: You can file as head of household if you are unmarried or considered unmarried on the last day of the year, paid more than half the cost of keeping up a home for the year, and a qualifying person lived with you more than half the year (IRS Publication 501); a dependent parent need not live with you if you paid more than half the cost of the parent's main home. Married people can be considered unmarried if they file separately, their spouse did not live in the home during the last 6 months of the year, and the home was a child's main home for more than half the year. Standard deduction: $23,625 for 2025 and $24,150 for 2026 (single: $15,750 and $16,100). 2026 head of household brackets: 10% to $17,700, 12% to $67,450, 22% to $105,700 (Rev. Proc. 2025-32). Hypothetical: on $60,000 of 2026 wages with the standard deduction and no credits, tax is $3,948 as head of household vs. $5,020 single, $1,072 less.
 Key FAQs: Who qualifies for head of household? Can I file as head of household if I'm still married? What is the 2026 standard deduction for head of household? Can I file HOH if my parent doesn't live with me? Can two people use the same child?
+
+### Average Propane Price by State (2026): EIA Weekly Data
+URL: https://topmoneyapps.com/average-propane-price-by-state-2026.html
+Title: Average Propane Price by State (2026): EIA Weekly Data | TopMoneyApps
+Author: Mike Van Kempen
+Updated: December 2026
+Summary: EIA weekly residential propane prices (dollars per gallon, excluding taxes) for the week of November 30, 2026 (released Dec 2, 2026): U.S. average $2.804, down 1.0 cent on the week and up 32.6 cents from a year earlier. 38 states surveyed; highest Florida $5.124, Connecticut $4.370, New Jersey $4.102, Rhode Island $4.025; lowest Iowa $1.772, Nebraska $1.826, North Dakota $1.855, South Dakota $1.998. Regions: East Coast $3.768, New England $3.920, Central Atlantic $3.680, Lower Atlantic $3.736, Midwest $2.285, Gulf Coast $3.127, Rocky Mountain $2.515. Every surveyed state was higher than a year earlier (+21.1 cents Iowa to +62.5 cents Connecticut). Residential heating oil averaged $5.271 (+$1.531 y/y).
+Key facts: EIA Winter Fuels Outlook (Oct 6, 2026) forecasts propane-heated homes will spend $1,246 Nov 2026-Mar 2027 (-3%): Northeast $1,687 (-15%), Midwest $1,305 (-4%), South $1,164 (0%); forecast winter price $2.52/gal (Northeast $3.28, Midwest $2.04, South $3.19); 494 gallons average; 6.36 million households heat primarily with propane. Weekly data collected October-March, released Wednesdays after 1 p.m. ET; next release Dec 9, 2026.
+Key FAQs: What is the average price of propane per gallon right now? Which state has the most expensive propane? Which state has the cheapest propane? How much will it cost to heat with propane this winter? How often does the EIA update propane prices?
+
+### Average Car Insurance Cost by Age (2026): Teens to 80+
+URL: https://topmoneyapps.com/average-car-insurance-cost-by-age-2026.html
+Title: Average Car Insurance Cost by Age (2026): Teens to 80+ | TopMoneyApps
+Author: Mike Van Kempen
+Updated: December 2026
+Summary: Experian (Nov 13, 2026; blended full and minimum coverage, annual): under 20 women $3,186 / men $3,382; 20-29 $2,719 / $2,797; 30-39 $2,386 / $2,288; 40-49 $2,243 / $2,165; 50-59 $2,020 / $1,984; 60-69 $1,810 / $1,810; 70-79 $1,770 / $1,905; 80+ $1,731 / $2,011. MoneyGeek (2025 analysis, updated Mar 24, 2026), full coverage per year: age 16 $7,962, 17 $7,452, 18 $6,988, 19 $6,262, 20 $5,994, 21 $5,519, 25 $4,606, 26-64 $1,506, 65+ $1,884; minimum coverage at 16 $3,960, 18 $3,414, 26-64 $740.
+Key facts: Experian national average as of October 2026: $2,245/yr all coverage, $2,899 full, $1,592 minimum; women $2,204, men $2,280. ValuePenguin (updated Oct 1, 2026): $2,495/yr full coverage, $908 minimum; an 18-year-old pays about 2.5 times as much as a 30-year-old. Men's costs rise again after 70; women's keep falling.
+Key FAQs: How much is car insurance for an 18-year-old? At what age does car insurance go down? Which age group pays the least for car insurance? Do men pay more for car insurance than women? What is the average cost of car insurance in 2026?
+
+### How to Find Unclaimed Money in Your Name
+URL: https://topmoneyapps.com/how-to-find-unclaimed-money.html
+Title: How to Find Unclaimed Money in Your Name (Free) | TopMoneyApps
+Author: Mike Van Kempen
+Updated: December 2026
+Summary: Search MissingMoney.com (free, sponsored by NAUPA; 49 states, DC and Puerto Rico, not Hawaii, per AARP) and the official unclaimed property site of every state where you have lived, worked or banked; property is reported to the state where the company is located. Searching is free on official state sites. Federal sources: Treasury Hunt (savings bonds), PBGC (pensions), HUD (FHA refunds), IRS Where's My Refund, Department of Labor (unpaid wages), VA life insurance, FDIC and NCUA (failed banks/credit unions), SEC, U.S. Courts Unclaimed Funds Locator.
+Key facts: About 1 in 7 Americans has unclaimed property (NAUPA via AARP); states returned more than $5.4 billion July 2022-June 2023; average MissingMoney.com claim $2,080; typical dormancy period 3-5 years. FTC: the government won't call or text and ask you to pay to search for unclaimed funds; an upfront processing fee is a scam; state programs don't text alerts.
+Key FAQs: Is it free to search for unclaimed money? How do I know if I have unclaimed money? How common is unclaimed money? Which state holds my unclaimed money? Is a call about unclaimed money a scam?

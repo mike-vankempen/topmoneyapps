@@ -364,6 +364,7 @@ A: Chase Sapphire Reserve ($795/yr) is better for dining and everyday travel rew
 - How to Open a Roth IRA, Step by Step: https://topmoneyapps.com/how-to-open-a-roth-ira.html
 - How to Check Your Tax Refund Status: https://topmoneyapps.com/how-to-check-your-tax-refund-status.html
 - Head of Household Filing Status: Who Qualifies: https://topmoneyapps.com/head-of-household-filing-status.html
+- How to Find Unclaimed Money in Your Name: https://topmoneyapps.com/how-to-find-unclaimed-money.html
 - What Is a 529 Plan? How It Works, Rules and 2026 Changes: https://topmoneyapps.com/529-plan-explained.html
 - What Is PMI? Cost, How to Remove It and FHA MIP Rules: https://topmoneyapps.com/what-is-pmi.html
 - HELOC vs. Home Equity Loan: Differences, Rates and Risks: https://topmoneyapps.com/heloc-vs-home-equity-loan.html
@@ -448,6 +449,7 @@ A: Chase Sapphire Reserve ($795/yr) is better for dining and everyday travel rew
 - Average American debt 2026 (avg $105,444 total per consumer, $19.1T US household debt in Q3 2026; by type: mortgage $13.37T, auto $1.73T, student $1.66T, credit card $1.29T, HELOC $481B; 5.0% delinquent; by generation, Gen X highest ~$158K; NY Fed & Experian): https://topmoneyapps.com/average-american-debt-2026.html
 - Cost of living by state 2026 (index where US avg=100; Hawaii highest ~185, Mississippi/Oklahoma lowest ~85-86; housing is the main driver; C2ER/MERIC): https://topmoneyapps.com/cost-of-living-by-state-2026.html
 - Average car insurance by state 2026 (national avg ~$2,470/yr full coverage; NY/Nevada/Louisiana/Florida highest ~$3,900-4,030, Vermont/Maine cheapest ~$1,540; how to lower it): https://topmoneyapps.com/average-car-insurance-by-state-2026.html
+- Average Car Insurance Cost by Age (2026): Teens to 80+: https://topmoneyapps.com/average-car-insurance-cost-by-age-2026.html
 - Cost to raise a child 2026 (~$331,000 to age 18, ~$18,400/yr; by category housing 29%, food 18%, childcare/education 16%, transport 15%, healthcare 9%; excludes college; USDA framework): https://topmoneyapps.com/cost-to-raise-a-child-2026.html
 - Average Social Security check 2026 (avg retired worker $2,071/mo after 2.8% COLA; max $2,969 at 62, $4,152 at 67 FRA, $5,181 at 70; how to maximize; SSA): https://topmoneyapps.com/average-social-security-check-2026.html
 - Social Security COLA 2027: 3.6% Raise and New Benefit Amounts: https://topmoneyapps.com/social-security-cola-2027.html
@@ -495,6 +497,7 @@ A: Chase Sapphire Reserve ($795/yr) is better for dining and everyday travel rew
 - Cost of Thanksgiving dinner 2026 (classic dinner for 10 ~$55.18, ~$5.52/person; down from 2022 peak $64.05; turkey $21.50; South cheapest ~$50, West priciest ~$62; AFBF): https://topmoneyapps.com/cost-of-thanksgiving-dinner-2026.html
 - Average heating bill winter 2026-27 (EIA: natural gas $640 -9%, electricity $1,196 +4%, propane $1,246 -3%, heating oil $2,115 +21%; gas cheapest, oil hit hardest): https://topmoneyapps.com/average-heating-bill-winter-2026.html
 - Average Natural Gas Bill by State (2026): https://topmoneyapps.com/average-natural-gas-bill-by-state-2026.html
+- Average Propane Price by State (2026): EIA Weekly Data: https://topmoneyapps.com/average-propane-price-by-state-2026.html
 - States with no income tax 2026 (9 states: AK, FL, NV, NH, SD, TN, TX, WA, WY; NH fully phased out I&D tax in 2025; WA taxes high capital gains; how they fund themselves): https://topmoneyapps.com/states-with-no-income-tax-2026.html
 - Average credit card interest rate 2026 (~22.4% on new offers per WalletHub Nov 2026; 22.36% on accounts assessed interest and 21.19% all accounts per Fed G.19 Q3 2026; by tier: excellent 17.4%, good 23.6%, fair 27.3%, store 33%; payoff math): https://topmoneyapps.com/average-credit-card-interest-rate-2026.html
 - Rent vs buy 2026 (renting cheaper in all 50 largest metros, ~$920/mo gap; range $64 Pittsburgh to $2,425 San Jose; buying wins after ~5-7 yrs; Realtor.com): https://topmoneyapps.com/rent-vs-buy-2026.html
