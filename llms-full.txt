@@ -3093,3 +3093,30 @@ Updated: December 2026
 Summary: A Loan Estimate is a standard three-page form lenders must send within three business days of a mortgage application. Page 1 covers loan terms, projected payments and costs at closing; page 2 itemizes closing costs in sections A through J and calculates cash to close; page 3 shows comparisons (In 5 Years, APR, TIP) and other considerations. Includes how to compare offers and what to do if you never received one.
 Key facts: Delivered within 3 business days of application; same standard form at all lenders (CFPB). Not used for reverse mortgages, HELOCs and certain other loans (Truth-in-Lending disclosures instead). Section C services can be shopped; lender must give a written list of providers. Lender-controlled costs: sections A, B and lender credits in J. In 5 Years: total paid over five years minus principal paid off = interest and fees. CFPB complaint line (855) 411-2372.
 Key FAQs: When do I get a Loan Estimate?; Which closing costs can I shop for?; What does In 5 Years mean on a Loan Estimate?; Why is the APR higher than the interest rate?; Is a Loan Estimate a loan approval?
+
+### Custodial Roth IRA for Kids: Rules, Limits and How It Works
+URL: https://topmoneyapps.com/custodial-roth-ira.html
+Title: Custodial Roth IRA for Kids: Rules, Limits and How It Works | TopMoneyApps
+Author: Mike Van Kempen
+Updated: December 2026
+Summary: A custodial Roth IRA is a Roth IRA an adult opens and manages for a child under 18 who has earned income. Covers the 2026 and 2027 contribution limit, what counts as a child's earned income, who can fund it, withdrawals, control at the age of termination, financial aid and how to open one.
+Key facts: 2026 cap is the lesser of the child's earned income or $7,500 from all sources combined (IRS IR-2025-111; Schwab, June 29, 2026); IRA limit stays $7,500 for 2027 (IRS IR-2026-136, Nov 12, 2026). Earned income can be W-2 wages or self-employment such as babysitting or mowing lawns; family-business pay must be a fair market wage; keep an income log if no W-2 (Schwab; Fidelity). Anyone, including parents or grandparents, can contribute up to the child's earnings (Schwab; Kiplinger). Custodian controls until the age of termination, typically 18 or 21, up to 25 in some states (Schwab). Contributions generally withdrawable penalty-free; earnings need 59 1/2 and the 5-year rule (Schwab; Fidelity). Not reported on FAFSA, but withdrawals may have to be reported as income on a future FAFSA (Schwab). 2026 contributions allowed until April 15, 2027 (Kiplinger). Fidelity Roth IRA for Kids: $0 minimum, $0 account fees.
+Key FAQs: Can a child have a Roth IRA?; How much can I put in my child's Roth IRA in 2026?; Can parents contribute to a child's custodial Roth IRA?; Does my child need a W-2 to open a Roth IRA?; When does a child take control of a custodial Roth IRA?
+
+### What Is a REIT? How REITs Work, Types and How They're Taxed
+URL: https://topmoneyapps.com/what-is-a-reit.html
+Title: What Is a REIT? How REITs Work, Types and How They're Taxed | TopMoneyApps
+Author: Mike Van Kempen
+Updated: December 2026
+Summary: A real estate investment trust (REIT) owns and typically operates income-producing real estate or finances it through mortgages. Explains publicly traded, non-traded and private REITs, the 90% payout rule, how REIT dividends are taxed including the Section 199A deduction, the main risks and how to research a REIT.
+Key facts: REITs must distribute at least 90% of taxable income (SEC bulletin, Aug 30, 2016). Dividends generally taxed as ordinary income, not qualified rates (SEC Investor.gov). Section 199A allows up to 20% of qualified REIT dividends (1099-DIV box 5); not allowed for shares held 45 days or less in the 91-day window around the ex-dividend date (IRS FAQ); One Big Beautiful Bill Act (law July 4, 2025) made Section 199A permanent (RSM; Iowa State CALT). Non-traded REITs: upfront fees about 9-10% (Investor.gov), up to 15% (2015 SEC bulletin); hard to sell; liquidity events may take 10+ years; distributions may come from offering proceeds and borrowings; typical minimum $1,000-$2,500. Private REITs are exempt from SEC registration and typically limited to accredited investors. Publicly traded REIT filings are on SEC EDGAR.
+Key FAQs: What is a REIT in simple terms?; How are REIT dividends taxed?; Do REITs have to pay out 90% of their income?; What is the difference between a traded and a non-traded REIT?; Can REIT dividends get the 20% QBI deduction?
+
+### Form 1099-NEC Explained: Boxes, Deadlines and Taxes
+URL: https://topmoneyapps.com/form-1099-nec-explained.html
+Title: Form 1099-NEC Explained: Boxes, Deadlines and Taxes | TopMoneyApps
+Author: Mike Van Kempen
+Updated: December 2026
+Summary: Form 1099-NEC reports nonemployee compensation paid to contractors and freelancers. Covers the four IRS reporting conditions, the $600-to-$2,000 threshold change for 2026 payments, what boxes 1a-7 mean, what is not reported on the form, deadlines, and how recipients report the income.
+Key facts: Threshold $2,000 for tax years beginning after 2025, may be inflation-adjusted from 2027 (IRS 2026 Instructions for Forms 1099-MISC and 1099-NEC); previously $600 (Iowa State CALT). File on or before January 31, next business day if weekend/holiday; 2026 forms due Feb 1, 2027. New boxes 1b (cash tips), 1c (Treasury Tipped Occupation Code), 1d (qualified overtime); box 3 excess golden parachute payments; box 4 backup withholding. Card/payment-card payments go on Form 1099-K; personal payments not reportable; corporate exemption doesn't apply to legal services. Business income goes on Schedule C; self-employment tax applies at $400+ net earnings; SE tax rate 15.3% (12.4% Social Security + 2.9% Medicare), 2026 Social Security wage base $184,500. Non-business income goes on Schedule 1 line 8j. Income must be reported even without a 1099-NEC; Form SS-8 to request a worker-status determination.
+Key FAQs: What is Form 1099-NEC used for?; What is the 1099-NEC threshold for 2026?; Do I have to report income if I didn't get a 1099-NEC?; When is Form 1099-NEC due?; What should I do if my 1099-NEC is wrong?

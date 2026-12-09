@@ -309,9 +309,9 @@ described neutrally from its own site: no score or rank, it is not in scores.jso
 - [x] capital-loss-carryover — Capital Loss Deduction and Carryover Rules — explainer — investing-guides (check wash-sale-rule.html and capital-gains-tax-rates-2026.html first) — published 2026-12-09
 - [x] brokerage-cash-sweep — Brokerage Cash Sweep Programs Explained — explainer — investing-guides (getting started) (check money-market-account-vs-high-yield-savings.html first) — published 2026-12-09
 - [x] how-to-read-a-loan-estimate — How to Read a Mortgage Loan Estimate — how-to — money-guides (housing) (check mortgage-closing-costs.html and mortgage-preapproval.html first) — published 2026-12-09
-- [ ] custodial-roth-ira — Custodial Roth IRA for Kids: Rules and Limits — explainer — investing-guides (retirement) (check spousal-ira.html first)
-- [ ] what-is-a-reit — What Is a REIT? How Real Estate Investment Trusts Work and Are Taxed — explainer — investing-guides (getting started) (check best-app-real-estate-investing.html first)
-- [ ] form-1099-nec-explained — Form 1099-NEC Explained for Freelancers — explainer — money-guides (taxes) (check w2-vs-1099.html and w9-form-explained.html first)
+- [x] custodial-roth-ira — Custodial Roth IRA for Kids: Rules and Limits — explainer — investing-guides (retirement) (check spousal-ira.html first) — published 2026-12-09
+- [x] what-is-a-reit — What Is a REIT? How Real Estate Investment Trusts Work and Are Taxed — explainer — investing-guides (getting started) (check best-app-real-estate-investing.html first) — published 2026-12-09
+- [x] form-1099-nec-explained — Form 1099-NEC Explained for Freelancers — explainer — money-guides (taxes) (check w2-vs-1099.html and w9-form-explained.html first) — published 2026-12-09
 - [ ] ira-recharacterization — IRA Recharacterization: How to Switch a Contribution — explainer — investing-guides (retirement) (check roth-conversion-explained.html first)
 - [ ] excess-ira-contribution — How to Fix an Excess IRA Contribution — how-to — investing-guides (retirement) (check 2026-contribution-limits.html first)
 - [ ] series-ee-savings-bonds — Series EE Savings Bonds: Rate and How They Work — explainer — money-guides (saving) (check i-bonds.html first)
@@ -330,3 +330,26 @@ described neutrally from its own site: no score or rank, it is not in scores.jso
 - [ ] freeze-childs-credit — How to Freeze Your Child's Credit — how-to — money-guides (credit) (check how-to-freeze-your-credit.html first)
 - [ ] tax-refund-offset — Tax Refund Offsets: Why Your Refund Was Reduced — explainer — money-guides (taxes) (check how-to-check-your-tax-refund-status.html first)
 - [ ] credit-card-annual-fee — Credit Card Annual Fees: How They Work and How to Get One Waived — explainer — money-guides (credit) (check how-to-close-a-credit-card.html first)
+
+## Added 2026-12-09 (check overlap with existing pages before claiming)
+
+- [ ] nanny-tax — The Nanny Tax: Household Employee Rules and Schedule H — explainer — money-guides (taxes)
+- [ ] reverse-mortgage-explained — Reverse Mortgages (HECM): How They Work, Costs and Risks — explainer — money-guides (housing)
+- [ ] title-insurance-explained — Title Insurance: Lender's vs. Owner's Policy — explainer — money-guides (housing) (check mortgage-closing-costs.html and how-to-read-a-loan-estimate.html first)
+- [ ] ugma-vs-utma — UGMA vs. UTMA Custodial Accounts — explainer — investing-guides (getting started) (check 529-plan-explained.html, kiddie-tax-2026.html and custodial-roth-ira.html first)
+- [ ] trump-accounts-explained — Trump Accounts for Children: Rules and Contribution Limits — explainer — investing-guides (retirement) (IRS/Treasury sources only; check custodial-roth-ira.html first)
+- [ ] medicare-irmaa-2027 — Medicare IRMAA Surcharges for 2027 — explainer — money-guides (planning) (CMS/SSA sources; check medicare pages first)
+- [ ] form-w2-explained — Form W-2 Explained: What Each Box Means — explainer — money-guides (taxes) (check w2-vs-1099.html and how-to-read-a-pay-stub.html first)
+- [ ] hsa-eligible-expenses — What Can You Buy With an HSA? Eligible Expenses — explainer — money-guides (insurance) (IRS Pub 502; check hsa-vs-fsa.html first)
+- [ ] chapter-7-vs-chapter-13-bankruptcy — Chapter 7 vs. Chapter 13 Bankruptcy: Key Differences — explainer — money-guides (credit) (general information only, no legal advice; check bankruptcy-statistics-2026.html first)
+- [ ] opportunity-zone-investing — Qualified Opportunity Zones: How the Tax Break Works — explainer — investing-guides (by strategy)
+- [ ] term-life-conversion — Converting Term Life Insurance to Permanent: How It Works — explainer — money-guides (insurance) (check life-insurance-guide.html first)
+- [ ] form-1098-mortgage-interest — Form 1098: Mortgage Interest Statement Explained — explainer — money-guides (taxes) (check form-1098-t-explained.html first)
+- [ ] mortgage-interest-deduction — Mortgage Interest Deduction: Limits and Who Benefits — explainer — money-guides (taxes) (check itemized-vs-standard-deduction.html first)
+- [ ] backup-withholding-explained — Backup Withholding: Why 24% Was Taken and How to Stop It — explainer — money-guides (taxes) (verify current rate in IRS Pub 1281; check w9-form-explained.html first)
+- [ ] form-5498-explained — Form 5498: IRA Contribution Information Explained — explainer — money-guides (taxes)
+- [ ] treasury-notes-vs-bonds — Treasury Notes vs. Treasury Bonds — explainer — investing-guides (getting started) (check treasury-bills.html and what-is-a-bond.html first)
+- [ ] espp-explained — Employee Stock Purchase Plans (ESPP): Discounts and Taxes — explainer — investing-guides (by strategy)
+- [ ] rsu-taxes — How Restricted Stock Units (RSUs) Are Taxed — explainer — investing-guides (by strategy)
+- [ ] credit-card-chargeback — How to Dispute a Credit Card Charge (Chargebacks) — how-to — money-guides (credit) (check how-to-dispute-a-credit-report-error.html first)
+- [ ] executor-of-estate-duties — What an Executor Does: Duties and Timeline — explainer — money-guides (insurance) (general information only, no legal advice; check trust-and-will-review.html first)
