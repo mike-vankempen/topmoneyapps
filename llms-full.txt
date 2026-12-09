@@ -3039,3 +3039,30 @@ Updated: December 2026
 Summary: A bond ladder is a portfolio of individual bonds or CDs that mature on different dates (Schwab); as each rung matures, the principal can be reinvested at the ladder's longest term or spent. Goals: manage interest-rate risk and cash flow. Risks: call risk (Fidelity: keep callable bonds out), default, reinvestment at lower rates, selling before maturity, higher minimums.
 Key facts: Schwab example $100,000 in 10 rungs of $10,000 and a suggested minimum of 10 securities; bonds typically sold in $1,000 or $5,000 minimums (Fidelity, Apr 2026); TreasuryDirect minimum $100 in $100 multiples; E*TRADE hypothetical $5,000: single 3-year bond $450 interest vs. five-rung ladder $500, $900 with reinvestment at 4%. Fidelity: for smaller amounts, Treasury or CD ladders reduce credit risk; Schwab: for small amounts, bond funds or ETFs may make more sense.
 Key FAQs: What is a bond ladder?; How much money do you need for a bond ladder?; Should a bond ladder include callable bonds?; Is a bond ladder better than a bond fund?; What happens when a bond in the ladder matures?
+
+### Is Social Security Taxable? How Benefits Are Taxed
+URL: https://topmoneyapps.com/taxes-on-social-security-benefits.html
+Title: Is Social Security Taxable? How Benefits Are Taxed | TopMoneyApps
+Author: Mike Van Kempen
+Updated: December 2026
+Summary: Social Security benefits can be federally taxable depending on combined income (AGI + tax-exempt interest + half of benefits, per SSA). Up to 85% of benefits can be taxable; 85% is a cap on the taxable portion, not a tax rate. SSI is not taxable. Covers IRS Publication 915 worksheets, Form SSA-1099 box 5, voluntary withholding and the 2025-2028 senior deduction.
+Key facts: Single/HOH: up to 50% taxable at $25,000-$34,000 combined income, up to 85% above $34,000. Married filing jointly: $32,000-$44,000 and above $44,000. Married filing separately and lived with spouse: base amount $0. SSA withholding options 7%, 10%, 12% or 22% (Form W-4V or my Social Security). IRS senior deduction: extra $6,000 per person 65+ for 2025-2028, phasing out above $75,000 MAGI ($150,000 joint); Pub 915 (2026) base amounts unchanged.
+Key FAQs: Is Social Security taxable?; What counts as combined income for Social Security?; Do I pay 85% tax on my Social Security?; Is SSI taxable?; Can I have federal tax withheld from my Social Security?; Does the $6,000 senior deduction make Social Security tax-free?
+
+### How to Set Up an IRS Payment Plan: Options and Fees
+URL: https://topmoneyapps.com/irs-payment-plan.html
+Title: How to Set Up an IRS Payment Plan: Options and Fees | TopMoneyApps
+Author: Mike Van Kempen
+Updated: December 2026
+Summary: How to pay an IRS balance over time: short-term payment plans (180 days or less) and long-term installment agreements, who can apply online, setup fees as of December 2026, what happens while on a plan, and alternatives from IRS Topic 202.
+Key facts: Short-term plan: owe less than $100,000, $0 setup fee. Online long-term plan: owe $50,000 or less and all returns filed. Long-term setup fees: $29 online direct debit, $69 online other methods, $107/$178 by phone, mail or in person; low income (AGI at or below 250% of federal poverty level) direct-debit fee waived, $43 otherwise and may be reimbursed. Revise plan: $6 online, $89 otherwise. Online tool hours 5 a.m. to midnight ET. Interest and some penalties continue until paid in full; collection statute (generally 10 years) not suspended during an installment agreement. Guaranteed installment agreement: $10,000 or less of tax, paid within 3 years.
+Key FAQs: How much does an IRS payment plan cost to set up?; How much can you owe and still apply online?; Does interest stop on an IRS payment plan?; Can a business apply for an IRS payment plan online?; What if I can't afford an IRS installment agreement?
+
+### Municipal Bonds: How They Work and How They're Taxed
+URL: https://topmoneyapps.com/municipal-bonds-explained.html
+Title: Municipal Bonds: How They Work and How They're Taxed | TopMoneyApps
+Author: Mike Van Kempen
+Updated: December 2026
+Summary: Municipal bonds are debt issued by states, cities, counties, school districts, agencies and U.S. territories, usually paying interest semi-annually. Covers general obligation vs. revenue vs. private activity (conduit) bonds, tax treatment (federal exemption often but not always, in-state exemption, AMT, taxable munis, capital gains), tax-equivalent yield, risks and how to research bonds on EMMA.
+Key facts: Tax-equivalent yield = tax-exempt yield / (1 - tax bracket); MSRB example 3.00% at 37% bracket = 4.76%. Fixed-rate munis typically sold in multiples of $5,000; VRDOs often $100,000 minimum. Maturities often 1 to 30 years; many calls not allowed before a set period such as 10 years. Taxable muni issuance grew from $33 billion (2018) to $146 billion (2020), about 30% of 2020 new issues (MSRB). Tax-exempt interest counts in the Social Security combined income test (IRS Pub 915).
+Key FAQs: Are municipal bonds tax-free?; What is the difference between general obligation and revenue bonds?; How do you calculate tax-equivalent yield?; How much do you need to buy a municipal bond?; Where can I research a municipal bond?
