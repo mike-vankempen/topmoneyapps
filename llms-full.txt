@@ -3012,3 +3012,30 @@ Updated: December 2026
 Summary: A donor-advised fund is a separately identified account maintained by a 501(c)(3) sponsoring organization (IRS). You contribute, the sponsor takes legal control, and you keep advisory privileges over grants and investments. The deduction generally comes in the year you contribute and requires a contemporaneous written acknowledgment that the sponsor has exclusive legal control.
 Key facts: cash gifts deductible up to 60% of AGI, long-term appreciated stock up to 30%, excess carried over up to 5 years. 2026 changes (OBBBA): itemized charitable deductions reduced by 0.5% of AGI; tax benefit capped at 35% for 37%-bracket households (2026 thresholds $640,600 single/HOH, $768,700 MFJ per Kitces); new $1,000/$2,000 non-itemizer cash deduction excludes DAF gifts; 60% cash limit unchanged.
 Key FAQs: What is a donor-advised fund?; When do you get the tax deduction for a donor-advised fund?; How much can you deduct for a donor-advised fund contribution?; Do donor-advised fund gifts count for the 2026 non-itemizer charitable deduction?; Can I take money back out of a donor-advised fund?
+
+### 1031 Exchange Rules: How Like-Kind Exchanges Work
+URL: https://topmoneyapps.com/1031-exchange-explained.html
+Title: 1031 Exchange Rules: How Like-Kind Exchanges Work | TopMoneyApps
+Author: Mike Van Kempen
+Updated: December 2026
+Summary: A 1031 (like-kind) exchange defers, but does not eliminate, tax on gain when real property held for business or investment is exchanged for like-kind real property. Since January 1, 2018, Section 1031 applies only to real property; machinery, equipment, vehicles, artwork, collectibles and patents generally no longer qualify (IRS).
+Key facts: identify replacement within 45 days of transferring the old property; receive it within 180 days or by the tax return due date including extensions, whichever is earlier (Form 8824 instructions). Personal residences, real property held primarily for sale and U.S.-for-foreign real estate swaps don't qualify. Money or other property received is taxable to that extent; losses can't be recognized. Qualified intermediaries can't be the taxpayer's agents or related parties. Report on Form 8824; related-party exchanges also require Form 8824 for the next 2 years.
+Key FAQs: What is a 1031 exchange?; What are the 1031 exchange deadlines?; Can you do a 1031 exchange on your primary home?; Is a 1031 exchange tax-free?; Can you exchange equipment or vehicles under Section 1031?
+
+### What Cosigning a Loan Means for You and Your Credit
+URL: https://topmoneyapps.com/cosigning-a-loan.html
+Title: What Cosigning a Loan Means for You and Your Credit | TopMoneyApps
+Author: Mike Van Kempen
+Updated: December 2026
+Summary: A cosigner agrees to repay someone else's debt if the borrower doesn't. The FTC's required Notice to Cosigner warns you may owe the full debt plus late fees or collection costs, and the creditor can collect from you without first trying the borrower (some states require otherwise). The loan can be reported on the cosigner's credit report.
+Key facts: CFPB 2015: companies rejected 90% of private student loan borrowers who applied for co-signer release. CFPB 2014: many private student loan contracts allow auto-default when the co-signer dies or files bankruptcy; more than 90% of new private student loans were co-signed (2012 finding). Release requires lender and borrower agreement (FTC). Protections: check your budget, ask for total owed, request statements or missed-payment notices, keep copies, check state rules.
+Key FAQs: Does cosigning a loan affect your credit?; Can a lender collect from the cosigner without first trying the borrower?; Can you remove yourself as a cosigner?; What happens to a private student loan if the cosigner dies?; What is the Notice to Cosigner?
+
+### How a Bond Ladder Works: Rungs, Risks and Costs
+URL: https://topmoneyapps.com/bond-ladder-explained.html
+Title: How a Bond Ladder Works: Rungs, Risks and Costs | TopMoneyApps
+Author: Mike Van Kempen
+Updated: December 2026
+Summary: A bond ladder is a portfolio of individual bonds or CDs that mature on different dates (Schwab); as each rung matures, the principal can be reinvested at the ladder's longest term or spent. Goals: manage interest-rate risk and cash flow. Risks: call risk (Fidelity: keep callable bonds out), default, reinvestment at lower rates, selling before maturity, higher minimums.
+Key facts: Schwab example $100,000 in 10 rungs of $10,000 and a suggested minimum of 10 securities; bonds typically sold in $1,000 or $5,000 minimums (Fidelity, Apr 2026); TreasuryDirect minimum $100 in $100 multiples; E*TRADE hypothetical $5,000: single 3-year bond $450 interest vs. five-rung ladder $500, $900 with reinvestment at 4%. Fidelity: for smaller amounts, Treasury or CD ladders reduce credit risk; Schwab: for small amounts, bond funds or ETFs may make more sense.
+Key FAQs: What is a bond ladder?; How much money do you need for a bond ladder?; Should a bond ladder include callable bonds?; Is a bond ladder better than a bond fund?; What happens when a bond in the ladder matures?
