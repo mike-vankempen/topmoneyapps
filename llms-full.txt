@@ -2985,3 +2985,30 @@ Author: Mike Van Kempen
 Updated: December 2026
 Summary: "Financial advisor" is a title, not a legal category. SEC-registered investment advisers owe a fiduciary duty under the Advisers Act made up of a duty of care and a duty of loyalty that applies to the entire relationship (SEC Chairman Clayton, 2019). Broker-dealers follow Regulation Best Interest, which applies when they make a recommendation and has four component obligations (disclosure, care, conflict of interest, compliance); it does not require ongoing monitoring unless the broker agrees to provide it. Neither Reg BI nor the adviser's duty of care can be satisfied by disclosure alone. Advisers typically charge asset-based or flat fees; brokers charge commissions and transaction-based costs. Dual registrants follow the standard for the capacity they act in. Form CRS relationship summaries (two pages, four for dual registrants) cover services, fees, conflicts, standard of conduct and disciplinary history. Check professionals on Investor.gov (Investment Adviser Public Disclosure) or FINRA BrokerCheck.
 Key FAQs: Is every financial advisor a fiduciary?; What is the difference between fiduciary duty and Regulation Best Interest?; How do I find out if an advisor is a fiduciary?; What is Form CRS?
+
+### Health Insurance Deductible vs. Out-of-Pocket Maximum
+URL: https://topmoneyapps.com/deductible-vs-out-of-pocket-maximum.html
+Title: Health Insurance Deductible vs. Out-of-Pocket Maximum | TopMoneyApps
+Author: Mike Van Kempen
+Updated: December 2026
+Summary: Your deductible is what you pay for covered care before your plan starts paying; the out-of-pocket maximum is the most you pay for covered, in-network care in a plan year, after which the plan pays 100%. Deductible, copays and coinsurance count toward the maximum; premiums, non-covered services, out-of-network care and charges above the allowed amount do not.
+Key facts: federal out-of-pocket limit $10,600 individual / $21,200 family for 2026 and $12,000 / $24,000 for 2027 (HealthCare.gov; CMS guidance Jan 29, 2026). HealthCare.gov example: $1,500 deductible, 20% coinsurance, $5,000 out-of-pocket limit; on a $125 visit the patient pays $125 before the deductible, $25 after, $0 after the limit.
+Key FAQs: Does the deductible count toward the out-of-pocket maximum?; Do premiums count toward the out-of-pocket maximum?; What is the out-of-pocket maximum for 2026?; What is the out-of-pocket maximum for 2027?; What happens after I hit my out-of-pocket maximum?
+
+### Medicaid vs. Medicare: Who Qualifies and What Each Covers
+URL: https://topmoneyapps.com/medicaid-vs-medicare.html
+Title: Medicaid vs. Medicare: Who Qualifies and What Each Covers | TopMoneyApps
+Author: Mike Van Kempen
+Updated: December 2026
+Summary: Medicare is a federal health insurance program for people 65+ and some younger people with disabilities (ESRD, ALS, or 24+ months of SSDI), with no income requirement. Medicaid is a joint federal and state program for certain low-income people; each state sets its own eligibility rules, and Medicaid pays providers directly.
+Key facts: 12 million dual eligibles (7.2M low-income seniors, 4.8M people with disabilities; more than 15% of Medicaid enrollees) per Medicaid.gov. For dual eligibles Medicare pays first, Medicaid last; full-benefit Medicaid pays Part B premiums and gives automatic Extra Help. 2026 Medicare Savings Program monthly income limits (individual/couple, excl. AK and HI): QMB $1,350/$1,824, SLMB $1,616/$2,184, QI $1,816/$2,455, QDWI $5,405/$7,299; assets $9,950/$14,910 ($4,000/$6,000 QDWI). Medicaid work requirement of 80 hours/month for certain adults starts Jan 1, 2027 (or earlier in some states); does not apply to people with Medicare.
+Key FAQs: What is the main difference between Medicare and Medicaid?; Can you have Medicare and Medicaid at the same time?; Does Medicaid pay for nursing home care?; Does Medicaid pay the Medicare Part B premium?; Does the 2027 Medicaid work requirement apply to people on Medicare?
+
+### Donor-Advised Funds Explained: How They Work and Tax Rules
+URL: https://topmoneyapps.com/donor-advised-fund-explained.html
+Title: Donor-Advised Funds Explained: How They Work and Tax Rules | TopMoneyApps
+Author: Mike Van Kempen
+Updated: December 2026
+Summary: A donor-advised fund is a separately identified account maintained by a 501(c)(3) sponsoring organization (IRS). You contribute, the sponsor takes legal control, and you keep advisory privileges over grants and investments. The deduction generally comes in the year you contribute and requires a contemporaneous written acknowledgment that the sponsor has exclusive legal control.
+Key facts: cash gifts deductible up to 60% of AGI, long-term appreciated stock up to 30%, excess carried over up to 5 years. 2026 changes (OBBBA): itemized charitable deductions reduced by 0.5% of AGI; tax benefit capped at 35% for 37%-bracket households (2026 thresholds $640,600 single/HOH, $768,700 MFJ per Kitces); new $1,000/$2,000 non-itemizer cash deduction excludes DAF gifts; 60% cash limit unchanged.
+Key FAQs: What is a donor-advised fund?; When do you get the tax deduction for a donor-advised fund?; How much can you deduct for a donor-advised fund contribution?; Do donor-advised fund gifts count for the 2026 non-itemizer charitable deduction?; Can I take money back out of a donor-advised fund?
