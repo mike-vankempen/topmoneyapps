@@ -3066,3 +3066,30 @@ Updated: December 2026
 Summary: Municipal bonds are debt issued by states, cities, counties, school districts, agencies and U.S. territories, usually paying interest semi-annually. Covers general obligation vs. revenue vs. private activity (conduit) bonds, tax treatment (federal exemption often but not always, in-state exemption, AMT, taxable munis, capital gains), tax-equivalent yield, risks and how to research bonds on EMMA.
 Key facts: Tax-equivalent yield = tax-exempt yield / (1 - tax bracket); MSRB example 3.00% at 37% bracket = 4.76%. Fixed-rate munis typically sold in multiples of $5,000; VRDOs often $100,000 minimum. Maturities often 1 to 30 years; many calls not allowed before a set period such as 10 years. Taxable muni issuance grew from $33 billion (2018) to $146 billion (2020), about 30% of 2020 new issues (MSRB). Tax-exempt interest counts in the Social Security combined income test (IRS Pub 915).
 Key FAQs: Are municipal bonds tax-free?; What is the difference between general obligation and revenue bonds?; How do you calculate tax-equivalent yield?; How much do you need to buy a municipal bond?; Where can I research a municipal bond?
+
+### Capital Loss Carryover: The $3,000 Rule and How It Works
+URL: https://topmoneyapps.com/capital-loss-carryover.html
+Title: Capital Loss Carryover: The $3,000 Rule and How It Works | TopMoneyApps
+Author: Mike Van Kempen
+Updated: December 2026
+Summary: If capital losses exceed capital gains, you can deduct the lesser of $3,000 ($1,500 married filing separately) or your net capital loss against other income; the rest carries forward to later years. Covers short-term vs. long-term netting, how carryovers keep their character, a worked example, where to find the carryover amount, and what happens to carryovers for married couples and at death.
+Key facts: Annual deduction: lesser of $3,000 ($1,500 MFS) or net loss on Schedule D line 16, claimed on Form 1040 line 7a (IRS Topic 409, reviewed Nov 9, 2026). Unused loss carries forward to later years; 26 U.S.C. 1212(b) sets no year limit and keeps short-term/long-term character; the deduction taken uses up short-term losses first. Capital Loss Carryover Worksheet in Pub 550 or Schedule D instructions. Carryovers usable on decedent's final return, then lost; half of losses on jointly held assets go to the surviving spouse (The Tax Adviser, Rev. Rul. 74-175). Example: $15,000 short-term loss and $4,000 long-term gain = $11,000 net loss, $3,000 deducted, $8,000 short-term carryover.
+Key FAQs: How much capital loss can I deduct in a year?; Does a capital loss carryover expire?; Does a carryover stay short-term or long-term?; Where do I find my capital loss carryover amount?; What happens to a capital loss carryover when someone dies?
+
+### Brokerage Cash Sweep Programs Explained: Rates and Risks
+URL: https://topmoneyapps.com/brokerage-cash-sweep.html
+Title: Brokerage Cash Sweep Programs Explained: Rates and Risks | TopMoneyApps
+Author: Mike Van Kempen
+Updated: December 2026
+Summary: A cash sweep program decides where uninvested cash in a brokerage account goes. The three common options are a bank sweep (FDIC-insured deposits), a money market fund sweep (no FDIC insurance) and a free credit balance. Covers FDIC vs. SIPC coverage, why default bank sweep rates can be low, example programs at Fidelity, Schwab and Robinhood, and questions to ask your broker.
+Key facts: FDIC: $250,000 per customer per participating bank per ownership category (bank sweeps). SIPC: up to $500,000 per customer including $250,000 for cash claims; does not cover investment losses (SEC Investor.gov, May 2025). FINRA (Aug 2023): many full-service firms offer only bank sweeps; rate gap can be as much as 5 percent. Most broker-dealers keep part of sweep bank interest as a fee (SEC 2014 bulletin). Examples: Fidelity default SPAXX 7-day yield 3.63% (Dec 8, 2026); Schwab Intelligent Portfolios sweep 3.55% APY (effective Dec 1, 2026); Robinhood High-Yield Cash 3.60% APY for Gold members ($5/month) as of Sept 17, 2026.
+Key FAQs: Is a brokerage cash sweep FDIC insured?; What is the difference between a bank sweep and a money market sweep?; Why is my brokerage cash earning so little?; Does SIPC cover cash in my brokerage account?; Can I change my cash sweep option?
+
+### How to Read a Mortgage Loan Estimate, Page by Page
+URL: https://topmoneyapps.com/how-to-read-a-loan-estimate.html
+Title: How to Read a Mortgage Loan Estimate, Page by Page | TopMoneyApps
+Author: Mike Van Kempen
+Updated: December 2026
+Summary: A Loan Estimate is a standard three-page form lenders must send within three business days of a mortgage application. Page 1 covers loan terms, projected payments and costs at closing; page 2 itemizes closing costs in sections A through J and calculates cash to close; page 3 shows comparisons (In 5 Years, APR, TIP) and other considerations. Includes how to compare offers and what to do if you never received one.
+Key facts: Delivered within 3 business days of application; same standard form at all lenders (CFPB). Not used for reverse mortgages, HELOCs and certain other loans (Truth-in-Lending disclosures instead). Section C services can be shopped; lender must give a written list of providers. Lender-controlled costs: sections A, B and lender credits in J. In 5 Years: total paid over five years minus principal paid off = interest and fees. CFPB complaint line (855) 411-2372.
+Key FAQs: When do I get a Loan Estimate?; Which closing costs can I shop for?; What does In 5 Years mean on a Loan Estimate?; Why is the APR higher than the interest rate?; Is a Loan Estimate a loan approval?

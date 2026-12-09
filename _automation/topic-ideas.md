@@ -306,9 +306,9 @@ described neutrally from its own site: no score or rank, it is not in scores.jso
 - [x] municipal-bonds-explained — Municipal Bonds: How They Work and How They're Taxed — explainer — investing-guides (getting started)
 - [x] irs-payment-plan — How to Set Up an IRS Payment Plan — how-to — money-guides (taxes) (check how-to-file-a-tax-extension.html first)
 - [x] taxes-on-social-security-benefits — Is Social Security Taxable? How Benefits Are Taxed — explainer — money-guides (planning) (check average-social-security-check-2026.html first)
-- [ ] capital-loss-carryover — Capital Loss Deduction and Carryover Rules — explainer — investing-guides (check wash-sale-rule.html and capital-gains-tax-rates-2026.html first)
-- [ ] brokerage-cash-sweep — Brokerage Cash Sweep Programs Explained — explainer — investing-guides (getting started) (check money-market-account-vs-high-yield-savings.html first)
-- [ ] how-to-read-a-loan-estimate — How to Read a Mortgage Loan Estimate — how-to — money-guides (housing) (check mortgage-closing-costs.html and mortgage-preapproval.html first)
+- [x] capital-loss-carryover — Capital Loss Deduction and Carryover Rules — explainer — investing-guides (check wash-sale-rule.html and capital-gains-tax-rates-2026.html first) — published 2026-12-09
+- [x] brokerage-cash-sweep — Brokerage Cash Sweep Programs Explained — explainer — investing-guides (getting started) (check money-market-account-vs-high-yield-savings.html first) — published 2026-12-09
+- [x] how-to-read-a-loan-estimate — How to Read a Mortgage Loan Estimate — how-to — money-guides (housing) (check mortgage-closing-costs.html and mortgage-preapproval.html first) — published 2026-12-09
 - [ ] custodial-roth-ira — Custodial Roth IRA for Kids: Rules and Limits — explainer — investing-guides (retirement) (check spousal-ira.html first)
 - [ ] what-is-a-reit — What Is a REIT? How Real Estate Investment Trusts Work and Are Taxed — explainer — investing-guides (getting started) (check best-app-real-estate-investing.html first)
 - [ ] form-1099-nec-explained — Form 1099-NEC Explained for Freelancers — explainer — money-guides (taxes) (check w2-vs-1099.html and w9-form-explained.html first)
