@@ -312,10 +312,10 @@ described neutrally from its own site: no score or rank, it is not in scores.jso
 - [x] custodial-roth-ira — Custodial Roth IRA for Kids: Rules and Limits — explainer — investing-guides (retirement) (check spousal-ira.html first) — published 2026-12-09
 - [x] what-is-a-reit — What Is a REIT? How Real Estate Investment Trusts Work and Are Taxed — explainer — investing-guides (getting started) (check best-app-real-estate-investing.html first) — published 2026-12-09
 - [x] form-1099-nec-explained — Form 1099-NEC Explained for Freelancers — explainer — money-guides (taxes) (check w2-vs-1099.html and w9-form-explained.html first) — published 2026-12-09
-- [ ] ira-recharacterization — IRA Recharacterization: How to Switch a Contribution — explainer — investing-guides (retirement) (check roth-conversion-explained.html first)
-- [ ] excess-ira-contribution — How to Fix an Excess IRA Contribution — how-to — investing-guides (retirement) (check 2026-contribution-limits.html first)
-- [ ] series-ee-savings-bonds — Series EE Savings Bonds: Rate and How They Work — explainer — money-guides (saving) (check i-bonds.html first)
-- [ ] mortgage-points-explained — Mortgage Points: How Buying Down Your Rate Works — explainer — money-guides (housing) (check mortgage-closing-costs.html first)
+- [x] ira-recharacterization — IRA Recharacterization: How to Switch a Contribution — explainer — investing-guides (retirement) (check roth-conversion-explained.html first) — published 2026-12-10
+- [-] excess-ira-contribution — How to Fix an Excess IRA Contribution — how-to — investing-guides (retirement) (check 2026-contribution-limits.html first) — skipped 2026-12-10: main query overlaps how-to-open-a-roth-ira.html (H2 "If You Contribute Too Much" with the three fixes and FAQ "What happens if I contribute too much to a Roth IRA?") and 2026-contribution-limits.html (FAQ "What happens if I contribute too much to a retirement account?")
+- [x] series-ee-savings-bonds — Series EE Savings Bonds: Rate and How They Work — explainer — money-guides (saving) (check i-bonds.html first) — published 2026-12-10
+- [x] mortgage-points-explained — Mortgage Points: How Buying Down Your Rate Works — explainer — money-guides (housing) (check mortgage-closing-costs.html first) — published 2026-12-10
 - [ ] biweekly-mortgage-payments — Biweekly Mortgage Payments: How They Work — explainer — money-guides (housing)
 - [ ] pay-off-mortgage-early — Paying Off a Mortgage Early: Trade-Offs and Prepayment Rules — explainer — money-guides (housing) (general trade-offs only, no personalized advice)
 - [ ] public-service-loan-forgiveness — Public Service Loan Forgiveness (PSLF): Rules and How to Qualify — explainer — money-guides (planning) (check student-loan-repayment-plans-2026.html first)
