@@ -334,9 +334,9 @@ described neutrally from its own site: no score or rank, it is not in scores.jso
 ## Added 2026-12-09 (check overlap with existing pages before claiming)
 
 - [x] nanny-tax — The Nanny Tax: Household Employee Rules and Schedule H — explainer — money-guides (taxes)
-- [ ] reverse-mortgage-explained — Reverse Mortgages (HECM): How They Work, Costs and Risks — explainer — money-guides (housing)
-- [ ] title-insurance-explained — Title Insurance: Lender's vs. Owner's Policy — explainer — money-guides (housing) (check mortgage-closing-costs.html and how-to-read-a-loan-estimate.html first)
-- [ ] ugma-vs-utma — UGMA vs. UTMA Custodial Accounts — explainer — investing-guides (getting started) (check 529-plan-explained.html, kiddie-tax-2026.html and custodial-roth-ira.html first)
+- [x] reverse-mortgage-explained — Reverse Mortgages (HECM): How They Work, Costs and Risks — explainer — money-guides (housing)
+- [x] title-insurance-explained — Title Insurance: Lender's vs. Owner's Policy — explainer — money-guides (housing) (check mortgage-closing-costs.html and how-to-read-a-loan-estimate.html first)
+- [x] ugma-vs-utma — UGMA vs. UTMA Custodial Accounts — explainer — investing-guides (getting started) (check 529-plan-explained.html, kiddie-tax-2026.html and custodial-roth-ira.html first)
 - [ ] trump-accounts-explained — Trump Accounts for Children: Rules and Contribution Limits — explainer — investing-guides (retirement) (IRS/Treasury sources only; check custodial-roth-ira.html first)
 - [ ] medicare-irmaa-2027 — Medicare IRMAA Surcharges for 2027 — explainer — money-guides (planning) (CMS/SSA sources; check medicare pages first)
 - [ ] form-w2-explained — Form W-2 Explained: What Each Box Means — explainer — money-guides (taxes) (check w2-vs-1099.html and how-to-read-a-pay-stub.html first)
