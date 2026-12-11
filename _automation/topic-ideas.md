@@ -350,9 +350,9 @@ described neutrally from its own site: no score or rank, it is not in scores.jso
 - [x] form-5498-explained — Form 5498: IRA Contribution Information Explained — explainer — money-guides (taxes)
 - [x] treasury-notes-vs-bonds — Treasury Notes vs. Treasury Bonds — explainer — investing-guides (getting started) (check treasury-bills.html and what-is-a-bond.html first)
 - [x] espp-explained — Employee Stock Purchase Plans (ESPP): Discounts and Taxes — explainer — investing-guides (by strategy)
-- [ ] rsu-taxes — How Restricted Stock Units (RSUs) Are Taxed — explainer — investing-guides (by strategy)
-- [ ] credit-card-chargeback — How to Dispute a Credit Card Charge (Chargebacks) — how-to — money-guides (credit) (check how-to-dispute-a-credit-report-error.html first)
-- [ ] executor-of-estate-duties — What an Executor Does: Duties and Timeline — explainer — money-guides (insurance) (general information only, no legal advice; check trust-and-will-review.html first)
+- [x] rsu-taxes — How Restricted Stock Units (RSUs) Are Taxed — explainer — investing-guides (by strategy) — published 2026-12-11
+- [x] credit-card-chargeback — How to Dispute a Credit Card Charge (Chargebacks) — how-to — money-guides (credit) (check how-to-dispute-a-credit-report-error.html first) — published 2026-12-11
+- [x] executor-of-estate-duties — What an Executor Does: Duties and Timeline — explainer — money-guides (insurance) (general information only, no legal advice; check trust-and-will-review.html first) — published 2026-12-11
 
 ## Added 2026-12-10 (check overlap with existing pages before claiming)
 
