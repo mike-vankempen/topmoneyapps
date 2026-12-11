@@ -342,10 +342,10 @@ described neutrally from its own site: no score or rank, it is not in scores.jso
 - [-] form-w2-explained — Form W-2 Explained: What Each Box Means — explainer — money-guides (taxes) (check w2-vs-1099.html and how-to-read-a-pay-stub.html first) — skipped 2026-12-10: main query overlaps how-to-read-a-w2.html ("How to Read Your W-2, Box by Box (2026 Form)")
 - [x] hsa-eligible-expenses — What Can You Buy With an HSA? Eligible Expenses — explainer — money-guides (insurance) (IRS Pub 502; check hsa-vs-fsa.html first)
 - [x] chapter-7-vs-chapter-13-bankruptcy — Chapter 7 vs. Chapter 13 Bankruptcy: Key Differences — explainer — money-guides (credit) (general information only, no legal advice; check bankruptcy-statistics-2026.html first)
-- [ ] opportunity-zone-investing — Qualified Opportunity Zones: How the Tax Break Works — explainer — investing-guides (by strategy)
-- [ ] term-life-conversion — Converting Term Life Insurance to Permanent: How It Works — explainer — money-guides (insurance) (check life-insurance-guide.html first)
-- [ ] form-1098-mortgage-interest — Form 1098: Mortgage Interest Statement Explained — explainer — money-guides (taxes) (check form-1098-t-explained.html first)
-- [ ] mortgage-interest-deduction — Mortgage Interest Deduction: Limits and Who Benefits — explainer — money-guides (taxes) (check itemized-vs-standard-deduction.html first)
+- [x] opportunity-zone-investing — Qualified Opportunity Zones: How the Tax Break Works — explainer — investing-guides (by strategy) — published 2026-12-11
+- [x] term-life-conversion — Converting Term Life Insurance to Permanent: How It Works — explainer — money-guides (insurance) (check life-insurance-guide.html first) — published 2026-12-11
+- [x] form-1098-mortgage-interest — Form 1098: Mortgage Interest Statement Explained — explainer — money-guides (taxes) (check form-1098-t-explained.html first) — published 2026-12-11
+- [ ] mortgage-interest-deduction — Mortgage Interest Deduction: Limits and Who Benefits — explainer — money-guides (taxes) (check itemized-vs-standard-deduction.html and form-1098-mortgage-interest.html first)
 - [ ] backup-withholding-explained — Backup Withholding: Why 24% Was Taken and How to Stop It — explainer — money-guides (taxes) (verify current rate in IRS Pub 1281; check w9-form-explained.html first)
 - [ ] form-5498-explained — Form 5498: IRA Contribution Information Explained — explainer — money-guides (taxes)
 - [ ] treasury-notes-vs-bonds — Treasury Notes vs. Treasury Bonds — explainer — investing-guides (getting started) (check treasury-bills.html and what-is-a-bond.html first)
