@@ -345,11 +345,11 @@ described neutrally from its own site: no score or rank, it is not in scores.jso
 - [x] opportunity-zone-investing — Qualified Opportunity Zones: How the Tax Break Works — explainer — investing-guides (by strategy) — published 2026-12-11
 - [x] term-life-conversion — Converting Term Life Insurance to Permanent: How It Works — explainer — money-guides (insurance) (check life-insurance-guide.html first) — published 2026-12-11
 - [x] form-1098-mortgage-interest — Form 1098: Mortgage Interest Statement Explained — explainer — money-guides (taxes) (check form-1098-t-explained.html first) — published 2026-12-11
-- [ ] mortgage-interest-deduction — Mortgage Interest Deduction: Limits and Who Benefits — explainer — money-guides (taxes) (check itemized-vs-standard-deduction.html and form-1098-mortgage-interest.html first)
-- [ ] backup-withholding-explained — Backup Withholding: Why 24% Was Taken and How to Stop It — explainer — money-guides (taxes) (verify current rate in IRS Pub 1281; check w9-form-explained.html first)
-- [ ] form-5498-explained — Form 5498: IRA Contribution Information Explained — explainer — money-guides (taxes)
-- [ ] treasury-notes-vs-bonds — Treasury Notes vs. Treasury Bonds — explainer — investing-guides (getting started) (check treasury-bills.html and what-is-a-bond.html first)
-- [ ] espp-explained — Employee Stock Purchase Plans (ESPP): Discounts and Taxes — explainer — investing-guides (by strategy)
+- [-] mortgage-interest-deduction — Mortgage Interest Deduction: Limits and Who Benefits — explainer — money-guides (taxes) — skipped 2026-12-11: overlaps form-1098-mortgage-interest.html ($750,000/$1M limits, Schedule A lines 8a-8d, itemize step) and 15-vs-30-year-mortgage.html (H2 "What About the Mortgage Interest Deduction?")
+- [-] backup-withholding-explained — Backup Withholding: Why 24% Was Taken and How to Stop It — explainer — money-guides (taxes) — skipped 2026-12-11: overlaps w9-form-explained.html (H2 "Backup Withholding: What Happens If You Don't Send One") and form-1099-k-threshold.html (H2 "Backup Withholding and Deadlines")
+- [x] form-5498-explained — Form 5498: IRA Contribution Information Explained — explainer — money-guides (taxes)
+- [x] treasury-notes-vs-bonds — Treasury Notes vs. Treasury Bonds — explainer — investing-guides (getting started) (check treasury-bills.html and what-is-a-bond.html first)
+- [x] espp-explained — Employee Stock Purchase Plans (ESPP): Discounts and Taxes — explainer — investing-guides (by strategy)
 - [ ] rsu-taxes — How Restricted Stock Units (RSUs) Are Taxed — explainer — investing-guides (by strategy)
 - [ ] credit-card-chargeback — How to Dispute a Credit Card Charge (Chargebacks) — how-to — money-guides (credit) (check how-to-dispute-a-credit-report-error.html first)
 - [ ] executor-of-estate-duties — What an Executor Does: Duties and Timeline — explainer — money-guides (insurance) (general information only, no legal advice; check trust-and-will-review.html first)
