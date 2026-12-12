@@ -370,9 +370,9 @@ described neutrally from its own site: no score or rank, it is not in scores.jso
 - [x] form-1099-c-cancellation-of-debt — Form 1099-C: Is Canceled Debt Taxable? — explainer — money-guides (taxes) (check charge-off-vs-collections.html first)
 - [-] form-1099-int-explained — Form 1099-INT Explained: What Each Box Means — explainer — money-guides (taxes) (check taxes-on-savings-interest.html first) — skipped 2026-12-12: overlaps taxes-on-savings-interest.html (H2 "Form 1099-INT: What Your Bank Sends You"); already skipped 2026-12-07
 - [x] form-1099-misc-explained — Form 1099-MISC Explained: Rents, Royalties and Other Income — explainer — money-guides (taxes) (check form-1099-nec-explained.html first)
-- [ ] form-1099-sa-explained — Forms 1099-SA and 5498-SA: HSA Tax Forms Explained — explainer — money-guides (taxes) (check hsa-vs-fsa.html first)
-- [ ] form-1099-g-explained — Form 1099-G: Unemployment and State Tax Refunds — explainer — money-guides (taxes)
-- [ ] coverdell-esa-vs-529 — Coverdell ESA vs. 529 Plan — explainer — money-guides (planning) (check 529-plan-explained.html first)
+- [x] form-1099-sa-explained — Forms 1099-SA and 5498-SA: HSA Tax Forms Explained — explainer — money-guides (taxes) (check hsa-vs-fsa.html first)
+- [x] form-1099-g-explained — Form 1099-G: Unemployment and State Tax Refunds — explainer — money-guides (taxes)
+- [x] coverdell-esa-vs-529 — Coverdell ESA vs. 529 Plan — explainer — money-guides (planning) (check 529-plan-explained.html first)
 - [ ] super-catch-up-contributions — Age 60-63 Super Catch-Up Contributions Explained — explainer — investing-guides (retirement) (check 2026-contribution-limits.html first)
 - [ ] lottery-winnings-taxes — How Lottery Winnings Are Taxed: Withholding and Lump Sum vs. Annuity — explainer — money-guides (taxes) (tax facts only, no gambling strategy)
 - [ ] selling-an-inherited-house — Selling an Inherited House: Taxes and Basis — explainer — money-guides (taxes) (check step-up-in-basis.html and home-sale-capital-gains-exclusion.html first)

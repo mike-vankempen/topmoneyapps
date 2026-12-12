@@ -573,6 +573,9 @@ A: TopMoneyApps maintains a consolidated personal finance statistics page at top
 - Hobby Income vs. Business Income: How Each Is Taxed: https://topmoneyapps.com/hobby-income-taxes.html
 - Form 1099-C: Is Canceled Debt Taxable?: https://topmoneyapps.com/form-1099-c-cancellation-of-debt.html
 - Form 1099-MISC Explained: Rents, Royalties and Other Income: https://topmoneyapps.com/form-1099-misc-explained.html
+- Forms 1099-SA and 5498-SA: HSA Tax Forms Explained: https://topmoneyapps.com/form-1099-sa-explained.html
+- Form 1099-G Explained: Unemployment and State Tax Refunds: https://topmoneyapps.com/form-1099-g-explained.html
+- Coverdell ESA vs. 529 Plan: Limits, Rules and Differences: https://topmoneyapps.com/coverdell-esa-vs-529.html
 
 ## Full Content Index
 
