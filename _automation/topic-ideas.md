@@ -373,13 +373,13 @@ described neutrally from its own site: no score or rank, it is not in scores.jso
 - [x] form-1099-sa-explained — Forms 1099-SA and 5498-SA: HSA Tax Forms Explained — explainer — money-guides (taxes) (check hsa-vs-fsa.html first)
 - [x] form-1099-g-explained — Form 1099-G: Unemployment and State Tax Refunds — explainer — money-guides (taxes)
 - [x] coverdell-esa-vs-529 — Coverdell ESA vs. 529 Plan — explainer — money-guides (planning) (check 529-plan-explained.html first)
-- [ ] super-catch-up-contributions — Age 60-63 Super Catch-Up Contributions Explained — explainer — investing-guides (retirement) (check 2026-contribution-limits.html first)
-- [ ] lottery-winnings-taxes — How Lottery Winnings Are Taxed: Withholding and Lump Sum vs. Annuity — explainer — money-guides (taxes) (tax facts only, no gambling strategy)
-- [ ] selling-an-inherited-house — Selling an Inherited House: Taxes and Basis — explainer — money-guides (taxes) (check step-up-in-basis.html and home-sale-capital-gains-exclusion.html first)
+- [-] super-catch-up-contributions — Age 60-63 Super Catch-Up Contributions Explained — explainer — investing-guides (retirement) (check 2026-contribution-limits.html first) — skipped 2026-12-12: overlaps 2026-contribution-limits.html (H2 "SECURE 2.0 Super Catch-Up: Ages 60–63" and FAQ "What is the SECURE 2.0 super catch-up contribution?")
+- [x] lottery-winnings-taxes — How Lottery Winnings Are Taxed: Withholding and Lump Sum vs. Annuity — explainer — money-guides (taxes) (tax facts only, no gambling strategy)
+- [x] selling-an-inherited-house — Selling an Inherited House: Taxes and Basis — explainer — money-guides (taxes) (check step-up-in-basis.html and home-sale-capital-gains-exclusion.html first)
 
 ## Added 2026-12-11 (check overlap with existing pages before claiming)
 
-- [ ] incentive-stock-options-taxes — Incentive Stock Options (ISOs): How They're Taxed and the AMT — explainer — investing-guides (by strategy) (check rsu-taxes.html, espp-explained.html, alternative-minimum-tax-2026.html first)
+- [x] incentive-stock-options-taxes — Incentive Stock Options (ISOs): How They're Taxed and the AMT — explainer — investing-guides (by strategy) (check rsu-taxes.html, espp-explained.html, alternative-minimum-tax-2026.html first)
 - [ ] 83b-election — The 83(b) Election: Deadline and When It Matters — explainer — investing-guides (by strategy) (check rsu-taxes.html, qsbs-exclusion.html first)
 - [ ] nonqualified-deferred-compensation — Nonqualified Deferred Compensation (NQDC) Plans Explained — explainer — investing-guides (retirement) (check pension-vs-401k.html first)
 - [ ] cash-balance-pension-plan — Cash Balance Pension Plans: How They Work — explainer — investing-guides (retirement) (check pension-vs-401k.html, pension-lump-sum-vs-annuity.html first)
