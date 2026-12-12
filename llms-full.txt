@@ -3498,3 +3498,30 @@ Updated: December 2026
 Summary: Explains how incentive stock options are taxed: section 422 requirements and the $100,000 limit, no regular tax at grant or exercise, the AMT adjustment on Form 6251 line 2i, qualifying vs. disqualifying dispositions, a worked example, Form 3921 boxes, and adjusting Form 1099-B basis on Form 8949.
 Key facts: ISOs require a stockholder-approved plan, 10-year limits, an exercise price at least FMV at grant, non-transferability, and employment until 3 months before exercise (1 year if disabled) (26 U.S.C. 422; Pub 525). Options first exercisable in a year on stock worth over $100,000 at grant are treated as nonqualified for the excess (422(d)). No regular income at grant or exercise; FMV minus option price is an AMT adjustment on Form 6251 line 2i unless sold the same year; AMT basis increased (Pub 525; Form 6251 instructions). Holding period: later of 2 years from grant and 1 year from transfer; qualifying sales are all capital gain; disqualifying sales at a gain produce wages up to the exercise spread, capped at the actual gain (422(c)(2)); losses are capital (Pub 525). Form 3921 boxes 1-6 (Instructions for Forms 3921/3922). For options granted on or after Jan 1, 2014, Form 1099-B basis excludes income reported on exercise (Pub 525).
 Key FAQs: Do you pay tax when you exercise incentive stock options?; How long do I have to hold ISO shares to get capital gains treatment?; What is a disqualifying disposition of ISO stock?; What is the $100,000 limit on incentive stock options?; What is Form 3921?
+
+### The 83(b) Election: 30-Day Deadline and When It Matters
+URL: https://topmoneyapps.com/83b-election.html
+Title: The 83(b) Election: 30-Day Deadline and When It Matters | TopMoneyApps
+Author: Mike Van Kempen
+Updated: December 2026
+Summary: Explains the Section 83(b) election for restricted property received for services: without it, value minus amount paid is income when the property substantially vests (26 U.S.C. 83(a)); with it, value at transfer minus amount paid is income in the transfer year and later appreciation generally isn't compensation (IRS Pub 525).
+Key facts: Deadline no later than 30 days after transfer (83(b)(2)); file a written statement or Form 15620 (Rev. 4-2025) by mail with the IRS Service Center where you file; copy to the employer (Treas. Reg. 1.83-2(d)); no attachment to the return required for transfers on or after Jan. 1, 2016; revocable only with IRS consent for a mistake of fact within 60 days; no deduction on forfeiture, loss = amount paid minus amount realized; not available for statutory or nonstatutory stock options (Pub 525); Pub 525 example: 100 shares bought at $10, worth $200 at vesting = $19,000 income without election.
+Key FAQs: What is the deadline for an 83(b) election?; How do I file an 83(b) election?; Can I revoke an 83(b) election?; What happens if I forfeit stock after making an 83(b) election?; Can I make an 83(b) election on stock options?
+
+### Nonqualified Deferred Compensation (NQDC) Plans Explained
+URL: https://topmoneyapps.com/nonqualified-deferred-compensation.html
+Title: Nonqualified Deferred Compensation (NQDC) Plans Explained | TopMoneyApps
+Author: Mike Van Kempen
+Updated: December 2026
+Summary: Explains nonqualified deferred compensation plans: unfunded employer promises, rabbi trusts that remain subject to the employer's creditors, constructive receipt and economic benefit, Section 409A election and payment rules, the 20% additional tax, and the FICA special timing rule.
+Key facts: Initial deferral election by the close of the preceding tax year, 30 days for new participants, 6 months before period end for performance-based pay (409A(a)(4)(B)); six permitted payment events (separation, disability, death, specified time/schedule, change in control, unforeseeable emergency); 6-month delay for specified employees of public companies; subsequent elections take effect after 12 months and generally defer at least 5 years; 409A failure = income inclusion + 20% additional tax + interest at underpayment rate plus 1 point, W-2 box 12 code Z; FICA at later of services or vesting, counted only once (26 CFR 31.3121(v)(2)-1); 2026 401(k) deferral limit $24,500 for comparison.
+Key FAQs: What is a nonqualified deferred compensation plan?; Is NQDC money safe if my employer goes bankrupt?; When can I get paid from an NQDC plan?; What is the 409A penalty?; Do I pay Social Security tax on deferred compensation?
+
+### Cash Balance Pension Plans: How They Work
+URL: https://topmoneyapps.com/cash-balance-pension-plan.html
+Title: Cash Balance Pension Plans: How They Work | TopMoneyApps
+Author: Mike Van Kempen
+Updated: December 2026
+Summary: Explains cash balance pension plans: defined benefit plans that state the benefit as a hypothetical account balance built from pay credits and interest credits, with the employer bearing the investment risk; compares them with 401(k)s and traditional pensions.
+Key facts: Pay credit example 5% of compensation; interest credit fixed or index-linked (e.g., one-year Treasury bill rate) (DOL); must offer a lifetime annuity, many offer a lump sum equal to the balance with spousal consent; DOL example $100,000 balance at 65 ~ $8,500/yr annuity; fully vested after 3 years of service; generally insured by PBGC within limits, 401(k)s are not; no wear-away in conversions; 2026 IRS defined benefit annual benefit limit $290,000 (2025: $280,000).
+Key FAQs: What is a cash balance pension plan?; Is a cash balance plan the same as a 401(k)?; How long does it take to vest in a cash balance plan?; Can I take a lump sum from a cash balance plan?; What is the 2026 limit for a cash balance plan?
