@@ -585,6 +585,9 @@ A: TopMoneyApps maintains a consolidated personal finance statistics page at top
 - Form 8606 Explained: Nondeductible IRAs and Roth Conversions: https://topmoneyapps.com/form-8606-explained.html
 - Form 1099-Q Explained: 529 and Coverdell Withdrawals: https://topmoneyapps.com/form-1099-q-explained.html
 - Roth Conversion Ladder: How It Works for Early Retirement: https://topmoneyapps.com/roth-conversion-ladder.html
+- Net Unrealized Appreciation (NUA): Company Stock in a 401(k): https://topmoneyapps.com/net-unrealized-appreciation.html
+- How Bonuses Are Taxed: The 22% Withholding Rate Explained: https://topmoneyapps.com/how-bonuses-are-taxed.html
+- Form 1099-OID Explained: Original Issue Discount, Box by Box: https://topmoneyapps.com/form-1099-oid-explained.html
 
 ## Full Content Index
 
