@@ -591,6 +591,9 @@ A: TopMoneyApps maintains a consolidated personal finance statistics page at top
 - Additional Medicare Tax: Who Pays the 0.9% and When: https://topmoneyapps.com/additional-medicare-tax.html
 - Who Can You Claim as a Dependent? IRS Tests Explained: https://topmoneyapps.com/who-can-you-claim-as-a-dependent.html
 - Donating a Car to Charity: Tax Deduction Rules and Form 1098-C: https://topmoneyapps.com/car-donation-tax-deduction.html
+- Cost Basis Methods: FIFO vs. Specific ID vs. Average Cost: https://topmoneyapps.com/cost-basis-methods.html
+- Depreciation Recapture on Rental Property, Explained: https://topmoneyapps.com/depreciation-recapture.html
+- How Rental Income Is Taxed: Schedule E Basics: https://topmoneyapps.com/rental-income-taxes.html
 
 ## Full Content Index
 
