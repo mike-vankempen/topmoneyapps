@@ -3768,3 +3768,30 @@ Updated: December 2026
 Summary: A qualified HSA funding distribution moves money from a traditional or Roth IRA directly to an HSA, generally once in a lifetime. It isn't taxed or deductible and reduces that year's HSA contribution limit. Covers eligibility, limits, the 12-month testing period, reporting on Form 1040 (HFD) and Form 8889 line 10, and trade-offs.
 Key facts: Direct trustee-to-trustee only; not from an ongoing SEP or SIMPLE IRA; must be made by December 31 (no prior-year contribution rule); consolidate multiple IRAs first. Limits: 2026 $4,400 self-only / $8,750 family (Rev. Proc. 2025-19); 2027 $4,500 / $9,000 (Rev. Proc. 2026-24); +$1,000 at 55+. Second transfer allowed only if you switch from self-only to family HDHP later in the same year. Testing period: transfer month through last day of the 12th month after; failing (other than death/disability) = income plus 10% additional tax (Form 8889 Part III). Exception to the 10% early distribution tax (Form 5329 instructions). Exclusion limited to amount otherwise taxable; nondeductible IRA basis is not used first.
 Key FAQs: Can I transfer money from my IRA to my HSA?; How much can I move from an IRA to an HSA?; Can I do an IRA to HSA transfer more than once?; What happens if I lose HSA eligibility after the transfer?; Is an IRA to HSA transfer subject to the 10% early withdrawal penalty?
+
+### FSA Carryover vs. Grace Period: Use-It-or-Lose-It Rules
+URL: https://topmoneyapps.com/fsa-carryover-grace-period.html
+Title: FSA Carryover vs. Grace Period: Use-It-or-Lose-It Rules | TopMoneyApps
+Author: Mike Van Kempen
+Updated: December 2026
+Summary: Health FSAs are generally use-it-or-lose-it, but an employer can add either a carryover or a grace period (not both), or neither (IRS Publication 969, Notice 2013-71).
+Key facts: Max carryover $680 of unused money from plan years beginning in 2026 and $700 from 2027 plan years; salary reduction limit $3,400 (2026) and $3,500 (2027) (Rev. Procs. 2025-32, 2026-35). Grace period up to 2 months 15 days after plan year (March 15 for calendar plans), no IRS dollar cap. Carryover doesn't reduce next year's limit, usable all next plan year; excess forfeited after run-out; no cash-out; same limit for all participants. Run-out period = time to claim prior-year expenses. Unused balance forfeited at termination unless COBRA elected. General-purpose FSA blocks HSA contributions; grace-period coverage allowed if prior-year balance is zero.
+Key FAQs: What is the difference between an FSA carryover and a grace period?; Can my FSA have both a carryover and a grace period?; How much can I carry over in my FSA for 2026 and 2027?; Does an FSA carryover reduce how much I can contribute next year?; When does an FSA grace period end?; What happens to my FSA money if I leave my job?
+
+### Innocent Spouse Relief: Form 8857 Explained
+URL: https://topmoneyapps.com/innocent-spouse-relief.html
+Title: Innocent Spouse Relief: Form 8857 Explained | TopMoneyApps
+Author: Mike Van Kempen
+Updated: December 2026
+Summary: Explains IRS relief from joint and several liability on a joint return: innocent spouse relief, separation of liability relief, equitable relief and community income relief, all requested on Form 8857.
+Key facts: Joint filers are each liable for the full tax even after divorce. Innocent spouse relief needs a joint return, understated tax from the other spouse's erroneous items, no knowledge or reason to know, and unfairness; partial relief possible. Separation of liability for divorced, separated, widowed, or not same household for 12 months. Equitable relief is the only relief for unpaid tax. Deadlines: generally 2 years after first IRS collection activity (innocent/separation); equitable: collection period (generally 10 years) or refund deadline. IRS must contact the other spouse; review up to 6 months or longer; 30-day appeal; Tax Court petition by 90th day after final determination. Injured spouse relief is different (Form 8379).
+Key FAQs: What is innocent spouse relief?; Does a divorce decree protect me from my ex-spouse's tax debt?; How long do I have to file Form 8857?; Will the IRS tell my spouse I filed for innocent spouse relief?; What is the difference between innocent spouse and injured spouse relief?
+
+### IRS First-Time Penalty Abatement and the New Automatic Relief
+URL: https://topmoneyapps.com/first-time-penalty-abatement.html
+Title: IRS First-Time Penalty Abatement and the New Automatic Relief | TopMoneyApps
+Author: Mike Van Kempen
+Updated: December 2026
+Summary: Explains IRS First Time Abate (FTA) for failure-to-file, failure-to-pay and failure-to-deposit penalties and its replacement, the Automatic Exemption from Penalty (AEP), announced July 8, 2026 (IR-2026-83).
+Key facts: FTA needs three prior years (or 12 quarters) of timely filing with no penalties except an estimated tax penalty (or penalties removed for reasonable cause/IRS error); one tax period; request by phone, letter or Form 843. AEP applies automatically to eligible original returns from tax year 2025 and 2026 quarterly returns; penalties not assessed; IRS sends a letter. FTA unavailable for original returns due on or after Jan. 1, 2027. Failure to file 5%/month up to 25% ($525 minimum if over 60 days late for returns due after 2025, or 100% of tax if less); failure to pay 0.5%/month up to 25% (0.25% on a payment plan). Interest on removed penalties is removed; interest on tax remains.
+Key FAQs: What is IRS First Time Abate?; Who qualifies for first-time penalty abatement?; How do I request First Time Abate?; What is the IRS Automatic Exemption from Penalty?; Is First Time Abate going away?; Does First Time Abate remove interest?
