@@ -606,6 +606,9 @@ A: TopMoneyApps maintains a consolidated personal finance statistics page at top
 - Credit Card Cash Advances: Fees, APR and Alternatives: https://topmoneyapps.com/credit-card-cash-advance.html
 - Overdraft and NSF Fees: How They Work and How to Avoid Them: https://topmoneyapps.com/overdraft-fees-explained.html
 - Form 4797 Explained: Sales of Business and Rental Property: https://topmoneyapps.com/form-4797-explained.html
+- Form W-4R Explained: Withholding on IRA and 401(k) Withdrawals: https://topmoneyapps.com/form-w-4r-explained.html
+- Installment Sale Taxes: Reporting Gain Over Time on Form 6252: https://topmoneyapps.com/installment-sale-taxes.html
+- IRA to HSA Transfer: The Once-in-a-Lifetime Funding Distribution: https://topmoneyapps.com/ira-to-hsa-transfer.html
 
 ## Full Content Index
 
