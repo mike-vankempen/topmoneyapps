@@ -439,13 +439,13 @@ described neutrally from its own site: no score or rank, it is not in scores.jso
 - [x] rapid-rescore — What Is a Rapid Rescore and When Lenders Use It — explainer — money-guides (credit) (check how-to-dispute-a-credit-report-error.html first)
 - [ ] medical-debt-credit-reports — Medical Debt on Credit Reports: Current Rules — explainer — money-guides (credit) (CFPB/credit bureau sources; check how-to-negotiate-a-medical-bill.html first) — dropped 2026-12-15 (not published): legal status in flux (CFPB Oct 2025 preemption interpretive rule, pending Maine/Colorado litigation, 16 state/DC laws per NCLC Sept 2026); bureau voluntary-policy effective dates could not be confirmed from a primary page (Equifax/CFPB pages returned only navigation to the fetcher; Federal Register blocked). Retry with a fetchable primary source for the bureau policies
 - [x] education-savings-bond-exclusion — Using Savings Bonds for College Tax-Free (Form 8815) — explainer — money-guides (taxes) (check i-bonds.html, series-ee-savings-bonds.html first)
-- [ ] how-to-buy-treasuries-treasurydirect — How to Buy Treasury Securities on TreasuryDirect — how-to — investing-guides (getting started) (check treasury-bills.html first)
-- [ ] life-insurance-policy-loans — Borrowing Against Cash Value Life Insurance — explainer — money-guides (insurance) (check life-insurance-guide.html, is-life-insurance-taxable.html first)
-- [ ] how-severance-pay-is-taxed — How Severance Pay Is Taxed — explainer — money-guides (taxes) (check how-bonuses-are-taxed.html first)
+- [-] how-to-buy-treasuries-treasurydirect — How to Buy Treasury Securities on TreasuryDirect — how-to — investing-guides (getting started) (check treasury-bills.html first) — skipped 2026-12-15: main query overlaps treasury-bills.html (title "How to Buy Treasury Bills: TreasuryDirect or a Broker", H2 "Option 1: Buy T-Bills at TreasuryDirect") and treasury-notes-vs-bonds.html (H2 "How to Buy and Sell Them")
+- [x] life-insurance-policy-loans — Borrowing Against Cash Value Life Insurance — explainer — money-guides (insurance) (check life-insurance-guide.html, is-life-insurance-taxable.html first)
+- [x] how-severance-pay-is-taxed — How Severance Pay Is Taxed — explainer — money-guides (taxes) (check how-bonuses-are-taxed.html first)
 
 ## Added 2026-12-14 (check overlap with existing pages before claiming)
 
-- [ ] debt-settlement-explained — Debt Settlement: How It Works, Costs and Risks — explainer — money-guides (credit) (CFPB/FTC sources; check charge-off-vs-collections.html first)
+- [x] debt-settlement-explained — Debt Settlement: How It Works, Costs and Risks — explainer — money-guides (credit) (CFPB/FTC sources; check charge-off-vs-collections.html first)
 - [ ] debt-consolidation-loan — Debt Consolidation Loans: How They Work — explainer — money-guides (credit) (check personal-loan-explained.html, balance-transfer-credit-card-explained.html first)
 - [ ] student-loan-default — What Happens When You Default on a Federal Student Loan — explainer — money-guides (planning) (ED sources; check student-loan-repayment-plans-2026.html first)
 - [ ] time-barred-debt — Time-Barred Debt: Statutes of Limitations on Old Debts — explainer — money-guides (credit) (CFPB Reg F sources; check charge-off-vs-collections.html first)
