@@ -3903,3 +3903,30 @@ Updated: December 2026
 Summary: Explains the validation notice debt collectors must provide under Regulation F, its required contents, the validation period and how to dispute a debt in writing.
 Key facts: 12 CFR 1006.34: validation information in the initial communication or within five days (or orally in the initial communication); required items include collector and creditor names, account number, itemization date and amount, itemization of interest, fees, payments and credits, current amount, validation period end date, dispute prompts and cfpb.gov/debt-collection statement; five possible itemization dates; Model Form B-1 safe harbor. Validation period ends 30 days after receipt; receipt may be assumed at least five days after sending, excluding weekends and federal holidays. 12 CFR 1006.38: a written dispute or original-creditor request within the period stops collection until verification, a judgment copy or the creditor's name and address is sent; no overshadowing; failure to dispute is not an admission of liability. CFPB sample letters; keep copies.
 Key FAQs: What is a debt validation notice?; How long do I have to dispute a debt with a collector?; What happens if I dispute a debt in writing?; Does not disputing a debt mean I admit I owe it?; Is a debt validation letter the same as a debt verification letter?
+
+### Check Holds: How Long Banks Can Hold Your Deposit
+URL: https://topmoneyapps.com/check-hold-rules.html
+Title: Check Holds: How Long Banks Can Hold Your Deposit | TopMoneyApps
+Author: Mike Van Kempen
+Updated: December 2026
+Summary: Explains federal check hold limits under Regulation CC (12 CFR 229), the exceptions that allow longer holds, hold notices, cut-off times and why available funds can still be charged back.
+Key facts: Next business day: cash deposited in person, electronic payments, Treasury checks, in-person cashier's/certified/teller's, USPS money order and state/local government checks, same-bank checks, and the lesser of $275 or the day's check deposits (229.10; $225 before July 1, 2025). Local checks by the second business day, nonlocal and nonproprietary-ATM deposits by the fifth (229.12); one extra day allowed for cash withdrawals with $550 available by 5 p.m. Exceptions (229.13): new accounts (first 30 calendar days; amounts over $6,725 of next-day check types by the ninth business day; no federal deadline for other checks), large deposits over $6,725 per banking day, redeposited checks, repeated overdrafts, reasonable cause, emergencies; reasonable extension up to 1/5/6 business days; written notice required. Cut-off no earlier than 2 p.m. at branches, noon at ATMs (229.19). Bank may still charge back a returned check.
+Key FAQs: How long can a bank hold a check deposit?; What is the $275 rule for check deposits?; Can a bank hold a check for 10 days?; Do mobile check deposits follow the same rules?; If my bank made the money available, can the check still bounce?
+
+### Zelle and P2P Payment Scams: What Protections You Have
+URL: https://topmoneyapps.com/zelle-fraud-protections.html
+Title: Zelle and P2P Payment Scams: What Protections You Have | TopMoneyApps
+Author: Mike Van Kempen
+Updated: December 2026
+Summary: Explains when Regulation E protects Zelle and other P2P payments, the difference between unauthorized fraud and authorized scams, liability limits, bank investigation deadlines, Zelle's stated reimbursement policy and how to report a scam.
+Key facts: CFPB EFT FAQs: P2P payments that meet the EFT definition (debit card, ACH, prepaid) are covered by EFTA/Regulation E; transfers made with account access information obtained by fraud (e.g., a caller posing as your bank) are unauthorized EFTs; negligence can't increase liability; non-bank P2P providers can be financial institutions with error resolution duties. 12 CFR 1005.6: $50 cap if access-device loss reported within 2 business days, up to $500 after, 60-day statement rule. 12 CFR 1005.11: report within 60 days of statement; 10 business days to investigate or 45 days with provisional credit (90 for POS debit, non-state-initiated and new-account transfers; up to $50 withheld); 20 business days for new accounts. Zelle says participating banks must fully reimburse confirmed fraud and certain qualifying impostor scams where the customer authorized the payment.
+Key FAQs: Will my bank refund a Zelle scam?; Is a payment unauthorized if a scammer tricked me into sharing my login or code?; How fast do I need to report an unauthorized Zelle payment?; How long does a bank have to investigate a disputed transfer?; Does Regulation E cover payment apps that aren't banks?
+
+### Payable-on-Death (POD) Accounts Explained
+URL: https://topmoneyapps.com/payable-on-death-account.html
+Title: Payable-on-Death (POD) Accounts Explained | TopMoneyApps
+Author: Mike Van Kempen
+Updated: December 2026
+Summary: Explains how payable-on-death bank accounts pass money to named beneficiaries outside probate, how they compare with joint accounts and wills, FDIC/NCUA insurance coverage, drawbacks and how to add a beneficiary.
+Key facts: 12 CFR 330.10 defines a POD (in-trust-for, Totten trust) account as an informal revocable trust passing deposits directly to beneficiaries at death without a written trust agreement. Coverage: $250,000 (SMDIA) times eligible beneficiaries, max five per owner (up to $1,250,000 per owner per bank), aggregated with other trust deposits; beneficiaries must be named in account records; NCUA 12 CFR 745.4 uses the same five-beneficiary formula. Maryland OFR: owner controls funds during life; at death funds belong to living POD payees and are not part of the estate. Experian: POD designation often takes precedence over a will; generally no cost; beneficiary claims with death certificate and ID; possible state inheritance tax.
+Key FAQs: What is a payable-on-death account?; Does a POD account avoid probate?; Can a POD beneficiary access the account before the owner dies?; How much FDIC insurance does a POD account get?; Does a POD designation override a will?
