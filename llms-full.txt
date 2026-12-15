@@ -3795,3 +3795,30 @@ Updated: December 2026
 Summary: Explains IRS First Time Abate (FTA) for failure-to-file, failure-to-pay and failure-to-deposit penalties and its replacement, the Automatic Exemption from Penalty (AEP), announced July 8, 2026 (IR-2026-83).
 Key facts: FTA needs three prior years (or 12 quarters) of timely filing with no penalties except an estimated tax penalty (or penalties removed for reasonable cause/IRS error); one tax period; request by phone, letter or Form 843. AEP applies automatically to eligible original returns from tax year 2025 and 2026 quarterly returns; penalties not assessed; IRS sends a letter. FTA unavailable for original returns due on or after Jan. 1, 2027. Failure to file 5%/month up to 25% ($525 minimum if over 60 days late for returns due after 2025, or 100% of tax if less); failure to pay 0.5%/month up to 25% (0.25% on a payment plan). Interest on removed penalties is removed; interest on tax remains.
 Key FAQs: What is IRS First Time Abate?; Who qualifies for first-time penalty abatement?; How do I request First Time Abate?; What is the IRS Automatic Exemption from Penalty?; Is First Time Abate going away?; Does First Time Abate remove interest?
+
+### IRS CP2000 Notice: What It Means and How to Respond
+URL: https://topmoneyapps.com/cp2000-notice.html
+Title: IRS CP2000 Notice: What It Means and How to Respond | TopMoneyApps
+Author: Mike Van Kempen
+Updated: December 2026
+Summary: Explains the IRS CP2000 notice of underreported income, sent when third-party information returns don't match a filed return; it is a proposal, not a bill or an audit.
+Key facts: Respond within 30 days of the notice date (60 days if outside the U.S.) per IRS Topic 652; agree by signing the response form (both spouses if joint), no amended return needed; disagree with a signed statement and copies of documents; reply by Documents Upload Tool, fax or mail; Form 1040-X with "CP2000" on top only if correct and other items to report; Form 14039 for identity theft. Interest runs from the return due date to 30 days after the notice. CP2501 is an earlier inquiry. No response leads to a Statutory Notice of Deficiency with 90 days to petition Tax Court (Pub 5181). TAS 877-777-4778.
+Key FAQs: What is a CP2000 notice?; Is a CP2000 an audit?; How long do I have to respond to a CP2000?; What happens if I ignore a CP2000?; Do I need to file an amended return for a CP2000?; How do I send my CP2000 response?
+
+### How to Get an EIN: Free IRS Application, Step by Step
+URL: https://topmoneyapps.com/how-to-get-an-ein.html
+Title: How to Get an EIN: Free IRS Application, Step by Step | TopMoneyApps
+Author: Mike Van Kempen
+Updated: December 2026
+Summary: How to get a free employer identification number (EIN) from the IRS, who needs one, and how each application method works.
+Key facts: EIN is a free nine-digit IRS tax ID (12-3456789). Needed with employees; employment, excise or ATF taxes; withholding on nonresident aliens; partnerships, LLCs, corporations, tax-exempt orgs, estates, most trusts, retirement plans. Online: issued immediately if approved; U.S. entity with responsible party SSN/ITIN; hours Mon-Fri 6 a.m.-1 a.m., Sat 6 a.m.-9 p.m., Sun 6 p.m.-midnight ET; 15-minute inactivity timeout. Fax SS-4 (855-641-6935) about 4 business days; mail about 4 weeks; phone 267-941-1099 for international applicants only. One EIN per responsible party per day. New EIN for ownership or structure changes, not name/address changes. Lost EIN: 800-829-4933, 7 a.m.-7 p.m. local time. EINs can't be canceled, only deactivated.
+Key FAQs: How much does it cost to get an EIN?; How long does it take to get an EIN?; Do I need an EIN as a sole proprietor?; Can I apply for an EIN online any time?; Do I need a new EIN if I change my business name?; How do I find my EIN if I lost it?
+
+### Section 179 Deduction: 2026 Limits and How It Works
+URL: https://topmoneyapps.com/section-179-deduction.html
+Title: Section 179 Deduction: 2026 Limits and How It Works | TopMoneyApps
+Author: Mike Van Kempen
+Updated: December 2026
+Summary: Explains the Section 179 expense election for business equipment, software and certain building improvements, with 2025 and 2026 limits.
+Key facts: 2026: $2,560,000 maximum, reduced above $4,090,000 of property placed in service; SUV limit $32,000. 2025: $2,500,000, $4,000,000 threshold, none at $6,500,000; SUV $31,300. Limited to taxable income from active trade or business, with carryover. Qualifies: tangible personal property, off-the-shelf software, qualified improvement property, roofs, HVAC, fire/alarm and security systems on nonresidential property. Not: land, buildings, investment property, related-party purchases. More than 50% business use required; recapture on Form 4797 Part IV if it drops to 50% or less. Elect on Form 4562 Part I. 100% special depreciation allowance for property acquired and placed in service after Jan. 19, 2025, taken after Section 179.
+Key FAQs: What is the Section 179 limit for 2026?; What was the Section 179 limit for 2025?; Can I take Section 179 on a vehicle?; Can Section 179 create a business loss?; What happens if business use drops below 50%?; Is Section 179 the same as bonus depreciation?
