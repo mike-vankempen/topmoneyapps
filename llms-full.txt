@@ -3822,3 +3822,30 @@ Updated: December 2026
 Summary: Explains the Section 179 expense election for business equipment, software and certain building improvements, with 2025 and 2026 limits.
 Key facts: 2026: $2,560,000 maximum, reduced above $4,090,000 of property placed in service; SUV limit $32,000. 2025: $2,500,000, $4,000,000 threshold, none at $6,500,000; SUV $31,300. Limited to taxable income from active trade or business, with carryover. Qualifies: tangible personal property, off-the-shelf software, qualified improvement property, roofs, HVAC, fire/alarm and security systems on nonresidential property. Not: land, buildings, investment property, related-party purchases. More than 50% business use required; recapture on Form 4797 Part IV if it drops to 50% or less. Elect on Form 4562 Part I. 100% special depreciation allowance for property acquired and placed in service after Jan. 19, 2025, taken after Section 179.
 Key FAQs: What is the Section 179 limit for 2026?; What was the Section 179 limit for 2025?; Can I take Section 179 on a vehicle?; Can Section 179 create a business loss?; What happens if business use drops below 50%?; Is Section 179 the same as bonus depreciation?
+
+### Form 5329: Additional Taxes on IRAs, HSAs and Retirement Plans
+URL: https://topmoneyapps.com/form-5329-explained.html
+Title: Form 5329: Additional Taxes on IRAs, HSAs and Retirement Plans | TopMoneyApps
+Author: Mike Van Kempen
+Updated: December 2026
+Summary: Explains IRS Form 5329, the form for additional taxes on IRAs, workplace retirement plans, HSAs, Coverdell ESAs, 529 plans, Archer MSAs, ABLE and Trump accounts.
+Key facts: Part I: 10% tax on early distributions before 59 1/2 (25% for SIMPLE IRA within 2 years), exception numbers 01-24 or 99 on line 2; new exception 24 for qualified long-term care distributions after Dec. 29, 2025. Code 1 on all 1099-Rs and tax owed on full amount: report on Schedule 2 line 5 without Form 5329. Parts III-VIII and X: 6% of smaller of excess or year-end value; Pub 590-A says IRA tax repeats each year excess remains. 2026 IRA limit $7,500 ($8,600 age 50+); Roth phase-out starts $242,000 MFJ, $153,000 single/HOH. Withdraw excess plus earnings by return due date incl. extensions; or within 6 months after due date with amended return 'Filed pursuant to section 301.9100-2'; Coverdell before June 1, 2027. Part IX: 25% of missed RMD, 10% if corrected in correction window; reasonable-cause waiver with 'RC' next to line 54a/54b. Line 55 to Schedule 2 line 18. Can file alone (not electronically) if no return required; separate form per spouse.
+Key FAQs: What is Form 5329 used for?; Do I have to file Form 5329 if my 1099-R shows code 1?; How much is the penalty for an excess IRA or HSA contribution?; How do I avoid the 6% excess contribution tax?; What is the penalty for missing an RMD?; Can I file Form 5329 by itself?
+
+### What Is a Rapid Rescore? How Lenders Update Your Score Fast
+URL: https://topmoneyapps.com/rapid-rescore.html
+Title: What Is a Rapid Rescore? How Lenders Update Your Score Fast | TopMoneyApps
+Author: Mike Van Kempen
+Updated: December 2026
+Summary: Explains rapid rescores, an expedited credit report update that mortgage lenders buy from the credit bureaus after a borrower pays down balances or has an error corrected.
+Key facts: Only lenders can request one (Experian, Equifax, Capital One); not all lenders offer it (Chase). Often completed in 2-5 days (Experian) or 3-5 business days (Equifax), versus 30-60 days for creditors to report updates (Experian). Documentation: bank statements, payment confirmations, updated account statements. Capital One cites the CFPB: typically $25-$40 per credit report; Experian: lender can't directly pass the fee to the borrower but may recoup it through closing costs or rates. Can reflect paid-down balances, lower utilization, on-time payments, corrected errors; can't remove accurate negative items like late payments, charge-offs, bankruptcies; no guaranteed score increase, and paying off an installment loan can cause a temporary dip.
+Key FAQs: What is a rapid rescore?; Can I request a rapid rescore myself?; How long does a rapid rescore take?; How much does a rapid rescore cost?; Can a rapid rescore remove late payments or collections?
+
+### Using Savings Bonds for College Tax-Free (Form 8815)
+URL: https://topmoneyapps.com/education-savings-bond-exclusion.html
+Title: Using Savings Bonds for College Tax-Free (Form 8815) | TopMoneyApps
+Author: Mike Van Kempen
+Updated: December 2026
+Summary: Explains the education savings bond program: excluding interest on post-1989 Series EE and Series I bonds when you pay qualified higher education expenses, claimed on Form 8815.
+Key facts: MAGI phase-out: 2025 $99,500-$114,500 ($149,250-$179,250 MFJ) per Pub 970; 2026 $101,800-$116,800 ($152,650-$182,650 MFJ) per Rev. Proc. 2025-32 and 2026 Form 8815; 2027 $105,100-$120,100 ($157,600-$187,600 MFJ) per Rev. Proc. 2026-35. Married filing separately not eligible. Bond in owner's name or owner and spouse; owner at least 24 before issue date. Qualified expenses: tuition and required fees at eligible school, 529 and Coverdell contributions; not room and board. Reduce by tax-free aid and expenses used for AOTC/LLC. Tax-free interest = interest x adjusted expenses / proceeds (Pub 970 example: $3,000 x $7,650/$9,000 = $2,550). Form 8815 line 14 to Schedule B line 3; Form 8818 optional record.
+Key FAQs: Can I cash savings bonds for college tax-free?; What are the 2026 income limits for the savings bond education exclusion?; Can I use bonds in my child's name for the exclusion?; Does room and board count as a qualified expense?; Can I roll savings bond money into a 529 plan tax-free?
