@@ -3876,3 +3876,30 @@ Updated: December 2026
 Summary: Explains debt settlement programs, the federal advance-fee ban, CFPB-listed risks, taxes on forgiven debt and alternatives such as credit counseling.
 Key facts: Settlement companies typically have you stop paying and save in a dedicated account for lump-sum offers (CFPB). FTC Telemarketing Sales Rule 16 CFR 310.4(a)(5), effective Oct. 27, 2010: no fee until at least one debt is settled or changed under a signed agreement and the customer has made at least one payment; fee proportional to enrolled debt or a fixed percentage of amount saved. Dedicated account: insured financial institution, customer owns funds and interest, independent administrator, withdraw any time without penalty with funds returned within 7 business days. Face-to-face exemption. CFPB risks: expensive fees, late fees and penalty interest, lawsuits, unsettled debts, credit score damage; 'may well leave you deeper in debt'. IRS Pub 4681: canceled debt generally income ($1,000 debt settled for $400 = $600 canceled debt); Form 1099-C; Schedule 1 line 8c; insolvency exclusion via Form 982. Alternatives: nonprofit credit counseling debt management plan, debt consolidation loan, negotiating yourself, bankruptcy attorney. Seven CFPB red flags.
 Key FAQs: How does debt settlement work?; Can a debt settlement company charge fees up front?; Does debt settlement hurt your credit?; Is settled debt taxable?; What is the difference between debt settlement and credit counseling?
+
+### Debt Consolidation Loans: How They Work, Costs and Risks
+URL: https://topmoneyapps.com/debt-consolidation-loan.html
+Title: Debt Consolidation Loans: How They Work, Costs and Risks | TopMoneyApps
+Author: Mike Van Kempen
+Updated: December 2026
+Summary: Explains how a debt consolidation loan combines several debts into one fixed payment, what it can save at current average rates, its fees and risks, credit score effects and alternatives.
+Key facts: Federal Reserve G.19 (Dec. 7, 2026): Q3 2026 average 24-month personal loan rate at commercial banks 11.90% (2025: 11.50%); credit card plans 21.19% all accounts and 22.36% accounts assessed interest. Worked example (TopMoneyApps math): $15,000 at 22.36% over 36 months costs $5,723.55 in interest; a 36-month loan at 11.90% costs $2,909.95; with a hypothetical 5% origination fee $3,852.58; stretched to 60 months $4,974.55. CFPB: low rates may be teaser rates; longer terms can cost more; home equity loans risk foreclosure and closing costs of hundreds or thousands of dollars; some consolidation advertisers may actually be debt settlement companies. NCUA: origination fees, 401(k) loan risks, scam signs. Experian: good credit starts at FICO 670; prequalification uses a soft check; hard inquiry costs a few points; paying off cards lowers utilization.
+Key FAQs: What is a debt consolidation loan?; Does a debt consolidation loan save money?; Does a debt consolidation loan hurt your credit?; What credit score do you need for a debt consolidation loan?; Is a debt consolidation loan the same as debt settlement?
+
+### Time-Barred Debt: What Collectors Can and Can't Do
+URL: https://topmoneyapps.com/time-barred-debt.html
+Title: Time-Barred Debt: What Collectors Can and Can't Do | TopMoneyApps
+Author: Mike Van Kempen
+Updated: December 2026
+Summary: Explains time-barred debt, state statutes of limitations, how payments can restart the clock, the difference from the seven-year credit reporting limit, and consumer rights.
+Key facts: 12 CFR 1006.26 defines time-barred debt as one whose statute of limitations has expired and bars debt collectors from suing or threatening to sue (proofs of claim in bankruptcy excepted). CFPB: most state limits are three to six years, some longer; federal student loans have none; clock starts at a missed payment or last payment depending on state; partial payment or acknowledgment may restart it; collectors can still call or write in most states; a court may still enter judgment if you don't raise the defense. FCRA 15 U.S.C. 1681c: collection accounts and charge-offs generally not reported after 7 years, starting 180 days after the delinquency began. 12 CFR 1006.6(c): collector must stop contact after a written refusal to pay or stop request, with narrow exceptions.
+Key FAQs: What is a time-barred debt?; How long is the statute of limitations on debt?; Can a debt collector still contact me about a time-barred debt?; Can paying an old debt restart the statute of limitations?; Does time-barred debt still show up on my credit report?
+
+### Debt Validation Notice: What Collectors Must Tell You
+URL: https://topmoneyapps.com/debt-validation-letter.html
+Title: Debt Validation Notice: What Collectors Must Tell You | TopMoneyApps
+Author: Mike Van Kempen
+Updated: December 2026
+Summary: Explains the validation notice debt collectors must provide under Regulation F, its required contents, the validation period and how to dispute a debt in writing.
+Key facts: 12 CFR 1006.34: validation information in the initial communication or within five days (or orally in the initial communication); required items include collector and creditor names, account number, itemization date and amount, itemization of interest, fees, payments and credits, current amount, validation period end date, dispute prompts and cfpb.gov/debt-collection statement; five possible itemization dates; Model Form B-1 safe harbor. Validation period ends 30 days after receipt; receipt may be assumed at least five days after sending, excluding weekends and federal holidays. 12 CFR 1006.38: a written dispute or original-creditor request within the period stops collection until verification, a judgment copy or the creditor's name and address is sent; no overshadowing; failure to dispute is not an admission of liability. CFPB sample letters; keep copies.
+Key FAQs: What is a debt validation notice?; How long do I have to dispute a debt with a collector?; What happens if I dispute a debt in writing?; Does not disputing a debt mean I admit I owe it?; Is a debt validation letter the same as a debt verification letter?
