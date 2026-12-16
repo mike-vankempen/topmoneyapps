@@ -469,9 +469,9 @@ described neutrally from its own site: no score or rank, it is not in scores.jso
 ## Added 2026-12-15 (check overlap with existing pages before claiming)
 
 - [x] how-to-close-a-bank-account — How to Close a Bank Account Without Fees or Surprises — how-to — money-guides (budgeting) (CFPB/FDIC sources)
-- [ ] joint-bank-account-explained — Joint Bank Accounts: How They Work and Who Owns the Money — explainer — money-guides (planning) (check fdic-insurance-explained.html first)
-- [ ] cashiers-check-vs-money-order — Cashier's Check vs. Money Order — explainer — money-guides (budgeting) (CFPB/FTC/USPS sources)
-- [ ] ach-vs-wire-transfer — ACH Transfer vs. Wire Transfer: Speed, Fees and Fraud Risk — explainer — money-guides (budgeting) (Federal Reserve/Nacha/CFPB sources)
+- [x] joint-bank-account-explained — Joint Bank Accounts: How They Work and Who Owns the Money — explainer — money-guides (planning) (check fdic-insurance-explained.html first) — published 2026-12-16 as joint-bank-account-explained.html
+- [x] cashiers-check-vs-money-order — Cashier's Check vs. Money Order — explainer — money-guides (budgeting) (CFPB/FTC/USPS sources) — published 2026-12-16 as cashiers-check-vs-money-order.html
+- [x] ach-vs-wire-transfer — ACH Transfer vs. Wire Transfer: Speed, Fees and Fraud Risk — explainer — money-guides (budgeting) (Federal Reserve/Nacha/CFPB sources) — published 2026-12-16 as ach-vs-wire-transfer.html
 - [ ] savings-account-withdrawal-limits — Savings Account Withdrawal Limits and Regulation D — explainer — money-guides (saving) (Federal Reserve sources; check money-market-account-vs-high-yield-savings.html first)
 - [ ] credit-card-penalty-apr — Penalty APR: What Triggers It and How to Get It Removed — explainer — money-guides (credit) (Reg Z/CFPB; check credit-card-grace-period.html, goodwill-letter-late-payment.html first)
 - [ ] form-1099-int-explained — Form 1099-INT: Reporting Interest Income — explainer — money-guides (taxes) (check taxes-on-savings-interest.html first)
