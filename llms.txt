@@ -627,6 +627,9 @@ A: TopMoneyApps maintains a consolidated personal finance statistics page at top
 - Check Holds: How Long Banks Can Hold Your Deposit: https://topmoneyapps.com/check-hold-rules.html
 - Zelle and P2P Payment Scams: What Protections You Have: https://topmoneyapps.com/zelle-fraud-protections.html
 - Payable-on-Death (POD) Accounts Explained: https://topmoneyapps.com/payable-on-death-account.html
+- Federal Tax Lien: What It Is and How to Get It Released: https://topmoneyapps.com/federal-tax-lien.html
+- IRS CP14 Notice: What It Means and What to Do Next: https://topmoneyapps.com/irs-cp14-notice.html
+- Foreign Transaction Fees: What They Cost and How to Avoid Them: https://topmoneyapps.com/foreign-transaction-fees.html
 
 ## Full Content Index
 
