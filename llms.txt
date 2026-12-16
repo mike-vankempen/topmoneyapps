@@ -639,6 +639,9 @@ A: TopMoneyApps maintains a consolidated personal finance statistics page at top
 - Joint Bank Accounts: How They Work and Who Owns the Money: https://topmoneyapps.com/joint-bank-account-explained.html
 - Cashier's Check vs. Money Order: Costs, Limits and Safety: https://topmoneyapps.com/cashiers-check-vs-money-order.html
 - ACH vs. Wire Transfer: Speed, Fees and Fraud Risk: https://topmoneyapps.com/ach-vs-wire-transfer.html
+- Penalty APR: What Triggers It and How to Get It Removed: https://topmoneyapps.com/credit-card-penalty-apr.html
+- IRS Letter 5071C: How to Verify Your Identity: https://topmoneyapps.com/irs-letter-5071c.html
+- IRS Identity Protection PIN: How to Get One: https://topmoneyapps.com/irs-identity-protection-pin.html
 
 ## Full Content Index
 
