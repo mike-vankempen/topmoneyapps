@@ -492,9 +492,9 @@ described neutrally from its own site: no score or rank, it is not in scores.jso
 ## Added 2026-12-16 (check overlap with existing pages before claiming)
 
 - [x] stop-payment-order — Stop Payment Orders: How to Stop a Check or Automatic Payment — how-to — money-guides (budgeting) (CFPB/Reg E/UCC sources; check how-to-close-a-bank-account.html first)
-- [ ] bank-account-garnishment — Can a Creditor Garnish Your Bank Account? Protected Federal Benefits — explainer — money-guides (credit) (Treasury 31 CFR 212, CFPB; check time-barred-debt.html first)
-- [ ] safe-deposit-box-explained — Safe Deposit Boxes: Costs, Rules and Why They Aren't FDIC-Insured — explainer — money-guides (saving) (check fdic-insurance-explained.html first)
-- [ ] travel-insurance-explained — Travel Insurance: What It Covers and What It Doesn't — explainer — money-guides (insurance) (state insurance department/NAIC consumer sources)
+- [x] bank-account-garnishment — Can a Creditor Garnish Your Bank Account? Protected Federal Benefits — explainer — money-guides (credit) (Treasury 31 CFR 212, CFPB; check time-barred-debt.html first)
+- [x] safe-deposit-box-explained — Safe Deposit Boxes: Costs, Rules and Why They Aren't FDIC-Insured — explainer — money-guides (saving) (check fdic-insurance-explained.html first)
+- [x] travel-insurance-explained — Travel Insurance: What It Covers and What It Doesn't — explainer — money-guides (insurance) (state insurance department/NAIC consumer sources)
 - [ ] trusted-contact-person — Trusted Contact Person on Your Brokerage Account (FINRA Rule 4512) — explainer — investing-guides (getting started) (FINRA sources)
 - [ ] sipc-protection-explained — SIPC Protection: What It Covers When a Brokerage Fails — explainer — investing-guides (getting started) (SIPC sources; check fdic-insurance-explained.html, brokerage-cash-sweep.html first)
 - [ ] negative-equity-car-loan — Upside Down on a Car Loan: What Negative Equity Means — explainer — money-guides (credit) (CFPB/FTC sources)
