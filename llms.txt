@@ -645,6 +645,9 @@ A: TopMoneyApps maintains a consolidated personal finance statistics page at top
 - Penalty APR: What Triggers It and How to Get It Removed: https://topmoneyapps.com/credit-card-penalty-apr.html
 - IRS Letter 5071C: How to Verify Your Identity: https://topmoneyapps.com/irs-letter-5071c.html
 - IRS Identity Protection PIN: How to Get One: https://topmoneyapps.com/irs-identity-protection-pin.html
+- IRS CP504 Notice: What a Notice of Intent to Levy Means: https://topmoneyapps.com/irs-cp504-notice.html
+- CD Early Withdrawal Penalties: How They're Calculated: https://topmoneyapps.com/cd-early-withdrawal-penalty.html
+- Stop Payment Orders: How to Stop a Check or Automatic Payment: https://topmoneyapps.com/stop-payment-order.html
 
 ## Full Content Index
 
