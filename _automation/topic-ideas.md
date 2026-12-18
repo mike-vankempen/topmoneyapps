@@ -516,9 +516,9 @@ described neutrally from its own site: no score or rank, it is not in scores.jso
 
 - [-] irs-cp2501-notice — IRS CP2501 Notice: Income Mismatch Before a CP2000 — how-to — money-guides (taxes) (IRS sources; check cp2000-notice.html first) — skipped 2026-12-18: overlaps cp2000-notice.html ("CP2000 vs. CP2501" H2 explains the CP2501 and how it leads to a CP2000)
 - [x] irs-letter-12c — IRS Letter 12C: Missing Information on Your Return — how-to — money-guides (taxes) (IRS sources)
-- [ ] irs-cp11-notice — IRS CP11 Notice: Math Error Changes to Your Return — how-to — money-guides (taxes) (IRS sources; check irs-cp14-notice.html first)
-- [ ] irs-offer-in-compromise — IRS Offer in Compromise: Who Qualifies and How It Works — explainer — money-guides (taxes) (IRS sources; check irs-payment-plan.html first)
-- [ ] currently-not-collectible-status — IRS Currently Not Collectible Status Explained — explainer — money-guides (taxes) (IRS sources; check irs-payment-plan.html, irs-cp504-notice.html first)
+- [x] irs-cp11-notice — IRS CP11 Notice: Math Error Changes to Your Return — how-to — money-guides (taxes) (IRS sources; check irs-cp14-notice.html first)
+- [x] irs-offer-in-compromise — IRS Offer in Compromise: Who Qualifies and How It Works — explainer — money-guides (taxes) (IRS sources; check irs-payment-plan.html first)
+- [x] currently-not-collectible-status — IRS Currently Not Collectible Status Explained — explainer — money-guides (taxes) (IRS sources; check irs-payment-plan.html, irs-cp504-notice.html first)
 - [ ] taxpayer-advocate-service — Taxpayer Advocate Service: When and How to Get Help — how-to — money-guides (taxes) (IRS/TAS sources)
 - [ ] how-to-choose-a-tax-preparer — How to Check a Tax Preparer's Credentials (PTIN, EA, CPA) — how-to — money-guides (taxes) (IRS sources)
 - [ ] itin-explained — ITIN: What It Is and How to Apply With Form W-7 — explainer — money-guides (taxes) (IRS sources; not immigration advice — tax ID only)

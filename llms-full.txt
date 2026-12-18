@@ -4281,3 +4281,30 @@ Updated: December 2026
 Summary: Step-by-step guide to finding and canceling subscriptions (company, Apple, Google Play), revoking authorization for automatic bank debits, disputing charges after you cancel, and the status of federal click-to-cancel rules.
 Key facts: Cancel with whoever bills you; Google Play: uninstalling an app does not cancel the subscription. CFPB: you can stop automatic bank payments by revoking authorization with the company and your bank; canceling a payment does not cancel the contract; stop payment orders usually carry a fee. Credit card disputes: written billing error notice within 60 calendar days. FTC: 2024 click-to-cancel amendments vacated by the Eighth Circuit on July 8, 2025; March 13, 2026 ANPRM seeks comment on whether to amend the Negative Option Rule; ROSCA requires clear disclosure, express informed consent and simple ways to stop recurring charges for online sellers.
 Key FAQs: Does deleting an app cancel the subscription?; How do I stop a company from taking automatic payments from my bank account?; Does canceling an automatic payment cancel my subscription?; What if I'm still charged after I cancel?
+
+### IRS CP11 Notice: Math Error Changes to Your Return
+URL: https://topmoneyapps.com/irs-cp11-notice.html
+Title: IRS CP11 Notice: Math Error Changes to Your Return | TopMoneyApps
+Author: Mike Van Kempen
+Updated: December 2026
+Summary: What an IRS CP11 notice (Math Error on Return - Balance Due) means, what to do if you agree or disagree, the 60-day window to request a reversal, what happens after the deadline, interest and penalties, and where to get help.
+Key facts: IRS: CP11 means the IRS corrected one or more mistakes on your return and the amount you owe changed. If you agree, pay by the notice date, correct your own copy and don't send it. If you disagree, contact the IRS by the notice date; the IRS will reverse most changes that increased the amount owed or applied to a return requesting a refund, but may forward the case for audit (audit staff contact within 6 weeks). Missing the date forfeits formal reversal rights and the right to appeal to the U.S. Tax Court, though later documents are still considered. Interest accrues from the return due date. TAS: CP11 issued when the balance due is $5 or more; contact within 60 days; after 60 days pay and file a refund claim within 3 years of filing or 2 years of last payment, whichever is later. 26 U.S.C. 6213(b)(2): request abatement within 60 days and the IRS must abate; no levy during that period.
+Key FAQs: What does an IRS CP11 notice mean?; How long do I have to dispute a CP11?; Will the IRS reverse a CP11 change if I disagree?; Do I need to reply to a CP11 if I agree?; What if I miss the CP11 deadline?
+
+### IRS Offer in Compromise: Who Qualifies and How It Works
+URL: https://topmoneyapps.com/irs-offer-in-compromise.html
+Title: IRS Offer in Compromise: Who Qualifies and How It Works | TopMoneyApps
+Author: Mike Van Kempen
+Updated: December 2026
+Summary: How an IRS offer in compromise works: eligibility, reasonable collection potential, the three grounds for an offer, the $205 fee and low-income exception, lump-sum and periodic payment options, what happens while an offer is pending, accepted and rejected offers, FY 2025 acceptance numbers and OIC mill warnings.
+Key facts: IRS: generally won't accept an offer if you can pay in full through a payment plan and/or asset equity. Eligibility: all returns filed, estimated payments made, not in open bankruptcy, employers current on deposits for the current and last two quarters. $205 application fee (none for doubt-as-to-liability offers) plus initial payment (20% of offer for lump sum, paid in 5 or fewer payments after acceptance; periodic offers: 6 or more monthly payments within 24 months), waived for individuals meeting low-income guidelines (250% of HHS poverty guidelines). Pending offers suspend most collection and extend the collection period; automatic acceptance if not decided within 2 years. Accepted collectibility and effective-tax-administration offers require 5 years of filing and paying on time; IRS keeps refunds through acceptance. Rejections can be appealed within 30 days. FY 2025 IRS Data Book: 38,797 offers proposed, 5,464 accepted totaling $98.1 million. OIC mills are on the IRS 2026 Dirty Dozen list.
+Key FAQs: Who qualifies for an IRS offer in compromise?; How much does an offer in compromise cost?; How many offers in compromise does the IRS accept?; Does the IRS stop collection while an offer is pending?; What happens if my offer in compromise is rejected?
+
+### IRS Currently Not Collectible Status Explained
+URL: https://topmoneyapps.com/currently-not-collectible-status.html
+Title: IRS Currently Not Collectible Status Explained | TopMoneyApps
+Author: Mike Van Kempen
+Updated: December 2026
+Summary: What IRS currently not collectible (CNC) status means, who qualifies, the financial forms the IRS may request, what still happens during CNC, how long it lasts, how to request it and how it compares with payment plans and offers in compromise.
+Key facts: IRS: CNC temporarily suspends most collection when you can't pay due to financial hardship; the debt is not forgiven; penalties and interest continue; the IRS may file a Notice of Federal Tax Lien, apply federal refunds and review finances later; no fixed time period; request by calling 800-829-1040 or the number on your notice; Forms 433-F, 433-A or 433-B may be required. TAS: no fixed income limit; levies generally stop; annual bills continue; no passport certification for CNC hardship accounts; no right to appeal a CNC denial; keep making estimated payments. 26 U.S.C. 6502: 10-year collection period after assessment, which can be suspended in certain circumstances.
+Key FAQs: What does currently not collectible mean?; Does currently not collectible status stop interest and penalties?; Can the IRS take my refund while I'm in CNC status?; How long does currently not collectible status last?; Is there an income limit for currently not collectible status?
