@@ -506,9 +506,9 @@ described neutrally from its own site: no score or rank, it is not in scores.jso
 - [x] monthly-maintenance-fee-checking — Checking Account Monthly Fees: How to Avoid Them — explainer — money-guides (budgeting) (CFPB/FDIC sources; check overdraft-fees-explained.html first)
 - [x] dividend-reinvestment-plan — Dividend Reinvestment (DRIP): How It Works and Taxes — explainer — investing-guides (by strategy) (SEC/IRS; check best-app-dividend-investing.html, cost-basis-methods.html first)
 - [-] what-is-a-reit — What Is a REIT? Types, Taxes and Risks — explainer — investing-guides (getting started) (SEC/FINRA; check best-app-real-estate-investing.html first) — skipped 2026-12-18: what-is-a-reit.html already exists (published earlier; already linked from form-1099-div-explained.html)
-- [ ] extended-car-warranty-explained — Extended Car Warranties (Service Contracts): What to Know — explainer — money-guides (insurance) (FTC sources)
-- [ ] home-warranty-vs-homeowners-insurance — Home Warranty vs. Homeowners Insurance — explainer — money-guides (insurance) (FTC/state sources; check homeowners-insurance-explained.html first)
-- [ ] identity-theft-insurance — Identity Theft Insurance: What It Covers — explainer — money-guides (insurance) (FTC/state insurance sources; check what-to-do-after-identity-theft.html first)
+- [x] extended-car-warranty-explained — Extended Car Warranties (Service Contracts): What to Know — explainer — money-guides (insurance) (FTC sources)
+- [x] home-warranty-vs-homeowners-insurance — Home Warranty vs. Homeowners Insurance — explainer — money-guides (insurance) (FTC/state sources; check homeowners-insurance-explained.html first)
+- [x] identity-theft-insurance — Identity Theft Insurance: What It Covers — explainer — money-guides (insurance) (FTC/state insurance sources; check what-to-do-after-identity-theft.html first)
 - [ ] medicare-part-d-2027 — Medicare Part D in 2027: Deductible and Out-of-Pocket Cap — explainer — money-guides (planning) (CMS sources; check medicare-enrollment-periods.html first)
 - [ ] how-to-cancel-subscriptions — How to Cancel Subscriptions and Recurring Charges — how-to — money-guides (budgeting) (FTC/CFPB sources; check how-to-close-a-bank-account.html first)
 
