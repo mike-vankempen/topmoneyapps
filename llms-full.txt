@@ -4308,3 +4308,30 @@ Updated: December 2026
 Summary: What IRS currently not collectible (CNC) status means, who qualifies, the financial forms the IRS may request, what still happens during CNC, how long it lasts, how to request it and how it compares with payment plans and offers in compromise.
 Key facts: IRS: CNC temporarily suspends most collection when you can't pay due to financial hardship; the debt is not forgiven; penalties and interest continue; the IRS may file a Notice of Federal Tax Lien, apply federal refunds and review finances later; no fixed time period; request by calling 800-829-1040 or the number on your notice; Forms 433-F, 433-A or 433-B may be required. TAS: no fixed income limit; levies generally stop; annual bills continue; no passport certification for CNC hardship accounts; no right to appeal a CNC denial; keep making estimated payments. 26 U.S.C. 6502: 10-year collection period after assessment, which can be suspended in certain circumstances.
 Key FAQs: What does currently not collectible mean?; Does currently not collectible status stop interest and penalties?; Can the IRS take my refund while I'm in CNC status?; How long does currently not collectible status last?; Is there an income limit for currently not collectible status?
+
+### Taxpayer Advocate Service: When and How to Get Help
+URL: https://topmoneyapps.com/taxpayer-advocate-service.html
+Title: Taxpayer Advocate Service: When and How to Get Help | TopMoneyApps
+Author: Mike Van Kempen
+Updated: December 2026
+Summary: How the Taxpayer Advocate Service (TAS) works: who qualifies, current case-acceptance limits, how to request help by phone or Form 911, what happens after you apply, Taxpayer Assistance Orders, authorizing a representative, and other free help.
+Key facts: IRS Pub 1546: TAS is an independent organization within the IRS; help is free; generally helps when a problem causes financial difficulty, an immediate threat of adverse action, the IRS hasn't responded as promised, or an IRS process isn't working. Toll-free 877-777-4778; at least one office in every state, D.C. and Puerto Rico. Form 911 (Rev. June 2026) by email, fax (855) 828-2723 or mail; follow up with 'No Response' email after 30 days. TAS (Dec 2026): waits 60 days after IRS shows receipt of a paper return; may take up to two weeks to return calls; cases take a couple of weeks to a couple of months. 26 U.S.C. 7811: Taxpayer Assistance Orders for significant hardship. LITCs: free or small fee, disputes usually under $50,000.
+Key FAQs: Is the Taxpayer Advocate Service free?; How do I contact the Taxpayer Advocate Service?; Is the Taxpayer Advocate Service part of the IRS?; Can TAS help if my tax refund is late?; How long does TAS take to resolve a case?
+
+### How to Check a Tax Preparer's Credentials (PTIN, EA, CPA)
+URL: https://topmoneyapps.com/how-to-choose-a-tax-preparer.html
+Title: How to Check a Tax Preparer's Credentials (PTIN, EA, CPA) | TopMoneyApps
+Author: Mike Van Kempen
+Updated: December 2026
+Summary: How to check a paid tax preparer: what a PTIN is, how enrolled agents, CPAs, attorneys, Annual Filing Season Program participants and PTIN-only preparers differ, how to use the IRS preparer directory, red flags including ghost preparers, and how to report misconduct.
+Key facts: IRS: anyone paid to prepare all or substantially all of a federal return needs a PTIN and must sign and enter it on the return; 2027 PTIN fee $18.75. EAs, CPAs and attorneys have unlimited representation rights; EAs need 72 hours of CE every 3 years; AFSP participants (18 hours CE incl. 6-hour refresher) have limited rights; PTIN-only preparers can't represent clients for returns after Dec 31, 2015. IRS directory lists credentialed preparers and AFSP record holders. Topic 254: avoid fees based on a percentage of the refund; you are accountable for your return. Report misconduct with Form 14157; Form 14157-A for account changes.
+Key FAQs: Does a tax preparer need a license?; What is the difference between an enrolled agent and a CPA?; How do I check if a tax preparer is legitimate?; Can my tax preparer represent me in an audit?; How do I report a bad tax preparer?
+
+### ITIN: What It Is and How to Apply With Form W-7
+URL: https://topmoneyapps.com/itin-explained.html
+Title: ITIN: What It Is and How to Apply With Form W-7 | TopMoneyApps
+Author: Mike Van Kempen
+Updated: December 2026
+Summary: What an Individual Taxpayer Identification Number (ITIN) is and isn't, who needs one, spouse and dependent rules, how to apply with Form W-7 by mail or in person, supporting documents, processing times, extensions and estimated tax without an ITIN, and expiration and renewal.
+Key facts: IRS: an ITIN is a 9-digit number for federal tax purposes only, for people not eligible for an SSN; it doesn't authorize work, change immigration status, or qualify you for Social Security benefits or the EITC. Apply with Form W-7 plus a federal return and original or certified documents; 13 acceptable documents, passport is the only stand-alone one. In person: IRS TACs and VITA sites (free), acceptance agents (fee-based). Allow 7 weeks, 9-11 weeks Jan 15-Apr 30 or from abroad. Expires after 3 consecutive tax years unused (Dec 31 after the third year). Write 'ITIN TO BE REQUESTED' on Form 4868 or 1040-ES. Can't have both an ITIN and an SSN.
+Key FAQs: Who can get an ITIN?; How long does it take to get an ITIN?; Does an ITIN let me work in the U.S.?; Does an ITIN expire?; Can I have both an ITIN and a Social Security number?

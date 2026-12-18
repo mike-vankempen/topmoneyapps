@@ -669,6 +669,9 @@ A: TopMoneyApps maintains a consolidated personal finance statistics page at top
 - IRS CP11 Notice: Math Error Changes to Your Return: https://topmoneyapps.com/irs-cp11-notice.html
 - IRS Offer in Compromise: Who Qualifies and How It Works: https://topmoneyapps.com/irs-offer-in-compromise.html
 - IRS Currently Not Collectible Status Explained: https://topmoneyapps.com/currently-not-collectible-status.html
+- Taxpayer Advocate Service: When and How to Get Help: https://topmoneyapps.com/taxpayer-advocate-service.html
+- How to Check a Tax Preparer's Credentials (PTIN, EA, CPA): https://topmoneyapps.com/how-to-choose-a-tax-preparer.html
+- ITIN: What It Is and How to Apply With Form W-7: https://topmoneyapps.com/itin-explained.html
 
 ## Full Content Index
 
