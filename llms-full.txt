@@ -4111,6 +4111,33 @@ Summary: How certificate of deposit early withdrawal penalties work, the federal
 Key facts: Regulation D minimum: at least seven days' simple interest on amounts withdrawn within six days after deposit. Regulation DD: bank must disclose the penalty, how it is calculated and conditions; notice at least 30 days before an auto-renewing CD longer than one month matures (or 20 days before the end of a grace period of at least five days). Penalties as of Dec 2026: Ally 30 days (under 3 months), 60 days (3-24 months), 90 days (25-36), 120 days (37-48), 150 days (49+), taken from accrued interest then principal, waived at death or legal incompetence; Ally No Penalty CD 11 months, withdraw after 6 days, 3.05% APY as of Dec 16, 2026. Capital One 360: 3 months of interest for 12 months or less, 6 months for longer; terms 6-60 months. Synchrony: 90 days (12 months or less), 180 days (over 12 and under 48), 365 days (48+) of simple interest; interest can be withdrawn without penalty, 10-day grace period to add funds. Ally and Capital One: 10-day grace period to withdraw or change the CD. Tax: penalty in Form 1099-INT box 2, deductible on Schedule 1 (Form 1040) line 18 (IRS Pub 550). Example: $10,000 at 4.00%, 90-day penalty, broken after 2 months returns about $9,968 (TopMoneyApps math).
 Key FAQs: How much is the penalty for cashing out a CD early?; Can a CD early withdrawal penalty take my principal?; Is there a legal limit on CD early withdrawal penalties?; Is a CD early withdrawal penalty tax-deductible?; How can I get money out of a CD without a penalty?
 
+### How to Cash In Savings Bonds (Paper and Electronic)
+URL: https://topmoneyapps.com/how-to-cash-savings-bonds.html
+Title: How to Cash In Savings Bonds (Paper and Electronic) | TopMoneyApps
+Author: Mike Van Kempen
+Updated: December 2026
+Summary: How to redeem paper and electronic U.S. savings bonds at a bank or through Treasury, the timing rules, taxes, and special cases like old, inherited and lost bonds.
+Key facts: TreasuryDirect: EE and I bonds can be cashed after 1 year; cashing before 5 years loses the last 3 months of interest; they earn up to 30 years. Paper bonds: at a bank that agrees (ask how much it cashes and what ID), or mail to Treasury Retail Securities Services, P.O. Box 9150, Minneapolis, MN 55480-9150 with FS Form 1522 (Rev. April 2026); no Treasury limit on number/value; paper bonds must be cashed in full; paid by direct deposit. Signature certification (notary or certifying officer) required above $1,000 total; $1,000 or less: enclose copy of driver's license, passport, state ID or military ID. Electronic: TreasuryDirect > ManageDirect > Redeem securities; $25 minimum, leave at least $25 after partial redemption. Interest: federal tax, not state/local; Form 1099-INT for the year cashed (bank at cashing or by Jan 31; Treasury the following January). Series A-K and savings notes no longer earn interest; all HH bonds reached final maturity Aug 1, 2024, cashed only through Treasury by direct deposit. Child's bond: parent certification on the back. Estate over $100,000 in Treasury securities must be court-administered. Lost bonds: FS Form 1048. Treasury Hunt discontinued Sept 30, 2025.
+Key FAQs: Can I cash savings bonds at any bank?; How soon can I cash an EE or I bond?; Do I need a notary to cash savings bonds by mail?; Do I pay taxes when I cash a savings bond?; What if my old savings bond no longer earns interest?
+
+### Certified Check vs. Cashier's Check: What's the Difference?
+URL: https://topmoneyapps.com/certified-check-vs-cashiers-check.html
+Title: Certified Check vs. Cashier's Check: What's the Difference? | TopMoneyApps
+Author: Mike Van Kempen
+Updated: December 2026
+Summary: How certified checks and cashier's checks differ in who backs them, availability rules, fees, stop payment and lost-check rules, and fraud risk.
+Key facts: Reg CC 12 CFR 229.2: certified check = drawee bank certifies drawer's signature is genuine and funds set aside (or that it will pay on presentment); cashier's check = drawn on a bank, signed by the bank as drawer, direct obligation of the bank. UCC 3-409: bank has no obligation to certify; refusal isn't dishonor. 12 CFR 229.10(c): cashier's/certified/teller's check deposited in person to an employee into the payee's account available next business day (second business day if not in person); 229.13 large-deposit exception above $6,725/day. OCC: generally no stop payment on a cashier's check; lost check needs indemnity bond; bank may make you wait 30-90 days. Fees: Capital One says certified $15-$20, cashier's $10-$15; KeyBank says certified up to about $15, cashier's $10-$20; Wells Fargo Everyday Checking and U.S. Bank Smartly list $10 cashier's checks and no certified check fee (Dec 2026). UCC 3-411: damages for wrongful refusal to pay.
+Key FAQs: What is the main difference between a certified check and a cashier's check?; Is a cashier's check safer than a certified check?; How much does a certified check cost?; Can I stop payment on a certified or cashier's check?; How fast can I use money from a certified check?
+
+### Fake Check Scams: How They Work and Who Pays
+URL: https://topmoneyapps.com/fake-check-scams.html
+Title: Fake Check Scams: How They Work and Who Pays | TopMoneyApps
+Author: Mike Van Kempen
+Updated: December 2026
+Summary: How fake check scams work, why deposited money appears before a fake is discovered, why the victim repays the bank, warning signs and what to do.
+Key facts: FTC Data Spotlight (Feb 2020, 2019 data): 27,000+ fake check reports, losses over $28 million, median loss $1,988 vs. $320 for all fraud; about half involved job/income offers (nearly half of those fake mystery shopping), about 18% payment for items sold online; people in their twenties more than twice as likely as 30+ to report losing money. FTC: banks must make funds available within a day or two but it can take weeks to uncover a fake. OCC: bank can reverse credit for a fraudulent check; payee must pursue the check writer; overdraft fees possible. UCC 4-214 right of charge-back. FTC car-seller alert (Feb 27, 2025): don't accept a check for more than the price; never send money to someone who says they overpaid. Report at ReportFraud.ftc.gov or (877) 382-4357.
+Key FAQs: How does a fake check scam work?; Who pays when a deposited check turns out to be fake?; If the money is in my account, hasn't the check cleared?; Can a cashier's check be fake?; Where do I report a fake check scam?
+
 ### Stop Payment Orders: How to Stop a Check or Automatic Payment
 URL: https://topmoneyapps.com/stop-payment-order.html
 Title: Stop Payment Orders: How to Stop a Check or Automatic Payment | TopMoneyApps
