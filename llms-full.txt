@@ -4362,3 +4362,30 @@ Updated: December 2026
 Summary: What an Individual Taxpayer Identification Number (ITIN) is and isn't, who needs one, spouse and dependent rules, how to apply with Form W-7 by mail or in person, supporting documents, processing times, extensions and estimated tax without an ITIN, and expiration and renewal.
 Key facts: IRS: an ITIN is a 9-digit number for federal tax purposes only, for people not eligible for an SSN; it doesn't authorize work, change immigration status, or qualify you for Social Security benefits or the EITC. Apply with Form W-7 plus a federal return and original or certified documents; 13 acceptable documents, passport is the only stand-alone one. In person: IRS TACs and VITA sites (free), acceptance agents (fee-based). Allow 7 weeks, 9-11 weeks Jan 15-Apr 30 or from abroad. Expires after 3 consecutive tax years unused (Dec 31 after the third year). Write 'ITIN TO BE REQUESTED' on Form 4868 or 1040-ES. Can't have both an ITIN and an SSN.
 Key FAQs: Who can get an ITIN?; How long does it take to get an ITIN?; Does an ITIN let me work in the U.S.?; Does an ITIN expire?; Can I have both an ITIN and a Social Security number?
+
+### Credit Card Annual Fees: When They're Worth Paying
+URL: https://topmoneyapps.com/credit-card-annual-fee.html
+Title: Credit Card Annual Fees: When They're Worth Paying | TopMoneyApps
+Author: Mike Van Kempen
+Updated: December 2026
+Summary: How credit card annual fees work, Regulation Z rules on renewal notices, the first-year fee cap and fee increases, a break-even test, and ways to avoid or stop paying the fee.
+Key facts: Annual fee usually charged at account opening and each anniversary (Amex, Capital One, U.S. Bank). Reg Z 1026.9(e): renewal notice at least 30 days or one billing cycle (whichever is less) before the statement first showing the renewal fee, stating how and when to close to avoid it; comment 9(e)-9: fee billed must be promptly reversed if cardholder terminates in time. 1026.52(a): first-year fees capped at 25% of opening credit limit (certain penalty fees such as late fees exempt). 1026.55: annual fee generally can't be raised in the first year; later increases need 45 days' notice (1026.9(c)) with right to reject (1026.9(h)). Amex cites CFPB 2025 report: average annual fee $127; Amex Platinum fee $895 (Dec 2026). Ways to avoid: no-fee card, first-year waiver, ask for waiver, product change, close before renewal deadline.
+Key FAQs: When is a credit card annual fee charged?; Do card issuers have to warn me before charging the annual fee again?; Can I get my annual fee refunded?; Can a card company raise my annual fee?; Is a credit card with an annual fee worth it?; Should I close a card to avoid the annual fee?
+
+### Do You Need Rental Car Insurance? What to Check First
+URL: https://topmoneyapps.com/rental-car-insurance.html
+Title: Do You Need Rental Car Insurance? What to Check First | TopMoneyApps
+Author: Mike Van Kempen
+Updated: December 2026
+Summary: What rental counter products cover, what personal auto policies and credit card rental benefits usually cover, common gaps, and when buying the rental company's coverage makes sense.
+Key facts: Texas Department of Insurance: a rental damage waiver isn't insurance; using your own policy means paying your deductible; credit card coverage is probably secondary; no car means you're responsible for damage; Mexico doesn't recognize U.S. auto policies. Wisconsin DATCP: your policy needs collision and comprehensive to protect a rental; policies may not cover admin fees, towing, loss of use or diminished value; deductibles up to $1,000 may exceed the waiver's cost; business use may not be covered; consider a named non-owner policy if you don't own a car. Chase: card coverage usually requires paying with the card and declining the waiver; commonly 15 consecutive days in the U.S. and 31 abroad; liability not covered; some vehicles excluded.
+Key FAQs: Is a collision damage waiver the same as insurance?; Does my car insurance cover a rental car?; Does my credit card cover rental cars?; Should I buy rental car insurance if I don't own a car?; Am I covered when renting a car in Mexico?
+
+### How to Make a Home Inventory for Insurance
+URL: https://topmoneyapps.com/home-inventory-for-insurance.html
+Title: How to Make a Home Inventory for Insurance | TopMoneyApps
+Author: Mike Van Kempen
+Updated: December 2026
+Summary: How to make a home inventory for homeowners or renters insurance: what to record, a room-by-room method, free tools, where to store it and how often to update it.
+Key facts: Texas DOI: most insurers want a record of lost or damaged items before paying a personal property claim; lacking one could delay payment. Oregon DFR: basic inventory is photos and a list, plus receipts, appraisals or model numbers for valuables. Wisconsin OCI: homeowners policies cover jewelry, furs, art and antiques only up to set dollar amounts; consider scheduled personal property coverage. California CDI: update at least yearly; store a copy off-site (safe-deposit box, work, relative's house); paper guide at 800-927-4357. NAIC Home Inventory app is free on the App Store and Google Play. Triple-I: count clothing by category, include self-storage items, back up digital files. Maryland: you don't have to give your insurer a copy.
+Key FAQs: What is a home inventory?; Do I need a home inventory to file an insurance claim?; How often should I update my home inventory?; Where should I store my home inventory?; Is there a free home inventory app?; Do renters need a home inventory?
