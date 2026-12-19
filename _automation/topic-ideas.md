@@ -538,9 +538,9 @@ described neutrally from its own site: no score or rank, it is not in scores.jso
 ## Added 2026-12-18 (check overlap with existing pages before claiming)
 
 - [x] irs-cp12-notice — IRS CP12 Notice: The IRS Changed Your Return and Refund (published as "IRS CP12 Notice: Why Your Refund Changed") — how-to — money-guides (taxes) (IRS sources; check irs-cp14-notice.html first)
-- [ ] irs-cp75-notice — IRS CP75 Notice: Refund Held for an EITC Review — how-to — money-guides (taxes) (IRS sources; check earned-income-tax-credit-2026.html first)
-- [ ] irs-letter-4883c — IRS Letter 4883C: Verifying Your Identity by Phone — how-to — money-guides (taxes) (IRS sources; check irs-letter-5071c.html first; may overlap)
-- [ ] irs-cp49-notice — IRS CP49 Notice: Refund Applied to a Tax Balance — explainer — money-guides (taxes) (IRS sources; check how-to-check-your-tax-refund-status.html first)
+- [x] irs-cp75-notice — IRS CP75 Notice: Refund Held for an EITC Review — how-to — money-guides (taxes) (IRS sources; check earned-income-tax-credit-2026.html first)
+- [x] irs-letter-4883c — IRS Letter 4883C: Verifying Your Identity by Phone — how-to — money-guides (taxes) (IRS sources; check irs-letter-5071c.html first; may overlap)
+- [x] irs-cp49-notice — IRS CP49 Notice: Refund Applied to a Tax Balance — explainer — money-guides (taxes) (IRS sources; check how-to-check-your-tax-refund-status.html first)
 - [ ] irs-cp88-notice — IRS CP88 Notice: Refund Held for an Unfiled Return — how-to — money-guides (taxes) (IRS sources)
 - [ ] irs-cp90-notice — IRS CP90 Notice: Final Notice of Intent to Levy — explainer — money-guides (taxes) (IRS sources; check irs-cp504-notice.html first)
 - [ ] irs-cp05-notice — IRS CP05 Notice: Refund on Hold While the IRS Reviews Your Return — explainer — money-guides (taxes) (IRS sources)

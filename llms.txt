@@ -678,6 +678,9 @@ A: TopMoneyApps maintains a consolidated personal finance statistics page at top
 - Taxpayer Advocate Service: When and How to Get Help: https://topmoneyapps.com/taxpayer-advocate-service.html
 - How to Check a Tax Preparer's Credentials (PTIN, EA, CPA): https://topmoneyapps.com/how-to-choose-a-tax-preparer.html
 - ITIN: What It Is and How to Apply With Form W-7: https://topmoneyapps.com/itin-explained.html
+- IRS CP75 Notice: Refund Held for an EITC Audit: https://topmoneyapps.com/irs-cp75-notice.html
+- IRS CP49 Notice: Your Refund Paid a Tax Balance: https://topmoneyapps.com/irs-cp49-notice.html
+- IRS Letter 4883C: How to Verify Your Identity by Phone: https://topmoneyapps.com/irs-letter-4883c.html
 - Credit Card Annual Fees: When They're Worth Paying: https://topmoneyapps.com/credit-card-annual-fee.html
 - Do You Need Rental Car Insurance? What to Check First: https://topmoneyapps.com/rental-car-insurance.html
 - How to Make a Home Inventory for Insurance: https://topmoneyapps.com/home-inventory-for-insurance.html
