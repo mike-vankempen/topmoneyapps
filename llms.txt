@@ -687,6 +687,9 @@ A: TopMoneyApps maintains a consolidated personal finance statistics page at top
 - IRS CP88 Notice: Refund Held for an Unfiled Return: https://topmoneyapps.com/irs-cp88-notice.html
 - IRS CP90 Notice: Intent to Levy and Your Hearing Rights: https://topmoneyapps.com/irs-cp90-notice.html
 - IRS CP05 Notice: Refund on Hold for a Return Review: https://topmoneyapps.com/irs-cp05-notice.html
+- IRS Letter 525: The 30-Day Letter After a Mail Audit: https://topmoneyapps.com/irs-letter-525.html
+- IRS CP59 Notice: No Record of Your Tax Return: https://topmoneyapps.com/irs-cp59-notice.html
+- IRS CP523 Notice: Intent to End Your Payment Plan: https://topmoneyapps.com/irs-cp523-notice.html
 
 ## Full Content Index
 
