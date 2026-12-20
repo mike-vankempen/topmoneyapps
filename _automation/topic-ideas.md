@@ -550,11 +550,11 @@ described neutrally from its own site: no score or rank, it is not in scores.jso
 - [x] irs-letter-566 — IRS Letter 566: Correspondence Audit Request — how-to — money-guides (taxes) (IRS/TAS sources)
 - [x] irs-cp3219a-notice — IRS CP3219A: Statutory Notice of Deficiency — explainer — money-guides (taxes) (IRS/TAS sources; check cp2000-notice.html first)
 - [x] injured-spouse-form-8379 — Injured Spouse Relief (Form 8379): Getting Your Share of a Refund — how-to — money-guides (taxes) (IRS sources; check innocent-spouse-relief.html first)
-- [ ] hsa-excess-contribution — HSA Excess Contributions: How to Fix Them Before the 6% Tax — how-to — money-guides (taxes) (IRS sources; check form-5329-explained.html, form-8889-explained.html first)
-- [ ] payday-loans-explained — Payday Loans: Costs, Rules and Alternatives — explainer — money-guides (credit) (CFPB/state regulator sources)
-- [ ] first-time-homebuyer-programs — First-Time Homebuyer Programs: FHA, VA, USDA and State Help — explainer — money-guides (housing) (HUD/VA/USDA sources; check how-to-save-for-a-house.html first)
-- [ ] car-insurance-deductible — How to Choose a Car Insurance Deductible — explainer — money-guides (insurance) (state insurance department/NAIC sources; check car-insurance-coverage-types.html first)
-- [ ] how-to-file-a-car-insurance-claim — How to File a Car Insurance Claim, Step by Step — how-to — money-guides (insurance) (state insurance department/NAIC sources)
+- [-] hsa-excess-contribution — HSA Excess Contributions: How to Fix Them Before the 6% Tax — how-to — money-guides (taxes) (IRS sources; check form-5329-explained.html, form-8889-explained.html first) — skipped 2026-12-20: overlaps form-8889-explained.html ("Excess Contributions" section and FAQ "What happens if I contribute too much to my HSA?") and form-5329-explained.html (6% excess contribution section and FAQ "How do I avoid the 6% excess contribution tax?")
+- [x] payday-loans-explained — Payday Loans: Costs, Rules and Alternatives — explainer — money-guides (credit) (CFPB/state regulator sources) — published 2026-12-20
+- [-] first-time-homebuyer-programs — First-Time Homebuyer Programs: FHA, VA, USDA and State Help — explainer — money-guides (housing) (HUD/VA/USDA sources; check how-to-save-for-a-house.html first) — skipped 2026-12-20: overlaps how-to-save-for-a-house.html (Step 2 lists FHA, HomeReady/Home Possible, VA and USDA minimum down payments; Step 6 covers down payment assistance programs) and fha-vs-conventional-loan.html
+- [x] car-insurance-deductible — How to Choose a Car Insurance Deductible — explainer — money-guides (insurance) (state insurance department/NAIC sources; check car-insurance-coverage-types.html first) — published 2026-12-20
+- [x] how-to-file-a-car-insurance-claim — How to File a Car Insurance Claim, Step by Step — how-to — money-guides (insurance) (state insurance department/NAIC sources) — published 2026-12-20
 - [ ] non-owner-car-insurance — Non-Owner Car Insurance: Who Needs It — explainer — money-guides (insurance) (state insurance department sources; check sr-22-insurance-explained.html first)
 - [ ] irs-cp71-notice — IRS CP71 Notice: Annual Reminder of a Balance Due — explainer — money-guides (taxes) (IRS sources; check irs-cp14-notice.html first)
 
