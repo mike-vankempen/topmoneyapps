@@ -555,13 +555,13 @@ described neutrally from its own site: no score or rank, it is not in scores.jso
 - [-] first-time-homebuyer-programs — First-Time Homebuyer Programs: FHA, VA, USDA and State Help — explainer — money-guides (housing) (HUD/VA/USDA sources; check how-to-save-for-a-house.html first) — skipped 2026-12-20: overlaps how-to-save-for-a-house.html (Step 2 lists FHA, HomeReady/Home Possible, VA and USDA minimum down payments; Step 6 covers down payment assistance programs) and fha-vs-conventional-loan.html
 - [x] car-insurance-deductible — How to Choose a Car Insurance Deductible — explainer — money-guides (insurance) (state insurance department/NAIC sources; check car-insurance-coverage-types.html first) — published 2026-12-20
 - [x] how-to-file-a-car-insurance-claim — How to File a Car Insurance Claim, Step by Step — how-to — money-guides (insurance) (state insurance department/NAIC sources) — published 2026-12-20
-- [ ] non-owner-car-insurance — Non-Owner Car Insurance: Who Needs It — explainer — money-guides (insurance) (state insurance department sources; check sr-22-insurance-explained.html first)
-- [ ] irs-cp71-notice — IRS CP71 Notice: Annual Reminder of a Balance Due — explainer — money-guides (taxes) (IRS sources; check irs-cp14-notice.html first)
+- [-] non-owner-car-insurance — Non-Owner Car Insurance: Who Needs It — explainer — money-guides (insurance) (state insurance department sources; check sr-22-insurance-explained.html first) — skipped 2026-12-20: overlaps sr-22-insurance-explained.html ("Non-Owner SR-22: If You Don't Own a Car" section and FAQ "Do I need an SR-22 if I don't own a car?") and rental-car-insurance.html (non-owner policy paragraph and FAQ "Should I buy rental car insurance if I don't own a car?")
+- [x] irs-cp71-notice — IRS CP71 Notice: Annual Reminder of a Balance Due — explainer — money-guides (taxes) (IRS sources; check irs-cp14-notice.html first) — published 2026-12-20
 
 ## Added 2026-12-19 (check overlap with existing pages before claiming)
 
-- [ ] how-foreclosure-works — How Foreclosure Works: Timeline and Your Rights — explainer — money-guides (housing) (CFPB/Regulation X sources; check mortgage-forbearance.html first)
-- [ ] deed-in-lieu-vs-short-sale — Deed in Lieu vs. Short Sale: Leaving a Home You Can't Afford — explainer — money-guides (housing) (CFPB/Fannie Mae sources)
+- [x] how-foreclosure-works — How Foreclosure Works: Timeline and Your Rights — explainer — money-guides (housing) (CFPB/Regulation X sources; check mortgage-forbearance.html first) — published 2026-12-20
+- [x] deed-in-lieu-vs-short-sale — Deed in Lieu vs. Short Sale: Leaving a Home You Can't Afford — explainer — money-guides (housing) (CFPB/Fannie Mae sources) — published 2026-12-20
 - [ ] mortgage-loan-modification — Mortgage Loan Modification: How It Works — explainer — money-guides (housing) (CFPB/Fannie Mae sources; check mortgage-forbearance.html first; may overlap)
 - [ ] mortgage-recast — Mortgage Recast vs. Refinance — explainer — money-guides (housing) (lender/CFPB sources; check how-to-refinance-a-mortgage.html first)
 - [ ] assumable-mortgage — Assumable Mortgages: How Taking Over a Loan Works — explainer — money-guides (housing) (FHA/VA/USDA sources)
