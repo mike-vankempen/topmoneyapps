@@ -4686,3 +4686,30 @@ Updated: December 2026
 Summary: Explains credit card hardship programs: types of relief, who qualifies, how to ask, questions to raise, Regulation Z protections when a plan ends, short-term plans vs. workouts, credit effects and alternatives.
 Key facts: Programs often last a few months to a year; balances are not forgiven. NerdWallet: American Express, Bank of America, Capital One and U.S. Bank confirmed programs. Regulation Z 1026.55(b)(5): after a hardship arrangement the rate on the earlier balance can't exceed the pre-arrangement rate, and terms must be disclosed in writing. 2003 interagency guidance: programs over 12 months are workouts; workouts should generally aim for repayment within 60 months. Example: $8,000 balance, $250 a month for 12 months: $1,657 interest at 22.36% vs. $696 at 9.99%. SCRA caps pre-service debts at 6% during active duty. Fed G.19: 22.36% average APR on accounts charged interest, August 2026.
 Key FAQs: What is a credit card hardship program?; Does a hardship program hurt your credit?; Which credit card companies have hardship programs?; How long does a credit card hardship program last?; Can I still use my card in a hardship program?
+
+### IRS CP2501 Notice: What It Means and How to Respond
+URL: https://topmoneyapps.com/irs-cp2501-notice.html
+Title: IRS CP2501 Notice: What It Means and How to Respond | TopMoneyApps
+Author: Mike Van Kempen
+Updated: December 2026
+Summary: Explains the IRS CP2501 notice (and Letter 2531): a mismatch between third-party income or payment forms and your return, how to agree or disagree, where to send the reply, and how it leads to a CP2000.
+Key facts: IRS CP2501 page (reviewed Nov 30, 2026): not a bill, but you must respond by the date listed; both spouses sign on a joint return if you agree; upload is the fastest reply, or fax/mail; write "CP2501" on Form 1040-X; extension requests accepted by any reply option. Publication 5181 (12-2022): agree = IRS computes tax and sends CP2000/Letter 2030; unaccepted explanation = CP2000; amended return usually not needed; no agreement after CP2000 = Statutory Notice of Deficiency with 90 days to petition Tax Court. Accuracy-related penalty 20%; substantial understatement is more than the greater of 10% of correct tax or $5,000. Underpayment interest 7% (Oct-Dec 2026), 8% (Jan-Mar 2027).
+Key FAQs: What is an IRS CP2501 notice?; Is a CP2501 a bill?; What is the difference between a CP2501 and a CP2000?; How long do I have to respond to a CP2501?; Do I need to file an amended return for a CP2501?
+
+### IRS CP501 and CP503 Notices: Balance Due Reminders
+URL: https://topmoneyapps.com/irs-cp501-notice.html
+Title: IRS CP501 and CP503 Notices: Balance Due Reminders | TopMoneyApps
+Author: Mike Van Kempen
+Updated: December 2026
+Summary: Explains the IRS CP501 (first reminder) and CP503 (second reminder) balance due notices: where they fit between the CP14 and CP504, how to pay, set up a plan or dispute, penalties and interest, and what happens if you ignore them.
+Key facts: IRS CP501 page (reviewed Nov 30, 2026): sent when no payment or response to the previous notice; IRS can file a Notice of Federal Tax Lien. CP503 (reviewed Dec 4, 2026): second reminder. CP504 is the Notice of Intent to Levy. Failure-to-pay penalty 0.5%/month up to 25%, 0.25% with an approved plan if filed on time, 1% if unpaid 10 days after a notice of intent to levy; interest 7% (Oct-Dec 2026), 8% (Jan-Mar 2027). Online plans: short-term up to 180 days under $100,000, $0 fee; monthly $50,000 or less, $29 direct debit or $69 other ($43 low income). No new levy while a payment plan is current or pending (Pub 594). CAP can't be used to dispute the tax owed (Pub 1660).
+Key FAQs: What is an IRS CP501 notice?; What is the difference between a CP501 and a CP503?; What comes after a CP503 notice?; Can the IRS take my paycheck or bank account after a CP501?; What if I already paid the balance?
+
+### Treasury Offset Program: Why Your Tax Refund Was Taken
+URL: https://topmoneyapps.com/treasury-offset-program.html
+Title: Treasury Offset Program: Why Your Tax Refund Was Taken | TopMoneyApps
+Author: Mike Van Kempen
+Updated: December 2026
+Summary: Explains the Treasury Offset Program: which debts can take a federal tax refund, limits for Social Security and other payments, required notices, how to find the agency and dispute the debt, and injured spouse claims.
+Key facts: Run by the Bureau of the Fiscal Service; recovered more than $3.8 billion in fiscal year 2024. Up to 100% of a tax refund for federal nontax debts, child support, state income tax and unemployment debts. Social Security: lesser of 15% or the amount over $750 a month for federal nontax debts; SSI excluded. OPM retirement 25%; federal salary 15% (50-65% child support). Order (26 U.S.C. 6402): federal tax, child support, federal agency debts, state income tax and unemployment debts. Federal debts: $25 minimum, referred after 120 days overdue, 60-day advance letter. TOP line 800-304-3107 (TTY 800-877-8339). CRS (June 9, 2026): student loan offsets paused since January 2026 announcement. Form 8379 for a joint refund taken for a spouse's debt: up to 8 weeks if filed alone.
+Key FAQs: Why was my tax refund taken by the Treasury Offset Program?; How do I find out if my refund will be offset?; Can I get my money back after a Treasury offset?; How much of my Social Security can the Treasury Offset Program take?; Can the IRS stop a Treasury offset?

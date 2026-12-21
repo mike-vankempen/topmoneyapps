@@ -575,11 +575,11 @@ described neutrally from its own site: no score or rank, it is not in scores.jso
 - [x] car-repossession — Car Repossession: What Happens and What You Still Owe — explainer — money-guides (credit) (FTC/CFPB/state sources)
 - [x] gap-insurance-explained — GAP Insurance: What It Covers and When You Need It — explainer — money-guides (insurance) (state insurance department/FTC sources; check car-insurance-coverage-types.html, negative-equity-car-loan.html first)
 - [x] credit-card-hardship-program — Credit Card Hardship Programs: How to Ask and What to Expect — explainer — money-guides (credit) (CFPB/issuer sources)
-- [ ] fraud-alert-vs-credit-freeze — Fraud Alert vs. Credit Freeze — explainer — money-guides (credit) (FTC/CFPB/bureau sources; check how-to-freeze-your-credit.html first; may overlap)
-- [ ] irs-cp2501-notice — IRS CP2501 Notice: Income Mismatch Inquiry — how-to — money-guides (taxes) (IRS/TAS sources; check cp2000-notice.html first)
-- [ ] irs-cp501-notice — IRS CP501 Notice: First Reminder of a Balance Due — explainer — money-guides (taxes) (IRS/TAS sources; check irs-cp14-notice.html, irs-cp504-notice.html first)
-- [ ] irs-cp503-notice — IRS CP503 Notice: Second Reminder of Unpaid Taxes — explainer — money-guides (taxes) (IRS/TAS sources; check irs-cp14-notice.html, irs-cp504-notice.html first)
-- [ ] treasury-offset-program — Treasury Offset Program: Why Your Tax Refund Was Taken — explainer — money-guides (taxes) (Bureau of the Fiscal Service/IRS sources; check irs-cp12-notice.html, how-to-check-your-tax-refund-status.html first)
+- [-] fraud-alert-vs-credit-freeze — Fraud Alert vs. Credit Freeze — explainer — money-guides (credit) (FTC/CFPB/bureau sources; check how-to-freeze-your-credit.html first; may overlap) — skipped 2026-12-21: overlaps how-to-freeze-your-credit.html ("Credit Freeze vs. Credit Lock vs. Fraud Alert" section) and what-to-do-after-identity-theft.html (fraud alert step)
+- [x] irs-cp2501-notice — IRS CP2501 Notice: Income Mismatch Inquiry — how-to — money-guides (taxes) (IRS/TAS sources; check cp2000-notice.html first) — published 2026-12-21
+- [x] irs-cp501-notice — IRS CP501 Notice: First Reminder of a Balance Due — explainer — money-guides (taxes) (IRS/TAS sources; check irs-cp14-notice.html, irs-cp504-notice.html first) — published 2026-12-21 (covers CP501 and CP503)
+- [-] irs-cp503-notice — IRS CP503 Notice: Second Reminder of Unpaid Taxes — explainer — money-guides (taxes) (IRS/TAS sources; check irs-cp14-notice.html, irs-cp504-notice.html first) — skipped 2026-12-21: covered by irs-cp501-notice.html, which explains both reminders; the IRS pages are nearly identical
+- [x] treasury-offset-program — Treasury Offset Program: Why Your Tax Refund Was Taken — explainer — money-guides (taxes) (Bureau of the Fiscal Service/IRS sources; check irs-cp12-notice.html, how-to-check-your-tax-refund-status.html first) — published 2026-12-21
 
 ## Added 2026-12-20 (check overlap with existing pages before claiming)
 
