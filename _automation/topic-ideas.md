@@ -568,10 +568,10 @@ described neutrally from its own site: no score or rank, it is not in scores.jso
 - [x] home-equity-sharing-agreement — Home Equity Sharing Agreements: Costs and Risks — explainer — money-guides (housing) (CFPB sources; check heloc-vs-home-equity-loan.html first) — published 2026-12-20
 - [x] manufactured-home-loans — Manufactured Home Loans: Chattel vs. Mortgage — explainer — money-guides (housing) (CFPB/HUD sources) — published 2026-12-20
 - [x] rent-to-own-homes — Rent-to-Own Homes: How Lease-Purchase Deals Work — explainer — money-guides (housing) (CFPB/FTC/state AG sources) — published 2026-12-20
-- [ ] debt-management-plan — Debt Management Plans: How Nonprofit Credit Counseling Works — explainer — money-guides (credit) (CFPB/FTC sources; check debt-settlement-explained.html first)
-- [ ] wage-garnishment-limits — Wage Garnishment Limits Under Federal Law — explainer — money-guides (budgeting) (DOL Title III sources; check bank-account-garnishment.html first)
-- [ ] medical-debt-credit-report — Medical Debt and Your Credit Report — explainer — money-guides (credit) (CFPB/bureau sources)
-- [ ] debt-collector-rights — Your Rights When a Debt Collector Calls (FDCPA and Regulation F) — explainer — money-guides (credit) (CFPB sources; check charge-off-vs-collections.html, time-barred-debt.html first)
+- [x] debt-management-plan — Debt Management Plans: How Nonprofit Credit Counseling Works — explainer — money-guides (credit) (CFPB/FTC sources; check debt-settlement-explained.html first) — published 2026-12-21
+- [x] wage-garnishment-limits — Wage Garnishment Limits Under Federal Law — explainer — money-guides (budgeting) (DOL Title III sources; check bank-account-garnishment.html first) — published 2026-12-21
+- [-] medical-debt-credit-report — Medical Debt and Your Credit Report — explainer — money-guides (credit) (CFPB/bureau sources) — skipped 2026-12-21: duplicate of medical-debt-credit-reports, dropped 2026-12-15 because the legal status was in flux; tracked there
+- [x] debt-collector-rights — Your Rights When a Debt Collector Calls (FDCPA and Regulation F) — explainer — money-guides (credit) (CFPB sources; check charge-off-vs-collections.html, time-barred-debt.html first) — published 2026-12-21
 - [ ] car-repossession — Car Repossession: What Happens and What You Still Owe — explainer — money-guides (credit) (FTC/CFPB/state sources)
 - [ ] gap-insurance-explained — GAP Insurance: What It Covers and When You Need It — explainer — money-guides (insurance) (state insurance department/FTC sources; check car-insurance-coverage-types.html, negative-equity-car-loan.html first)
 - [ ] credit-card-hardship-program — Credit Card Hardship Programs: How to Ask and What to Expect — explainer — money-guides (credit) (CFPB/issuer sources)

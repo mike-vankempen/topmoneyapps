@@ -4632,3 +4632,30 @@ Updated: December 2026
 Summary: Explains rent-to-own homes: lease-option vs. lease-purchase vs. contract for deed, option fees, rent credits, how lenders treat credits, risks and checks before signing.
 Key facts: Experian (March 2026): option fee typically 2%-7% of home value, nonrefundable ($7,000-$24,500 on $350,000); rental period typically 1-3 years; lease-option optional, lease-purchase binding; fee and rent credits forfeited if you can't get a mortgage. NCLC (Aug 2024): option fees usually $3,000-$5,000; studies show early default rates over 50% for land contracts and lease-options; missed rent can forfeit the option. LendingTree example: $6,000 fee plus $200/month for 36 months = $13,200 toward a $200,000 home. Fannie Mae B3-4.3-12: rent credit counts toward a down payment only up to actual rent minus market rent, original lease term at least 12 months, with documented payments. CFPB: contract for deed = seller keeps title until payments are complete.
 Key FAQs: How does rent-to-own work for a house?; What is the difference between a lease-option and a lease-purchase?; Do you get your money back if you don't buy a rent-to-own home?; Can you do rent-to-own with bad credit?; Is a contract for deed the same as rent-to-own?
+
+### Debt Management Plans: How They Work and What They Cost
+URL: https://topmoneyapps.com/debt-management-plan.html
+Title: Debt Management Plans: How They Work and What They Cost | TopMoneyApps
+Author: Mike Van Kempen
+Updated: December 2026
+Summary: Explains debt management plans (DMPs) through nonprofit credit counseling agencies: how they work, eligible debts, fees, a cost example, credit effects, alternatives and how to choose a counselor.
+Key facts: CBS News (Jan 2026): setup fee generally $0-$75, monthly fee $25-$50 at most agencies, rates typically negotiated to 8%-10%. NerdWallet (Dec 2026) averages: $37 enrollment, $30 a month. Experian example (2023): $18,000 at 26% vs. 8% in a plan over 4 years: $3,093 interest plus $1,185 fees ($4,278) vs. $11,129 interest alone. FICO: enrolling doesn't directly affect a FICO Score; closing cards can raise utilization. FTC: can take 48 months or more; you may have to stop using or applying for credit. Experian: 76% of MMI clients who started a plan completed it; 59% of GreenPath plans closed in 2022 were paid in full.
+Key FAQs: What is a debt management plan?; How much does a debt management plan cost?; Does a debt management plan hurt your credit?; Can I keep a credit card on a debt management plan?; Is a debt management plan the same as debt settlement?
+
+### Wage Garnishment Limits: How Much Can Be Taken
+URL: https://topmoneyapps.com/wage-garnishment-limits.html
+Title: Wage Garnishment Limits: How Much Can Be Taken | TopMoneyApps
+Author: Mike Van Kempen
+Updated: December 2026
+Summary: Explains federal wage garnishment limits under Title III of the Consumer Credit Protection Act: the 25% cap, weekly floor, pay-period table, exceptions, state protections, job protection and what to do.
+Key facts: Ordinary debts: lesser of 25% of disposable earnings or the amount above 30 x $7.25 = $217.50 a week ($435 biweekly, $471.25 semimonthly, $942.50 monthly); 25% applies from $290 a week. Support orders: 50% or 60%, plus 5 points if more than 12 weeks behind. Defaulted federal student loans and other federal nontax debts: 15% without a court judgment, 30 days' notice (student loan garnishment not restarted as of mid-December 2026, per Forbes). IRS levy 2026: single filer with no dependents keeps $309.62 a week. NCLC (Dec 2026): Texas, South Carolina and Pennsylvania protect all wages from most consumer debts; Florida $750 a week for heads of household; twelve states listed as protecting just the federal minimum. Employers can't fire a worker over garnishment for one debt (15 U.S.C. 1674).
+Key FAQs: What is the most that can be garnished from my paycheck?; How much of my paycheck is protected from garnishment?; Can a creditor garnish my wages without going to court?; Which states don't allow wage garnishment for consumer debt?; Can I be fired for having my wages garnished?
+
+### Your Rights When a Debt Collector Calls
+URL: https://topmoneyapps.com/debt-collector-rights.html
+Title: Your Rights When a Debt Collector Calls | TopMoneyApps
+Author: Mike Van Kempen
+Updated: December 2026
+Summary: Explains consumer rights under the Fair Debt Collection Practices Act and Regulation F: call limits, hours, texts and emails, third-party contact, banned conduct, how to stop contact and how to sue.
+Key facts: Regulation F (12 CFR 1006.14): more than seven calls in seven days about a particular debt, or a call within seven days after a conversation, is presumed a violation; applies per debt and to phone calls only. No contact before 8 a.m. or after 9 p.m. local time, or at work if the employer forbids it (1006.6). Emails and texts must include an opt-out; no public social media posts. A written stop request ends contact except to confirm or give notice of a specific remedy. Third parties may be contacted only for location information, generally once, without mentioning a debt (1006.10). Written disputes within 30 days pause collection until verification. Suit within one year; up to $1,000 plus actual damages and attorney's fees (15 U.S.C. 1692k). Rules generally don't cover the original creditor or business debts.
+Key FAQs: How many times can a debt collector call me?; What time can debt collectors call?; Can a debt collector call me at work?; Can debt collectors text or email me?; How do I make a debt collector stop calling?; Can I sue a debt collector for harassment?
