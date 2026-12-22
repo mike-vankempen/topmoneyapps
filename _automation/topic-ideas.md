@@ -590,7 +590,7 @@ described neutrally from its own site: no score or rank, it is not in scores.jso
 - [x] va-irrrl-explained — VA Streamline Refinance (IRRRL) Explained — explainer — money-guides (housing) (VA sources; check how-to-refinance-a-mortgage.html first) — published 2026-12-22
 - [x] rate-lock-explained — Mortgage Rate Locks: How Long They Last and What Extensions Cost — explainer — money-guides (housing) (CFPB sources; check mortgage-preapproval.html first) — published 2026-12-22
 - [x] piggyback-loan — Piggyback Loans (80-10-10): Avoiding PMI With a Second Mortgage — explainer — money-guides (housing) (check what-is-pmi.html first; may overlap) — published 2026-12-22
-- [ ] closing-disclosure-explained — How to Read Your Closing Disclosure — how-to — money-guides (housing) (CFPB sources; check how-to-read-a-loan-estimate.html and mortgage-closing-costs.html first)
+- [x] closing-disclosure-explained — How to Read Your Closing Disclosure — how-to — money-guides (housing) (CFPB sources; check how-to-read-a-loan-estimate.html and mortgage-closing-costs.html first) — published 2026-12-22
 - [ ] mortgage-underwriting-process — Mortgage Underwriting: What Happens After You Apply — explainer — money-guides (housing) (CFPB/Fannie Mae sources; check mortgage-preapproval.html first)
 - [ ] home-appraisal-explained — Home Appraisals: How They Work and How to Dispute One — explainer — money-guides (housing) (CFPB/FHFA sources)
 - [ ] appraisal-gap — Appraisal Gap: What Happens When a Home Appraises Low — explainer — money-guides (housing) (check home-appraisal-explained once published; may overlap)
@@ -607,10 +607,10 @@ described neutrally from its own site: no score or rank, it is not in scores.jso
 ## Added 2026-12-21 (check overlap with existing pages before claiming)
 
 - [x] tax-brackets-2027 — 2027 Federal Income Tax Brackets and Rates — explainer — money-guides (taxes) (IRS revenue procedure; check tax-brackets-2026.html first) — published 2026-12-22
-- [ ] standard-deduction-2027 — 2027 Standard Deduction by Filing Status — explainer — money-guides (taxes) (IRS; check standard-deduction-2026.html first)
+- [x] standard-deduction-2027 — 2027 Standard Deduction by Filing Status — explainer — money-guides (taxes) (IRS; check standard-deduction-2026.html first) — published 2026-12-22
 - [x] 401k-contribution-limits-2027 — 401(k) and IRA Contribution Limits for 2027 — explainer — investing-guides (retirement) (IRS; check 2026-contribution-limits.html first) — published 2026-12-22
-- [ ] social-security-wage-base-2027 — Social Security Taxable Maximum for 2027 — explainer — money-guides (taxes) (SSA; check social-security-cola-2027.html first)
-- [ ] gift-tax-limit-2027 — 2027 Gift Tax Annual Exclusion and Lifetime Exemption — explainer — money-guides (taxes) (IRS; check gift-tax-limit-2026.html first)
+- [-] social-security-wage-base-2027 — Social Security Taxable Maximum for 2027 — explainer — money-guides (taxes) (SSA; check social-security-cola-2027.html first) — skipped 2026-12-22: overlaps social-security-cola-2027.html (FAQ "What is the Social Security wage base for 2027?" and "Other Social Security Figures That Change in 2027" section)
+- [x] gift-tax-limit-2027 — 2027 Gift Tax Annual Exclusion and Lifetime Exemption — explainer — money-guides (taxes) (IRS; check gift-tax-limit-2026.html first) — published 2026-12-22
 - [ ] homestead-exemption — Homestead Exemptions: How They Lower Property Taxes — explainer — money-guides (housing) (state revenue department sources)
 - [ ] lender-credits-explained — Lender Credits: Trading a Higher Rate for Lower Closing Costs — explainer — money-guides (housing) (CFPB sources; check mortgage-points-explained.html first)
 - [ ] mortgage-prepayment-penalty — Mortgage Prepayment Penalties: When Lenders Can Charge Them — explainer — money-guides (housing) (Regulation Z/CFPB sources)
