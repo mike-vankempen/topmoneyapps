@@ -4713,3 +4713,30 @@ Updated: December 2026
 Summary: Explains the Treasury Offset Program: which debts can take a federal tax refund, limits for Social Security and other payments, required notices, how to find the agency and dispute the debt, and injured spouse claims.
 Key facts: Run by the Bureau of the Fiscal Service; recovered more than $3.8 billion in fiscal year 2024. Up to 100% of a tax refund for federal nontax debts, child support, state income tax and unemployment debts. Social Security: lesser of 15% or the amount over $750 a month for federal nontax debts; SSI excluded. OPM retirement 25%; federal salary 15% (50-65% child support). Order (26 U.S.C. 6402): federal tax, child support, federal agency debts, state income tax and unemployment debts. Federal debts: $25 minimum, referred after 120 days overdue, 60-day advance letter. TOP line 800-304-3107 (TTY 800-877-8339). CRS (June 9, 2026): student loan offsets paused since January 2026 announcement. Form 8379 for a joint refund taken for a spouse's debt: up to 8 weeks if filed alone.
 Key FAQs: Why was my tax refund taken by the Treasury Offset Program?; How do I find out if my refund will be offset?; Can I get my money back after a Treasury offset?; How much of my Social Security can the Treasury Offset Program take?; Can the IRS stop a Treasury offset?
+
+### VA Funding Fee 2026: Current Rates and Who Is Exempt
+URL: https://topmoneyapps.com/va-funding-fee-2026.html
+Title: VA Funding Fee 2026: Current Rates and Who Is Exempt | TopMoneyApps
+Author: Mike Van Kempen
+Updated: December 2026
+Summary: Explains the VA home loan funding fee: 2026 rates by loan type, down payment and first vs. later use, who is exempt, refunds, financing the fee and seller concessions.
+Key facts: VA rate charts (effective April 7, 2023; VA page updated December 7, 2026): purchase/construction loans 2.15% first use and 3.3% after first use with less than 5% down, 1.5% with 5% or more, 1.25% with 10% or more; cash-out refinance 2.15%/3.3%; IRRRL 0.5%; assumption 0.5%; manufactured home not permanently affixed 1%; vendee 2.25%; NADL 1.25% purchase, 0.5% refinance. 38 U.S.C. 3729 keeps these rates for loans closed before June 9, 2034. VA example: $190,000 loan with 5% down, fee $2,850. TopMoneyApps example on $300,000: $6,450 first use, $9,900 later use, $4,275 with 5% down, $3,375 with 10% down. Exempt: VA disability compensation recipients (or eligible but receiving retirement/active-duty pay), DIC surviving spouses, pre-discharge ratings issued before closing, active-duty Purple Heart recipients. Refund possible if compensation is later awarded effective before closing. Fee can be financed (only financeable cost on a purchase); seller concessions capped at 4% of reasonable value.
+Key FAQs: How much is the VA funding fee in 2026?; Who is exempt from the VA funding fee?; Can you roll the VA funding fee into the loan?; Can you get a VA funding fee refund?; Can the seller pay the VA funding fee?
+
+### USDA Home Loans: Eligibility, Fees and Income Limits
+URL: https://topmoneyapps.com/usda-loan-explained.html
+Title: USDA Home Loans: Eligibility, Fees and Income Limits | TopMoneyApps
+Author: Mike Van Kempen
+Updated: December 2026
+Summary: Explains USDA Rural Development home loans: guaranteed vs. Section 502 direct loans, income limits, eligibility, debt ratios, guarantee fees, loan terms and funding gaps.
+Key facts: FY 2027 (Oct 1, 2026-Sept 30, 2027) guaranteed loan fees: 1.00% upfront and 0.35% annual, purchase and refinance (USDA RD bulletin, Sept 16, 2026); regulation caps 3.5% upfront and 0.5% annual (7 CFR 3555.107). Income must not exceed the moderate income limit (greatest of 115% of U.S. median family income, the average of statewide and state non-metro median, or 115/80ths of the area low-income limit); 2026 limits updated July 13, 2026 (PN 657). Ratios 29% PITI and 41% total debt; credit score of 680+ is a compensating factor (7 CFR 3555.151). Loan up to appraised value plus upfront fee (no down payment); fixed rate, max 30 years, no ARMs/balloons/prepayment penalties; seller concessions up to 6% (amended Nov 9, 2026). Example: $200,000 loan = $2,000 upfront, $700 first-year annual fee. Section 502 direct loan: 5.875% effective Dec 1, 2026, as low as 1% with payment assistance, 33-year term (38 for some very-low-income borrowers).
+Key FAQs: What is the income limit for a USDA loan?; Do USDA loans require a down payment?; How much is the USDA guarantee fee?; What is the difference between USDA guaranteed and direct loans?
+
+### Bridge Loans: How They Work When Buying Before Selling
+URL: https://topmoneyapps.com/bridge-loan.html
+Title: Bridge Loans: How They Work When Buying Before Selling | TopMoneyApps
+Author: Mike Van Kempen
+Updated: December 2026
+Summary: Explains bridge (swing) loans for buying a home before selling yours: how they work, typical terms, a borrowing example, costs, how Fannie Mae counts the debt, pros and cons, and alternatives.
+Key facts: Typical term 6-12 months (Experian, NerdWallet); Chase says six months to three years, often ending in a balloon payment. Lenders typically cap current mortgage plus bridge loan at 80% of the home's value and often want a 700+ credit score; some allow DTI up to 50% (Experian). Higher rates than conventional mortgages plus appraisal and closing costs that can cost thousands (NerdWallet). Example: $400,000 home with $200,000 owed allows about $120,000. Fannie Mae B3-6-05: bridge loan counted in DTI unless a signed sales contract and cleared financing contingencies are documented; B3-4.3-14: not cross-collateralized against the new home, lender must document ability to carry all payments, no term limit. Reg Z 12 CFR 1026.43(a)(3)(ii): bridge loans of 12 months or less exempt from ability-to-repay rules. Alternatives: HELOC (can't usually open on a listed home), home equity loan, cash-out refinance, 80-10-10 piggyback, personal loan, sale contingency or rent-back.
+Key FAQs: How long does a bridge loan last?; How much can you borrow with a bridge loan?; Is a bridge loan better than a HELOC?; What happens if your house doesn't sell before the bridge loan is due?
