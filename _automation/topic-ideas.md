@@ -587,9 +587,9 @@ described neutrally from its own site: no score or rank, it is not in scores.jso
 - [x] va-funding-fee-2026 — VA Funding Fee: Current Rates and Who Is Exempt — explainer — money-guides (housing) (VA sources; check fha-vs-conventional-loan.html first)
 - [x] usda-loan-explained — USDA Home Loans: Eligibility, Fees and Income Limits — explainer — money-guides (housing) (USDA Rural Development sources)
 - [x] va-loan-explained — VA Home Loans: Entitlement, Eligibility and Costs — explainer — money-guides (housing) (VA sources; check assumable-mortgage.html first) — published 2026-12-22
-- [ ] va-irrrl-explained — VA Streamline Refinance (IRRRL) Explained — explainer — money-guides (housing) (VA sources; check how-to-refinance-a-mortgage.html first)
-- [ ] rate-lock-explained — Mortgage Rate Locks: How Long They Last and What Extensions Cost — explainer — money-guides (housing) (CFPB sources; check mortgage-preapproval.html first)
-- [ ] piggyback-loan — Piggyback Loans (80-10-10): Avoiding PMI With a Second Mortgage — explainer — money-guides (housing) (check what-is-pmi.html first; may overlap)
+- [x] va-irrrl-explained — VA Streamline Refinance (IRRRL) Explained — explainer — money-guides (housing) (VA sources; check how-to-refinance-a-mortgage.html first) — published 2026-12-22
+- [x] rate-lock-explained — Mortgage Rate Locks: How Long They Last and What Extensions Cost — explainer — money-guides (housing) (CFPB sources; check mortgage-preapproval.html first) — published 2026-12-22
+- [x] piggyback-loan — Piggyback Loans (80-10-10): Avoiding PMI With a Second Mortgage — explainer — money-guides (housing) (check what-is-pmi.html first; may overlap) — published 2026-12-22
 - [ ] closing-disclosure-explained — How to Read Your Closing Disclosure — how-to — money-guides (housing) (CFPB sources; check how-to-read-a-loan-estimate.html and mortgage-closing-costs.html first)
 - [ ] mortgage-underwriting-process — Mortgage Underwriting: What Happens After You Apply — explainer — money-guides (housing) (CFPB/Fannie Mae sources; check mortgage-preapproval.html first)
 - [ ] home-appraisal-explained — Home Appraisals: How They Work and How to Dispute One — explainer — money-guides (housing) (CFPB/FHFA sources)
