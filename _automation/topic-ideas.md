@@ -591,10 +591,10 @@ described neutrally from its own site: no score or rank, it is not in scores.jso
 - [x] rate-lock-explained — Mortgage Rate Locks: How Long They Last and What Extensions Cost — explainer — money-guides (housing) (CFPB sources; check mortgage-preapproval.html first) — published 2026-12-22
 - [x] piggyback-loan — Piggyback Loans (80-10-10): Avoiding PMI With a Second Mortgage — explainer — money-guides (housing) (check what-is-pmi.html first; may overlap) — published 2026-12-22
 - [x] closing-disclosure-explained — How to Read Your Closing Disclosure — how-to — money-guides (housing) (CFPB sources; check how-to-read-a-loan-estimate.html and mortgage-closing-costs.html first) — published 2026-12-22
-- [ ] mortgage-underwriting-process — Mortgage Underwriting: What Happens After You Apply — explainer — money-guides (housing) (CFPB/Fannie Mae sources; check mortgage-preapproval.html first)
-- [ ] home-appraisal-explained — Home Appraisals: How They Work and How to Dispute One — explainer — money-guides (housing) (CFPB/FHFA sources)
+- [x] mortgage-underwriting-process — Mortgage Underwriting: What Happens After You Apply — explainer — money-guides (housing) (CFPB/Fannie Mae sources; check mortgage-preapproval.html first) — published 2026-12-22
+- [x] home-appraisal-explained — Home Appraisals: How They Work and How to Dispute One — explainer — money-guides (housing) (CFPB/FHFA sources) — published 2026-12-22 (has a short low-appraisal section; check it before claiming appraisal-gap)
 - [ ] appraisal-gap — Appraisal Gap: What Happens When a Home Appraises Low — explainer — money-guides (housing) (check home-appraisal-explained once published; may overlap)
-- [ ] earnest-money — Earnest Money Deposits: How Much and When You Get It Back — explainer — money-guides (housing) (CFPB/state real estate commission sources)
+- [x] earnest-money — Earnest Money Deposits: How Much and When You Get It Back — explainer — money-guides (housing) (CFPB/state real estate commission sources) — published 2026-12-22
 - [ ] seller-concessions — Seller Concessions: Limits by Loan Type — explainer — money-guides (housing) (Fannie Mae/FHA/VA sources; check mortgage-closing-costs.html first)
 - [ ] gift-letter-for-mortgage — Mortgage Gift Letters: Rules for Using Gift Money for a Down Payment — explainer — money-guides (housing) (Fannie Mae/FHA sources; check how-to-save-for-a-house.html first)
 - [ ] home-inspection-explained — Home Inspections: What They Cover and What They Miss — explainer — money-guides (housing) (CFPB/HUD sources)
