@@ -611,11 +611,11 @@ described neutrally from its own site: no score or rank, it is not in scores.jso
 - [x] 401k-contribution-limits-2027 — 401(k) and IRA Contribution Limits for 2027 — explainer — investing-guides (retirement) (IRS; check 2026-contribution-limits.html first) — published 2026-12-22
 - [-] social-security-wage-base-2027 — Social Security Taxable Maximum for 2027 — explainer — money-guides (taxes) (SSA; check social-security-cola-2027.html first) — skipped 2026-12-22: overlaps social-security-cola-2027.html (FAQ "What is the Social Security wage base for 2027?" and "Other Social Security Figures That Change in 2027" section)
 - [x] gift-tax-limit-2027 — 2027 Gift Tax Annual Exclusion and Lifetime Exemption — explainer — money-guides (taxes) (IRS; check gift-tax-limit-2026.html first) — published 2026-12-22
-- [ ] homestead-exemption — Homestead Exemptions: How They Lower Property Taxes — explainer — money-guides (housing) (state revenue department sources)
-- [ ] lender-credits-explained — Lender Credits: Trading a Higher Rate for Lower Closing Costs — explainer — money-guides (housing) (CFPB sources; check mortgage-points-explained.html first)
+- [x] homestead-exemption — Homestead Exemptions: How They Lower Property Taxes — explainer — money-guides (housing) (state revenue department sources) — published 2026-12-23
+- [-] lender-credits-explained — Lender Credits: Trading a Higher Rate for Lower Closing Costs — explainer — money-guides (housing) (CFPB sources; check mortgage-points-explained.html first) — skipped 2026-12-23: main query overlaps mortgage-points-explained.html (FAQ "What is the difference between points and lender credits?", lender credits described as the mirror image of points, 13 mentions incl. Loan Estimate Section J)
 - [x] mortgage-prepayment-penalty — Mortgage Prepayment Penalties: When Lenders Can Charge Them — explainer — money-guides (housing) (Regulation Z/CFPB sources) — published 2026-12-23
-- [ ] second-home-vs-investment-property — Second Home vs. Investment Property Mortgages — explainer — money-guides (housing) (Fannie Mae sources)
-- [ ] remove-name-from-mortgage — How to Remove a Name From a Mortgage — how-to — money-guides (housing) (CFPB/lender sources; check assumable-mortgage.html first)
+- [x] second-home-vs-investment-property — Second Home vs. Investment Property Mortgages — explainer — money-guides (housing) (Fannie Mae sources) — published 2026-12-23
+- [x] remove-name-from-mortgage — How to Remove a Name From a Mortgage — how-to — money-guides (housing) (CFPB/lender sources; check assumable-mortgage.html first) — published 2026-12-23
 - [ ] quitclaim-deed-explained — Quitclaim Deeds: What They Do and Don't Do — explainer — money-guides (housing) (state/county recorder sources)
 - [ ] transfer-on-death-deed — Transfer-on-Death Deeds: Passing a Home Without Probate — explainer — money-guides (planning) (state statute sources; check trust-and-will-review.html first)
 - [ ] security-deposit-rules — Security Deposit Rules: Limits and Return Deadlines — explainer — money-guides (housing) (state attorney general sources)
