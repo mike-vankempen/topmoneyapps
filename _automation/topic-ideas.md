@@ -602,7 +602,7 @@ described neutrally from its own site: no score or rank, it is not in scores.jso
 - [x] mortgage-servicer-transfer — When Your Mortgage Servicer Changes: Your Rights Under RESPA — explainer — money-guides (housing) (CFPB/Regulation X sources) — published 2026-12-23
 - [x] property-tax-appeal — How to Appeal Your Property Tax Assessment — how-to — money-guides (housing) (state/county assessor sources) — published 2026-12-23
 - [x] homeowners-insurance-claim-denied — What to Do When a Homeowners Insurance Claim Is Denied — how-to — money-guides (insurance) (state insurance department/NAIC sources) — published 2026-12-23
-- [ ] construction-loan-explained — Construction Loans: How Building a Home Is Financed — explainer — money-guides (housing) (Fannie Mae/FHA/VA/lender sources)
+- [x] construction-loan-explained — Construction Loans: How Building a Home Is Financed — explainer — money-guides (housing) (Fannie Mae/FHA/VA/lender sources) — published 2026-12-23
 
 ## Added 2026-12-21 (check overlap with existing pages before claiming)
 
@@ -613,7 +613,7 @@ described neutrally from its own site: no score or rank, it is not in scores.jso
 - [x] gift-tax-limit-2027 — 2027 Gift Tax Annual Exclusion and Lifetime Exemption — explainer — money-guides (taxes) (IRS; check gift-tax-limit-2026.html first) — published 2026-12-22
 - [ ] homestead-exemption — Homestead Exemptions: How They Lower Property Taxes — explainer — money-guides (housing) (state revenue department sources)
 - [ ] lender-credits-explained — Lender Credits: Trading a Higher Rate for Lower Closing Costs — explainer — money-guides (housing) (CFPB sources; check mortgage-points-explained.html first)
-- [ ] mortgage-prepayment-penalty — Mortgage Prepayment Penalties: When Lenders Can Charge Them — explainer — money-guides (housing) (Regulation Z/CFPB sources)
+- [x] mortgage-prepayment-penalty — Mortgage Prepayment Penalties: When Lenders Can Charge Them — explainer — money-guides (housing) (Regulation Z/CFPB sources) — published 2026-12-23
 - [ ] second-home-vs-investment-property — Second Home vs. Investment Property Mortgages — explainer — money-guides (housing) (Fannie Mae sources)
 - [ ] remove-name-from-mortgage — How to Remove a Name From a Mortgage — how-to — money-guides (housing) (CFPB/lender sources; check assumable-mortgage.html first)
 - [ ] quitclaim-deed-explained — Quitclaim Deeds: What They Do and Don't Do — explainer — money-guides (housing) (state/county recorder sources)
@@ -632,7 +632,7 @@ described neutrally from its own site: no score or rank, it is not in scores.jso
 - [ ] irs-cp22a-notice — IRS CP22A Notice: Changes to Your Return After You Asked — explainer — money-guides (taxes) (IRS sources; check how-to-amend-a-tax-return.html first)
 - [ ] irs-letter-1058 — IRS Letter 1058 / LT11: Final Notice of Intent to Levy — explainer — money-guides (taxes) (IRS sources; check irs-cp504-notice.html first)
 - [ ] home-cost-basis-improvements — Home Improvements and Your Cost Basis: What Counts — explainer — money-guides (taxes) (IRS Pub 523/551; check home-sale-capital-gains-exclusion.html first)
-- [ ] married-filing-jointly-vs-separately — Married Filing Jointly vs. Separately — explainer — money-guides (taxes) (IRS Pub 501; check head-of-household-filing-status.html first)
+- [x] married-filing-jointly-vs-separately — Married Filing Jointly vs. Separately — explainer — money-guides (taxes) (IRS Pub 501; check head-of-household-filing-status.html first) — published 2026-12-23
 - [ ] check-washing-scam — Check Washing and Mail Theft: How to Protect Yourself — explainer — money-guides (budgeting) (USPIS/FinCEN sources; check fake-check-scams.html first)
 - [ ] sim-swap-scam — SIM Swap Fraud: How It Works and How to Prevent It — explainer — money-guides (credit) (FTC/FCC sources; check what-to-do-after-identity-theft.html first)
 - [ ] pension-linked-emergency-savings-account — PLESAs: Emergency Savings Inside Your 401(k) Plan — explainer — investing-guides (retirement) (DOL/IRS sources)
@@ -641,7 +641,7 @@ described neutrally from its own site: no score or rank, it is not in scores.jso
 - [ ] credit-card-surcharges — Credit Card Surcharges: When Merchants Can Charge Extra — explainer — money-guides (credit) (state AG/card network sources)
 - [ ] form-8332-explained — Form 8332: Releasing a Child's Claim to the Noncustodial Parent — explainer — money-guides (taxes) (IRS sources; check who-can-you-claim-as-a-dependent.html first)
 - [ ] schedule-c-explained — Schedule C: How to Report Self-Employment Income — explainer — money-guides (taxes) (IRS sources; check self-employment-tax-2026.html and form-1099-nec-explained.html first)
-- [ ] form-2210-underpayment-penalty — IRS Underpayment Penalty and Form 2210 — explainer — money-guides (taxes) (IRS sources; check estimated-tax-payments.html first)
+- [-] form-2210-underpayment-penalty — IRS Underpayment Penalty and Form 2210 — explainer — money-guides (taxes) (IRS sources; check estimated-tax-payments.html first) — skipped 2026-12-23: overlaps estimated-tax-payments.html (title "Estimated Tax Payments: Safe Harbor Rules and Penalties"); the similar estimated-tax-penalty idea was skipped for the same reason on 2026-12-09
 - [ ] refinance-points-deduction — Deducting Mortgage Points on a Refinance — explainer — money-guides (taxes) (IRS Pub 936; check mortgage-points-explained.html and form-1098-mortgage-interest.html first)
 - [ ] mortgage-payoff-statement — How to Get a Mortgage Payoff Statement — how-to — money-guides (housing) (Regulation Z 1026.36(c)(3); check mortgage-servicer-transfer.html first)
 - [ ] form-8822-change-of-address — How to Change Your Address With the IRS (Form 8822) — how-to — money-guides (taxes) (IRS sources)
