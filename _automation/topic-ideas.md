@@ -616,9 +616,9 @@ described neutrally from its own site: no score or rank, it is not in scores.jso
 - [x] mortgage-prepayment-penalty — Mortgage Prepayment Penalties: When Lenders Can Charge Them — explainer — money-guides (housing) (Regulation Z/CFPB sources) — published 2026-12-23
 - [x] second-home-vs-investment-property — Second Home vs. Investment Property Mortgages — explainer — money-guides (housing) (Fannie Mae sources) — published 2026-12-23
 - [x] remove-name-from-mortgage — How to Remove a Name From a Mortgage — how-to — money-guides (housing) (CFPB/lender sources; check assumable-mortgage.html first) — published 2026-12-23
-- [ ] quitclaim-deed-explained — Quitclaim Deeds: What They Do and Don't Do — explainer — money-guides (housing) (state/county recorder sources)
-- [ ] transfer-on-death-deed — Transfer-on-Death Deeds: Passing a Home Without Probate — explainer — money-guides (planning) (state statute sources; check trust-and-will-review.html first)
-- [ ] security-deposit-rules — Security Deposit Rules: Limits and Return Deadlines — explainer — money-guides (housing) (state attorney general sources)
+- [x] quitclaim-deed-explained — Quitclaim Deeds: What They Do and Don't Do — explainer — money-guides (housing) (state/county recorder sources)
+- [x] transfer-on-death-deed — Transfer-on-Death Deeds: Passing a Home Without Probate — explainer — money-guides (planning) (state statute sources; check trust-and-will-review.html first)
+- [x] security-deposit-rules — Security Deposit Rules: Limits and Return Deadlines — explainer — money-guides (housing) (state attorney general sources)
 - [ ] breaking-a-lease — Breaking a Lease: Costs and Legal Exits — explainer — money-guides (housing) (state AG and SCRA sources)
 - [ ] temporary-rate-buydown — Temporary Rate Buydowns (2-1 Buydown) Explained — explainer — money-guides (housing) (Fannie Mae/CFPB sources; check mortgage-points-explained.html first)
 - [ ] condo-mortgage-requirements — Condo Mortgages: Project Approval and Extra Requirements — explainer — money-guides (housing) (Fannie Mae/FHA/VA sources)
