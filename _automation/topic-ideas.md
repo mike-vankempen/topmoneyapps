@@ -599,9 +599,9 @@ described neutrally from its own site: no score or rank, it is not in scores.jso
 - [x] gift-letter-for-mortgage — Mortgage Gift Letters: Rules for Using Gift Money for a Down Payment — explainer — money-guides (housing) (Fannie Mae/FHA sources; check how-to-save-for-a-house.html first) — published 2026-12-22
 - [x] home-inspection-explained — Home Inspections: What They Cover and What They Miss — explainer — money-guides (housing) (CFPB/HUD sources) — published 2026-12-22
 - [x] hoa-fees-explained — HOA Fees: What They Cover and What Happens If You Don't Pay — explainer — money-guides (housing) (CFPB/state sources) — published 2026-12-22
-- [ ] mortgage-servicer-transfer — When Your Mortgage Servicer Changes: Your Rights Under RESPA — explainer — money-guides (housing) (CFPB/Regulation X sources)
-- [ ] property-tax-appeal — How to Appeal Your Property Tax Assessment — how-to — money-guides (housing) (state/county assessor sources)
-- [ ] homeowners-insurance-claim-denied — What to Do When a Homeowners Insurance Claim Is Denied — how-to — money-guides (insurance) (state insurance department/NAIC sources)
+- [x] mortgage-servicer-transfer — When Your Mortgage Servicer Changes: Your Rights Under RESPA — explainer — money-guides (housing) (CFPB/Regulation X sources) — published 2026-12-23
+- [x] property-tax-appeal — How to Appeal Your Property Tax Assessment — how-to — money-guides (housing) (state/county assessor sources) — published 2026-12-23
+- [x] homeowners-insurance-claim-denied — What to Do When a Homeowners Insurance Claim Is Denied — how-to — money-guides (insurance) (state insurance department/NAIC sources) — published 2026-12-23
 - [ ] construction-loan-explained — Construction Loans: How Building a Home Is Financed — explainer — money-guides (housing) (Fannie Mae/FHA/VA/lender sources)
 
 ## Added 2026-12-21 (check overlap with existing pages before claiming)
@@ -626,3 +626,26 @@ described neutrally from its own site: no score or rank, it is not in scores.jso
 - [ ] mortgage-amortization-explained — How Mortgage Amortization Works (With a Schedule Example) — explainer — money-guides (housing) (check 15-vs-30-year-mortgage.html first)
 - [ ] property-tax-relief-for-seniors — Property Tax Relief for Seniors: Freezes, Exemptions and Deferrals — explainer — money-guides (housing) (state sources; check property-tax-appeal once published)
 - [ ] va-loan-entitlement — VA Loan Entitlement: How Much You Can Borrow With No Down Payment — explainer — money-guides (housing) (VA sources; check va-loan-explained once published and va-funding-fee-2026.html)
+
+## Added 2026-12-23 (check overlap with existing pages before claiming)
+
+- [ ] irs-cp22a-notice — IRS CP22A Notice: Changes to Your Return After You Asked — explainer — money-guides (taxes) (IRS sources; check how-to-amend-a-tax-return.html first)
+- [ ] irs-letter-1058 — IRS Letter 1058 / LT11: Final Notice of Intent to Levy — explainer — money-guides (taxes) (IRS sources; check irs-cp504-notice.html first)
+- [ ] home-cost-basis-improvements — Home Improvements and Your Cost Basis: What Counts — explainer — money-guides (taxes) (IRS Pub 523/551; check home-sale-capital-gains-exclusion.html first)
+- [ ] married-filing-jointly-vs-separately — Married Filing Jointly vs. Separately — explainer — money-guides (taxes) (IRS Pub 501; check head-of-household-filing-status.html first)
+- [ ] check-washing-scam — Check Washing and Mail Theft: How to Protect Yourself — explainer — money-guides (budgeting) (USPIS/FinCEN sources; check fake-check-scams.html first)
+- [ ] sim-swap-scam — SIM Swap Fraud: How It Works and How to Prevent It — explainer — money-guides (credit) (FTC/FCC sources; check what-to-do-after-identity-theft.html first)
+- [ ] pension-linked-emergency-savings-account — PLESAs: Emergency Savings Inside Your 401(k) Plan — explainer — investing-guides (retirement) (DOL/IRS sources)
+- [ ] savers-match-2027 — The Saver's Match: How the Federal 50% Match Works — explainer — investing-guides (retirement) (IRS/Treasury sources; check savers-credit.html and 401k-contribution-limits-2027.html first; may overlap)
+- [ ] qlac-explained — QLACs: Qualifying Longevity Annuity Contracts and RMDs — explainer — investing-guides (retirement) (IRS sources; check what-is-an-annuity.html first)
+- [ ] credit-card-surcharges — Credit Card Surcharges: When Merchants Can Charge Extra — explainer — money-guides (credit) (state AG/card network sources)
+- [ ] form-8332-explained — Form 8332: Releasing a Child's Claim to the Noncustodial Parent — explainer — money-guides (taxes) (IRS sources; check who-can-you-claim-as-a-dependent.html first)
+- [ ] schedule-c-explained — Schedule C: How to Report Self-Employment Income — explainer — money-guides (taxes) (IRS sources; check self-employment-tax-2026.html and form-1099-nec-explained.html first)
+- [ ] form-2210-underpayment-penalty — IRS Underpayment Penalty and Form 2210 — explainer — money-guides (taxes) (IRS sources; check estimated-tax-payments.html first)
+- [ ] refinance-points-deduction — Deducting Mortgage Points on a Refinance — explainer — money-guides (taxes) (IRS Pub 936; check mortgage-points-explained.html and form-1098-mortgage-interest.html first)
+- [ ] mortgage-payoff-statement — How to Get a Mortgage Payoff Statement — how-to — money-guides (housing) (Regulation Z 1026.36(c)(3); check mortgage-servicer-transfer.html first)
+- [ ] form-8822-change-of-address — How to Change Your Address With the IRS (Form 8822) — how-to — money-guides (taxes) (IRS sources)
+- [ ] social-security-overpayment — Social Security Overpayments: Repayment and Waivers — explainer — money-guides (planning) (SSA sources; check ssi-vs-ssdi.html first)
+- [ ] find-old-401k — How to Find an Old 401(k) — how-to — investing-guides (retirement) (DOL Retirement Savings Lost and Found; check how-to-find-unclaimed-money.html first)
+- [ ] tax-refund-advance-loans — Tax Refund Advance Loans: Costs and Risks — explainer — money-guides (taxes) (CFPB/state sources)
+- [ ] paying-taxes-with-credit-card — Paying Taxes With a Credit Card: IRS Processor Fees — explainer — money-guides (taxes) (IRS sources)
