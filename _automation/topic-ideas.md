@@ -593,12 +593,12 @@ described neutrally from its own site: no score or rank, it is not in scores.jso
 - [x] closing-disclosure-explained — How to Read Your Closing Disclosure — how-to — money-guides (housing) (CFPB sources; check how-to-read-a-loan-estimate.html and mortgage-closing-costs.html first) — published 2026-12-22
 - [x] mortgage-underwriting-process — Mortgage Underwriting: What Happens After You Apply — explainer — money-guides (housing) (CFPB/Fannie Mae sources; check mortgage-preapproval.html first) — published 2026-12-22
 - [x] home-appraisal-explained — Home Appraisals: How They Work and How to Dispute One — explainer — money-guides (housing) (CFPB/FHFA sources) — published 2026-12-22 (has a short low-appraisal section; check it before claiming appraisal-gap)
-- [ ] appraisal-gap — Appraisal Gap: What Happens When a Home Appraises Low — explainer — money-guides (housing) (check home-appraisal-explained once published; may overlap)
+- [-] appraisal-gap — Appraisal Gap: What Happens When a Home Appraises Low — explainer — money-guides (housing) (check home-appraisal-explained once published; may overlap) — skipped 2026-12-22: overlaps home-appraisal-explained.html ("What to Do if the Appraisal Comes In Low" and reconsideration-of-value sections)
 - [x] earnest-money — Earnest Money Deposits: How Much and When You Get It Back — explainer — money-guides (housing) (CFPB/state real estate commission sources) — published 2026-12-22
-- [ ] seller-concessions — Seller Concessions: Limits by Loan Type — explainer — money-guides (housing) (Fannie Mae/FHA/VA sources; check mortgage-closing-costs.html first)
-- [ ] gift-letter-for-mortgage — Mortgage Gift Letters: Rules for Using Gift Money for a Down Payment — explainer — money-guides (housing) (Fannie Mae/FHA sources; check how-to-save-for-a-house.html first)
-- [ ] home-inspection-explained — Home Inspections: What They Cover and What They Miss — explainer — money-guides (housing) (CFPB/HUD sources)
-- [ ] hoa-fees-explained — HOA Fees: What They Cover and What Happens If You Don't Pay — explainer — money-guides (housing) (CFPB/state sources)
+- [-] seller-concessions — Seller Concessions: Limits by Loan Type — explainer — money-guides (housing) (Fannie Mae/FHA/VA sources; check mortgage-closing-costs.html first) — skipped 2026-12-22: overlaps mortgage-closing-costs.html ("Seller Concession Limits" section with Fannie Mae/FHA/VA/USDA caps)
+- [x] gift-letter-for-mortgage — Mortgage Gift Letters: Rules for Using Gift Money for a Down Payment — explainer — money-guides (housing) (Fannie Mae/FHA sources; check how-to-save-for-a-house.html first) — published 2026-12-22
+- [x] home-inspection-explained — Home Inspections: What They Cover and What They Miss — explainer — money-guides (housing) (CFPB/HUD sources) — published 2026-12-22
+- [x] hoa-fees-explained — HOA Fees: What They Cover and What Happens If You Don't Pay — explainer — money-guides (housing) (CFPB/state sources) — published 2026-12-22
 - [ ] mortgage-servicer-transfer — When Your Mortgage Servicer Changes: Your Rights Under RESPA — explainer — money-guides (housing) (CFPB/Regulation X sources)
 - [ ] property-tax-appeal — How to Appeal Your Property Tax Assessment — how-to — money-guides (housing) (state/county assessor sources)
 - [ ] homeowners-insurance-claim-denied — What to Do When a Homeowners Insurance Claim Is Denied — how-to — money-guides (insurance) (state insurance department/NAIC sources)
