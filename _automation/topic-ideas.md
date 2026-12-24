@@ -630,11 +630,11 @@ described neutrally from its own site: no score or rank, it is not in scores.jso
 ## Added 2026-12-23 (check overlap with existing pages before claiming)
 
 - [x] irs-cp22a-notice — IRS CP22A Notice: Changes to Your Return After You Asked — explainer — money-guides (taxes) (IRS sources; check how-to-amend-a-tax-return.html first) — published 2026-12-24
-- [ ] irs-letter-1058 — IRS Letter 1058 / LT11: Final Notice of Intent to Levy — explainer — money-guides (taxes) (IRS sources; check irs-cp504-notice.html first)
-- [ ] home-cost-basis-improvements — Home Improvements and Your Cost Basis: What Counts — explainer — money-guides (taxes) (IRS Pub 523/551; check home-sale-capital-gains-exclusion.html first)
+- [-] irs-letter-1058 — IRS Letter 1058 / LT11: Final Notice of Intent to Levy — explainer — money-guides (taxes) (IRS sources; check irs-cp504-notice.html first) — skipped 2026-12-24: main query overlaps irs-cp90-notice.html ("Intent to Levy and Your Hearing Rights": same final notice, CDP hearing and 30-day deadline) and irs-cp504-notice.html (LT11/Letter 1058 section)
+- [x] home-cost-basis-improvements — Home Improvements and Your Cost Basis: What Counts — explainer — money-guides (taxes) (IRS Pub 523/551; check home-sale-capital-gains-exclusion.html first) — published 2026-12-24
 - [x] married-filing-jointly-vs-separately — Married Filing Jointly vs. Separately — explainer — money-guides (taxes) (IRS Pub 501; check head-of-household-filing-status.html first) — published 2026-12-23
-- [ ] check-washing-scam — Check Washing and Mail Theft: How to Protect Yourself — explainer — money-guides (budgeting) (USPIS/FinCEN sources; check fake-check-scams.html first)
-- [ ] sim-swap-scam — SIM Swap Fraud: How It Works and How to Prevent It — explainer — money-guides (credit) (FTC/FCC sources; check what-to-do-after-identity-theft.html first)
+- [x] check-washing-scam — Check Washing and Mail Theft: How to Protect Yourself — explainer — money-guides (budgeting) (USPIS/FinCEN sources; check fake-check-scams.html first) — published 2026-12-24
+- [x] sim-swap-scam — SIM Swap Fraud: How It Works and How to Prevent It — explainer — money-guides (credit) (FTC/FCC sources; check what-to-do-after-identity-theft.html first) — published 2026-12-24
 - [ ] pension-linked-emergency-savings-account — PLESAs: Emergency Savings Inside Your 401(k) Plan — explainer — investing-guides (retirement) (DOL/IRS sources)
 - [ ] savers-match-2027 — The Saver's Match: How the Federal 50% Match Works — explainer — investing-guides (retirement) (IRS/Treasury sources; check savers-credit.html and 401k-contribution-limits-2027.html first; may overlap)
 - [ ] qlac-explained — QLACs: Qualifying Longevity Annuity Contracts and RMDs — explainer — investing-guides (retirement) (IRS sources; check what-is-an-annuity.html first)

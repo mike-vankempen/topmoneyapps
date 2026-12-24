@@ -2380,6 +2380,15 @@ Summary: How-to for fixing a filed federal return with Form 1040-X: when to amen
 Key facts: IRS: amend if filing status, income, deductions, credits, dependents or tax liability changes; separate 1040-X per year. Refund claim within 3 years after filing (including extensions) or 2 years after paying, whichever later; early filers counted from April deadline. E-file for current or two prior tax periods; older years and paper-filed originals on paper; direct deposit on e-filed 1040-X for tax years 2021+. Processing generally 8 to 12 weeks, up to 16; Where's My Amended Return shows status about 3 weeks after submission, covers current and 3 prior years. Form 843 for penalty/interest-only refunds; Form 8379 for injured spouse.
 Key FAQs: How long does an amended tax return take to process? Can I e-file an amended tax return? How far back can I amend a tax return to get a refund? Do I need to file an amended return for a small mistake? Do I need to amend my state tax return too?
 
+### SIM Swap Fraud: How It Works and How to Prevent It
+URL: https://topmoneyapps.com/sim-swap-scam.html
+Title: SIM Swap Fraud: How It Works and How to Prevent It | TopMoneyApps
+Author: Mike Van Kempen
+Updated: December 2026
+Summary: How SIM swap and port-out fraud work, FBI complaint data, warning signs, the FCC carrier rules with a December 17, 2026 compliance date, prevention steps and recovery steps.
+Key facts: FBI IC3 (2022 PSA): 320 SIM swap complaints and ~$12 million in adjusted losses Jan 2018-Dec 2020; 1,611 complaints and $68 million+ in 2021; methods are social engineering, insider help and phishing. FCC SIM Swap and Port-Out Fraud Order (Nov 2023; 47 CFR 64.2010(h)): secure authentication not based on readily available biographical, account, payment or call detail info; immediate notice before a SIM change; free account lock; free fraud reporting, remediation and documentation; 3-year records. Rules took effect Nov 17, 2026; compliance by Dec 17, 2026. FINRA warning signs: loss of signal only on your device, unexpected new device/number notices, locked-out accounts. FBI: use biometrics, security tokens or authenticator apps instead of SMS codes.
+Key FAQs: What is a SIM swap?; How do I know if my SIM was swapped?; Can I lock my phone number against SIM swaps?; Is text-message two-factor authentication safe from SIM swaps?; What should I do first if my SIM is swapped?
+
 ### What to Do After Identity Theft, Step by Step
 URL: https://topmoneyapps.com/what-to-do-after-identity-theft.html
 Title: What to Do After Identity Theft, Step by Step | TopMoneyApps
@@ -3174,6 +3183,15 @@ Updated: December 2026
 Summary: Biweekly mortgage payments mean paying half the monthly payment every two weeks: 26 half payments = 13 full payments a year instead of 12, and the extra payment is what saves interest. Covers how true vs. held biweekly plans work, a worked payoff example, CFPB actions against paid biweekly programs, partial-payment and prepayment-penalty rules, and free alternatives.
 Key facts: Example (TopMoneyApps math) $300,000 30-year fixed at 7.21% (Freddie Mac PMMS avg as of Dec 3, 2026): monthly P&I $2,038.40, total interest $433,823; true biweekly $1,019.20 every 2 weeks pays off in about 23.5 years, interest $323,536 (saves ~$110,300); monthly + 1/12 extra ($169.87) pays off in 23 yrs 7 mo (saves ~$109,300). CFPB 2015: Paymap "Equity Accelerator" typically charged $295 enrollment + $2.50 per debit, held funds and paid monthly; ~125,000 consumers paid $33.4M in fees, ordered refunded plus $5M penalty. CFPB 2015 suit: Nationwide Biweekly setup fee up to $995 plus $84-$101/yr in processing fees; $7.93M civil penalty (2024 judgment), affirmed by Ninth Circuit Nov 17, 2025, cert denied Mar 23, 2026. CFPB: servicers generally need not accept partial payments and may hold them in a suspense account; prepayment penalties typically apply to paying off the whole balance within usually 3 or 5 years and do not normally apply to small extra principal payments.
 Key FAQs: Do biweekly mortgage payments save money?; Are paid biweekly mortgage programs worth the fee?; Can I set up biweekly payments myself?; Is there a penalty for paying a mortgage early?; What happens if I send half a payment to my servicer?
+
+### Home Improvements and Cost Basis: What Counts
+URL: https://topmoneyapps.com/home-cost-basis-improvements.html
+Title: Home Improvements and Cost Basis: What Counts | TopMoneyApps
+Author: Mike Van Kempen
+Updated: December 2026
+Summary: Which home improvements add to cost basis under IRS Publication 523, which repairs don't, other basis increases and decreases, records to keep and a worked gain example.
+Key facts: IRS Pub 523 (2025): improvements add value, prolong useful life or adapt to new uses; examples include additions, new roof, siding, central air, wiring, kitchen modernization, landscaping, fence, pool. Pub 551: improvements with a useful life of more than 1 year. Not included: repairs/maintenance (painting, fixing leaks, filling cracks, replacing broken hardware), improvements no longer part of the home, items with life under 1 year. Repairs within an extensive remodel count. Subtract energy credits/subsidies, depreciation, casualty losses and insurance, seller-paid points. Exclusion up to $250,000 ($500,000 joint) if you qualify. Keep basis records until 3 years after the due date of the return for the year of sale. Example (TopMoneyApps math): $60,000 documented improvements cut reportable gain from $156,000 to $96,000.
+Key FAQs: Does a new roof increase my home's cost basis?; Is painting a capital improvement?; What records do I need to prove home improvements?; Do improvements I later replaced still count?; Do energy credits reduce my home's basis?
 
 ### Home Sale Tax Exclusion: The $250,000/$500,000 Rule
 URL: https://topmoneyapps.com/home-sale-capital-gains-exclusion.html
@@ -4146,6 +4164,15 @@ Updated: December 2026
 Summary: How certified checks and cashier's checks differ in who backs them, availability rules, fees, stop payment and lost-check rules, and fraud risk.
 Key facts: Reg CC 12 CFR 229.2: certified check = drawee bank certifies drawer's signature is genuine and funds set aside (or that it will pay on presentment); cashier's check = drawn on a bank, signed by the bank as drawer, direct obligation of the bank. UCC 3-409: bank has no obligation to certify; refusal isn't dishonor. 12 CFR 229.10(c): cashier's/certified/teller's check deposited in person to an employee into the payee's account available next business day (second business day if not in person); 229.13 large-deposit exception above $6,725/day. OCC: generally no stop payment on a cashier's check; lost check needs indemnity bond; bank may make you wait 30-90 days. Fees: Capital One says certified $15-$20, cashier's $10-$15; KeyBank says certified up to about $15, cashier's $10-$20; Wells Fargo Everyday Checking and U.S. Bank Smartly list $10 cashier's checks and no certified check fee (Dec 2026). UCC 3-411: damages for wrongful refusal to pay.
 Key FAQs: What is the main difference between a certified check and a cashier's check?; Is a cashier's check safer than a certified check?; How much does a certified check cost?; Can I stop payment on a certified or cashier's check?; How fast can I use money from a certified check?
+
+### Check Washing and Mail Theft: How to Protect Yourself
+URL: https://topmoneyapps.com/check-washing-scam.html
+Title: Check Washing and Mail Theft: How to Protect Yourself | TopMoneyApps
+Author: Mike Van Kempen
+Updated: December 2026
+Summary: How check washing and mail theft-related check fraud work, FinCEN and USPIS data, prevention steps, how UCC Article 4 treats altered checks and how to report.
+Key facts: USPIS: check washing changes payee names and often amounts; checks sometimes stolen from mailboxes and washed in chemicals; Postal Inspectors recover more than $1 billion in counterfeit checks and money orders each year; almost 9,300 mail and package theft arrests 2019-2024. FinCEN (Feb 27, 2023): 350,000+ check fraud SARs in 2021 (+23% vs. 2020), 680,000+ in 2022. FinCEN analysis (Sept 9, 2024): 15,417 reports from 841 institutions, $688 million+ in the six months after the alert; 44% of stolen checks altered and deposited, 26% used as counterfeit templates, 20% fraudulently signed. OCC tips: mail inside the post office, black gel pens (prevent certain types only), review check images, pay electronically. UCC 4-401: bank may charge only properly payable items; 4-406: review statements with reasonable promptness, 30-day same-wrongdoer period, one-year cutoff. Report to USPIS at uspis.gov/report or 1-877-876-2455.
+Key FAQs: What is check washing?; Does a gel pen prevent check washing?; Will my bank cover a washed check?; Where do I report a stolen or washed check?; How common is mail theft check fraud?
 
 ### Fake Check Scams: How They Work and Who Pays
 URL: https://topmoneyapps.com/fake-check-scams.html
