@@ -5010,3 +5010,30 @@ Updated: December 2026
 Summary: Explainer on condo project approval for conventional, FHA and VA loans using Fannie Mae Selling Guide B4-2.1-01, B4-2.1-02, B4-2.1-03, B4-2.2-01 and B4-2.2-03, 24 CFR 203.43b and 38 CFR 36.4360 and 36.4365.
 Key facts: Fannie Mae review methods: Full Review with Condo Project Manager, PERS, FHA approval (established projects, HUD review only); review waived for detached units, 2-4 unit projects and 5-10 unit projects outside a master association. Established project: 90% of units sold, 100% complete, no phasing, owners control HOA. Full Review: no more than 15% of units 60+ days delinquent on HOA fees or each special assessment; at least 10% of budget to replacement reserves or qualifying reserve study. Ineligible: critical repairs (including unfunded repairs over $10,000 per unit within 12 months, mold, water intrusion, failed inspections), single entity owning more than 2 units (11-20 units) or 20% (21+ units), commercial space over 35%, pending litigation (minor matters excepted), hotel-style operation, timeshares, termination or insolvency, evacuation orders. FHA (24 CFR 203.43b): HUD or DELRAP project approval (3 years), site condo, or single-unit approval (complete, 5+ units, not on approved list, unit not a manufactured home); HUD sets commercial space limit within 25-55%, FHA concentration within 25-75%, owner occupancy minimum within 30-75%, reserves at least 10% of monthly assessments. VA: condo loans eligible under 38 CFR 36.4360 once VA approves the project's legal documents; existing resale condos then appraised for minimum property requirements (36.4365).
 Key FAQs: Why is it harder to get a mortgage on a condo?; What documents should I ask the HOA for before buying a condo?; How many HOA delinquencies are allowed for a condo loan?; Can I get an FHA loan on a condo that isn't FHA approved?; Do detached condos need project approval?
+
+### IRS CP22A Notice: Changes to Your Return and a Balance Due
+URL: https://topmoneyapps.com/irs-cp22a-notice.html
+Title: IRS CP22A Notice: Changes to Your Return and a Balance Due | TopMoneyApps
+Author: Mike Van Kempen
+Updated: December 2026
+Summary: Explainer on the IRS CP22A notice (Data Processing Adjustment Notice - Balance Due) from IRS and Taxpayer Advocate Service pages: what it means, agree/disagree steps, payment options, interest and the failure-to-pay penalty, and where to get help.
+Key facts: TAS: CP22A means the IRS made changes you requested (e.g., amended return) and you owe. If you agree, pay by the notice date and correct your copy; if not, call the toll-free number on the notice with paperwork ready. Another correction needs Form 1040-X. Interest accrues after the coupon date; IRS underpayment rate for individuals is 8% (Q1 2027, compounded daily). Failure-to-pay penalty 0.5%/month up to 25%; 0.25%/month on an approved plan if filed on time; 1%/month 10 days after a levy notice. Notice due dates generally 21 calendar days (10 business days if $100,000+). TAS: 877-777-4778.
+Key FAQs: What does an IRS CP22A notice mean?; Do I have to respond to a CP22A if I agree?; How do I dispute a CP22A notice?; Will I owe interest on a CP22A balance?; What if I need to make another change to the same return?
+
+### Jumbo Loans: 2027 Limits and Requirements
+URL: https://topmoneyapps.com/jumbo-loan-explained.html
+Title: Jumbo Loans: 2027 Limits and Requirements | TopMoneyApps
+Author: Mike Van Kempen
+Updated: December 2026
+Summary: Explainer on jumbo mortgages using FHFA, MBA, Experian, Wells Fargo and Chase sources: 2027 conforming limits, what makes a loan jumbo, typical requirements, jumbo vs. conforming rates, a $1,000,000 purchase example and alternatives.
+Key facts: FHFA 2027 conforming limit (one-unit): $855,400 baseline (+$22,650 from $832,750), $1,283,100 high-cost ceiling (150%); Alaska, Hawaii, Guam, USVI baseline $1,283,100 and ceiling $1,924,650; higher in all but 24 counties; HPI +2.72%. Experian: credit scores typically 700+, 20% down common, DTI 43% or less, closing 30-60 days. Wells Fargo: as little as 10.01% down (primary residence, up to $2,000,000), PMI often not required. MBA week ending Dec. 11, 2026: 30-year jumbo 7.24% (0.53 points) vs. conforming 7.32% (0.80 points).
+Key FAQs: What is the jumbo loan limit for 2027?; What credit score do you need for a jumbo loan?; How much do you have to put down on a jumbo loan?; Are jumbo mortgage rates higher than conforming rates?; Do jumbo loans require PMI?
+
+### How Mortgage Amortization Works, With a Schedule Example
+URL: https://topmoneyapps.com/mortgage-amortization-explained.html
+Title: How Mortgage Amortization Works, With a Schedule Example | TopMoneyApps
+Author: Mike Van Kempen
+Updated: December 2026
+Summary: Explainer on mortgage amortization using CFPB, Wells Fargo and Freddie Mac sources: how payments split between interest and principal, the payment formula, a year-by-year schedule, term comparison, extra payments and loans that don't fully amortize.
+Key facts: CFPB: amortization means paying off a loan with regular payments so the balance decreases each payment. TopMoneyApps example: $400,000, 30-year fixed at 7.15% (Freddie Mac, Dec. 17, 2026): $2,701.63 P&I; month 1 is $2,383.33 interest and $318.29 principal; total interest $572,586; first 5 years $139,221 interest vs. $22,876 principal; principal exceeds interest at payment 245; 15-year at 6.55%: $3,495 and $229,178 interest. Extra $200/month: payoff in 290 months, about $131,300 less interest. CFPB: negative amortization, interest-only and balloon loans don't fully amortize.
+Key FAQs: What does amortization mean on a mortgage?; Why does so much of my early payment go to interest?; How do extra payments affect amortization?; What is negative amortization?; Where can I find my amortization schedule?

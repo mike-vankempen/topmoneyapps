@@ -622,14 +622,14 @@ described neutrally from its own site: no score or rank, it is not in scores.jso
 - [x] breaking-a-lease — Breaking a Lease: Costs and Legal Exits — explainer — money-guides (housing) (state AG and SCRA sources)
 - [x] temporary-rate-buydown — Temporary Rate Buydowns (2-1 Buydown) Explained — explainer — money-guides (housing) (Fannie Mae/CFPB sources; check mortgage-points-explained.html first)
 - [x] condo-mortgage-requirements — Condo Mortgages: Project Approval and Extra Requirements — explainer — money-guides (housing) (Fannie Mae/FHA/VA sources)
-- [ ] jumbo-loan-explained — Jumbo Loans: 2027 Limits and Requirements — explainer — money-guides (housing) (FHFA sources; check fha-vs-conventional-loan.html loan limits section first)
-- [ ] mortgage-amortization-explained — How Mortgage Amortization Works (With a Schedule Example) — explainer — money-guides (housing) (check 15-vs-30-year-mortgage.html first)
-- [ ] property-tax-relief-for-seniors — Property Tax Relief for Seniors: Freezes, Exemptions and Deferrals — explainer — money-guides (housing) (state sources; check property-tax-appeal once published)
-- [ ] va-loan-entitlement — VA Loan Entitlement: How Much You Can Borrow With No Down Payment — explainer — money-guides (housing) (VA sources; check va-loan-explained once published and va-funding-fee-2026.html)
+- [x] jumbo-loan-explained — Jumbo Loans: 2027 Limits and Requirements — explainer — money-guides (housing) (FHFA sources; check fha-vs-conventional-loan.html loan limits section first) — published 2026-12-24
+- [x] mortgage-amortization-explained — How Mortgage Amortization Works (With a Schedule Example) — explainer — money-guides (housing) (check 15-vs-30-year-mortgage.html first) — published 2026-12-24
+- [-] property-tax-relief-for-seniors — Property Tax Relief for Seniors: Freezes, Exemptions and Deferrals — explainer — money-guides (housing) (state sources; check property-tax-appeal once published) — skipped 2026-12-24: main query overlaps homestead-exemption.html (H2 "Extra Exemptions for Seniors, Disabled Homeowners and Veterans": Texas 65+ exemption and school tax ceiling, Florida 65+ guides)
+- [-] va-loan-entitlement — VA Loan Entitlement: How Much You Can Borrow With No Down Payment — explainer — money-guides (housing) (VA sources; check va-loan-explained once published and va-funding-fee-2026.html) — skipped 2026-12-24: overlaps va-loan-explained.html (H2 "Entitlement: How Much the VA Guarantees", 24 mentions of entitlement)
 
 ## Added 2026-12-23 (check overlap with existing pages before claiming)
 
-- [ ] irs-cp22a-notice — IRS CP22A Notice: Changes to Your Return After You Asked — explainer — money-guides (taxes) (IRS sources; check how-to-amend-a-tax-return.html first)
+- [x] irs-cp22a-notice — IRS CP22A Notice: Changes to Your Return After You Asked — explainer — money-guides (taxes) (IRS sources; check how-to-amend-a-tax-return.html first) — published 2026-12-24
 - [ ] irs-letter-1058 — IRS Letter 1058 / LT11: Final Notice of Intent to Levy — explainer — money-guides (taxes) (IRS sources; check irs-cp504-notice.html first)
 - [ ] home-cost-basis-improvements — Home Improvements and Your Cost Basis: What Counts — explainer — money-guides (taxes) (IRS Pub 523/551; check home-sale-capital-gains-exclusion.html first)
 - [x] married-filing-jointly-vs-separately — Married Filing Jointly vs. Separately — explainer — money-guides (taxes) (IRS Pub 501; check head-of-household-filing-status.html first) — published 2026-12-23
@@ -649,3 +649,26 @@ described neutrally from its own site: no score or rank, it is not in scores.jso
 - [ ] find-old-401k — How to Find an Old 401(k) — how-to — investing-guides (retirement) (DOL Retirement Savings Lost and Found; check how-to-find-unclaimed-money.html first)
 - [ ] tax-refund-advance-loans — Tax Refund Advance Loans: Costs and Risks — explainer — money-guides (taxes) (CFPB/state sources)
 - [ ] paying-taxes-with-credit-card — Paying Taxes With a Credit Card: IRS Processor Fees — explainer — money-guides (taxes) (IRS sources)
+
+## Added 2026-12-24 (check overlap with existing pages before claiming)
+
+- [ ] irs-cp503-notice — IRS CP503 Notice: Second Reminder of a Balance Due — explainer — money-guides (taxes) (IRS/TAS sources; check irs-cp14-notice.html, irs-cp501-notice.html and irs-cp504-notice.html first)
+- [ ] irs-cp63-notice — IRS CP63 Notice: Refund Held for Unfiled Returns — explainer — money-guides (taxes) (IRS sources)
+- [ ] irs-cp09-notice — IRS CP09 Notice: You May Qualify for the Earned Income Credit — explainer — money-guides (taxes) (IRS sources; check any EITC page first)
+- [ ] irs-cp80-notice — IRS CP80 Notice: Payments Credited but No Return on File — explainer — money-guides (taxes) (IRS sources)
+- [ ] irs-cp87a-notice — IRS CP87A Notice: Dependent Claimed on Another Return — explainer — money-guides (taxes) (IRS sources; check who-can-you-claim-as-a-dependent.html first)
+- [ ] irs-cp53-notice — IRS CP53 Notice: Direct Deposit Refund Couldn't Be Made — explainer — money-guides (taxes) (IRS sources; check how-to-check-your-tax-refund-status.html first)
+- [ ] irs-letter-4464c — IRS Letter 4464C: Refund Held for Review — explainer — money-guides (taxes) (IRS/TAS sources; check irs-letter-5071c.html first)
+- [ ] irs-letter-4800c — IRS Letter 4800C: Questionable Credit on Your Return — explainer — money-guides (taxes) (IRS/TAS sources)
+- [ ] form-1099-int-explained — Form 1099-INT: Reporting Interest Income — explainer — money-guides (taxes) (IRS instructions; check form-1099-div-explained.html structure)
+- [ ] net-investment-income-tax — The 3.8% Net Investment Income Tax: Who Pays It — explainer — money-guides (taxes) (IRS Form 8960 sources; check additional-medicare-tax.html and capital-gains-tax-rates-2026.html first)
+- [ ] land-loan-explained — Land Loans: How Financing a Lot Works — explainer — money-guides (housing) (USDA/lender sources; check construction-loan-explained.html first)
+- [ ] romance-scams — Romance Scams: Warning Signs and How to Report Them — explainer — money-guides (budgeting) (FTC/FBI IC3 sources; check fake-check-scams.html first)
+- [ ] family-emergency-scams — Grandparent and Family Emergency Scams — explainer — money-guides (budgeting) (FTC sources)
+- [ ] cd-ladder — How to Build a CD Ladder — how-to — money-guides (saving) (FDIC/bank sources; check best-cd-rates.html and bond-ladder-explained.html first)
+- [ ] debt-snowball-vs-avalanche — Debt Snowball vs. Debt Avalanche — explainer — money-guides (budgeting) (CFPB sources; check debt-payoff-calculator.html first; may overlap)
+- [ ] pay-off-mortgage-or-invest — Paying Off a Mortgage Early vs. Investing: The Trade-Offs — explainer — money-guides (housing) (no personalized advice; check mortgage-prepayment-penalty.html and mortgage-amortization-explained.html first)
+- [ ] state-income-tax-rates-2026 — State Income Tax Rates for 2026 — stats — stats (state revenue department/Tax Foundation sources)
+- [ ] credit-card-foreign-transaction-fees — Foreign Transaction Fees: What Cards Charge Abroad — explainer — money-guides (credit) (CFPB/issuer sources)
+- [ ] qualifying-surviving-spouse — Qualifying Surviving Spouse Filing Status — explainer — money-guides (taxes) (IRS Pub 501; check head-of-household-filing-status.html and married-filing-jointly-vs-separately.html first)
+- [ ] mortgage-rate-lock-extension — Rate Lock Extensions: Fees and When You Need One — explainer — money-guides (housing) (CFPB sources; check rate-lock-explained.html first; may overlap)
