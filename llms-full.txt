@@ -2389,6 +2389,33 @@ Summary: How SIM swap and port-out fraud work, FBI complaint data, warning signs
 Key facts: FBI IC3 (2022 PSA): 320 SIM swap complaints and ~$12 million in adjusted losses Jan 2018-Dec 2020; 1,611 complaints and $68 million+ in 2021; methods are social engineering, insider help and phishing. FCC SIM Swap and Port-Out Fraud Order (Nov 2023; 47 CFR 64.2010(h)): secure authentication not based on readily available biographical, account, payment or call detail info; immediate notice before a SIM change; free account lock; free fraud reporting, remediation and documentation; 3-year records. Rules took effect Nov 17, 2026; compliance by Dec 17, 2026. FINRA warning signs: loss of signal only on your device, unexpected new device/number notices, locked-out accounts. FBI: use biometrics, security tokens or authenticator apps instead of SMS codes.
 Key FAQs: What is a SIM swap?; How do I know if my SIM was swapped?; Can I lock my phone number against SIM swaps?; Is text-message two-factor authentication safe from SIM swaps?; What should I do first if my SIM is swapped?
 
+### PLESAs: Emergency Savings Inside Your 401(k) Plan
+URL: https://topmoneyapps.com/pension-linked-emergency-savings-account.html
+Title: PLESAs: Emergency Savings Inside Your 401(k) Plan | TopMoneyApps
+Author: Mike Van Kempen
+Updated: December 2026
+Summary: How pension-linked emergency savings accounts work inside 401(k) and similar plans: eligibility, limits, Roth treatment, withdrawals, fees, investments, employer match and what happens when you leave.
+Key facts: Created by SECURE 2.0 (IRC 402A(e)); plan years beginning after Dec 31, 2023; optional for employers, who may stop offering them. Limit on participant-contribution balance: $2,500 indexed; $2,600 for 2026 (Notice 2025-67), $2,700 for 2027 (Notice 2026-66); sponsor may set lower. Not for highly compensated employees (414(q) threshold $160,000 for 2026, $170,000 for 2027). Roth (after-tax) contributions only; auto-enrollment up to 3% of pay with opt-out. Withdrawals at least once per calendar month, treated as qualified distributions; DOL: no fees solely for withdrawing on the first four withdrawals per plan year; no minimum contribution or balance. Held in cash, interest-bearing deposit or principal-preservation product. Employer match at the same rate as other deferrals, paid to the retirement account and capped at the PLESA limit; Notice 2024-22 bars forfeiting match or suspending PLESA contributions because of withdrawals. At job end: transfer to a designated Roth account in the plan; the rest is made available to the participant.
+Key FAQs: What is a pension-linked emergency savings account?; What is the PLESA limit for 2027?; Are PLESA withdrawals taxed or penalized?; Does my employer match PLESA contributions?; Can high earners use a PLESA?; What happens to my PLESA if I quit?
+
+### QLACs: How Longevity Annuities Lower Your RMDs
+URL: https://topmoneyapps.com/qlac-explained.html
+Title: QLACs: How Longevity Annuities Lower Your RMDs | TopMoneyApps
+Author: Mike Van Kempen
+Updated: December 2026
+Summary: How qualifying longevity annuity contracts work: IRS premium limits, the age 85 start rule, how they reduce required minimum distributions, death benefits, Roth IRA exclusion and Form 1098-Q.
+Key facts: QLAC premium limit (all QLACs combined): $210,000 for 2026 (Notice 2025-67, unchanged from 2025), $220,000 for 2027 (Notice 2026-66), indexed in $10,000 steps. 25% of account balance limit repealed for contracts bought on or after Dec 29, 2022. Payments must start no later than the first day of the month after age 85. No cash surrender after the required beginning date except a rescission right of up to 90 days; variable and indexed contracts generally excluded. Before payments start, QLAC value is excluded from the balance used for RMDs (Form 1098-Q instructions). Example: $800,000 IRA with $210,000 in a QLAC, age-73 factor 26.5: RMD $22,264 vs $30,189 (TopMoneyApps math). Not available in Roth IRAs. Death benefits limited to survivor life annuities or return of premium (paid by end of year after death). Issuers file Form 1098-Q annually.
+Key FAQs: What is the QLAC limit for 2027?; When must QLAC payments start?; Does a QLAC reduce required minimum distributions?; Can I buy a QLAC in a Roth IRA?; Is the 25% QLAC limit still in effect?; What happens to a QLAC when I die?
+
+### Credit Card Surcharges: When Merchants Can Charge Extra
+URL: https://topmoneyapps.com/credit-card-surcharges.html
+Title: Credit Card Surcharges: When Merchants Can Charge Extra | TopMoneyApps
+Author: Mike Van Kempen
+Updated: December 2026
+Summary: When U.S. merchants can add a fee for paying by credit card: Visa's rules, the debit card exclusion, state bans in Connecticut and Maine, surcharges vs. cash discounts and how to complain.
+Key facts: Visa (guide v.08142023): surcharges only on credit transactions in the U.S. and territories, not debit or prepaid; may not exceed the merchant's cost of acceptance and never more than 3%; merchant must notify its acquirer 30 days before; disclosure at point of entry and point of sale; surcharge itemized on receipt; lists Connecticut, Maine, Massachusetts and Oklahoma as prohibiting or limiting surcharging. Michigan AG: allowed since 2013, no Michigan ban; network rules and a class action settlement bar debit/prepaid surcharges; report to Visa or Mastercard and the AG. Connecticut (Public Act 24-142 Sec. 28): surcharges prohibited, cash discounts and opt-in voluntary fees allowed, government exception. Maine (9-A M.R.S. 8-509): no surcharges on credit or debit cards; cash discounts allowed with clear original price; government exception.
+Key FAQs: Is it legal for a store to charge a credit card fee?; What is the maximum credit card surcharge?; Can merchants charge a surcharge on debit cards?; What is the difference between a surcharge and a cash discount?; How do I report an improper credit card surcharge?
+
 ### What to Do After Identity Theft, Step by Step
 URL: https://topmoneyapps.com/what-to-do-after-identity-theft.html
 Title: What to Do After Identity Theft, Step by Step | TopMoneyApps
