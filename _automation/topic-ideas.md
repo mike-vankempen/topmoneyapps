@@ -644,9 +644,9 @@ described neutrally from its own site: no score or rank, it is not in scores.jso
 - [-] form-2210-underpayment-penalty — IRS Underpayment Penalty and Form 2210 — explainer — money-guides (taxes) (IRS sources; check estimated-tax-payments.html first) — skipped 2026-12-23: overlaps estimated-tax-payments.html (title "Estimated Tax Payments: Safe Harbor Rules and Penalties"); the similar estimated-tax-penalty idea was skipped for the same reason on 2026-12-09
 - [-] refinance-points-deduction — Deducting Mortgage Points on a Refinance — explainer — money-guides (taxes) (IRS Pub 936; check mortgage-points-explained.html and form-1098-mortgage-interest.html first) — skipped 2026-12-24: overlaps mortgage-points-explained.html ("Are Mortgage Points Tax-Deductible?" section covers refinance points deducted over the loan term, remaining balance at payoff and same-lender refinance rule)
 - [x] mortgage-payoff-statement — How to Get a Mortgage Payoff Statement — how-to — money-guides (housing) (Regulation Z 1026.36(c)(3); check mortgage-servicer-transfer.html first) — published 2026-12-24
-- [ ] form-8822-change-of-address — How to Change Your Address With the IRS (Form 8822) — how-to — money-guides (taxes) (IRS sources)
-- [ ] social-security-overpayment — Social Security Overpayments: Repayment and Waivers — explainer — money-guides (planning) (SSA sources; check ssi-vs-ssdi.html first)
-- [ ] find-old-401k — How to Find an Old 401(k) — how-to — investing-guides (retirement) (DOL Retirement Savings Lost and Found; check how-to-find-unclaimed-money.html first)
+- [x] form-8822-change-of-address — How to Change Your Address With the IRS (Form 8822) — how-to — money-guides (taxes) (IRS sources) — published 2026-12-24
+- [x] social-security-overpayment — Social Security Overpayments: Repayment and Waivers — explainer — money-guides (planning) (SSA sources; check ssi-vs-ssdi.html first) — published 2026-12-24
+- [x] find-old-401k — How to Find an Old 401(k) — how-to — investing-guides (retirement) (DOL Retirement Savings Lost and Found; check how-to-find-unclaimed-money.html first) — published 2026-12-24
 - [ ] tax-refund-advance-loans — Tax Refund Advance Loans: Costs and Risks — explainer — money-guides (taxes) (CFPB/state sources)
 - [ ] paying-taxes-with-credit-card — Paying Taxes With a Credit Card: IRS Processor Fees — explainer — money-guides (taxes) (IRS sources)
 
