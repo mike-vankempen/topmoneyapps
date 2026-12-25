@@ -664,18 +664,18 @@ described neutrally from its own site: no score or rank, it is not in scores.jso
 - [x] net-investment-income-tax — The 3.8% Net Investment Income Tax: Who Pays It — explainer — money-guides (taxes) (IRS Form 8960 sources; check additional-medicare-tax.html and capital-gains-tax-rates-2026.html first)
 - [ ] land-loan-explained — Land Loans: How Financing a Lot Works — explainer — money-guides (housing) (USDA/lender sources; check construction-loan-explained.html first)
 - [x] romance-scams — Romance Scams: Warning Signs and How to Report Them — explainer — money-guides (budgeting) (FTC/FBI IC3 sources; check fake-check-scams.html first)
-- [ ] family-emergency-scams — Grandparent and Family Emergency Scams — explainer — money-guides (budgeting) (FTC sources)
-- [ ] cd-ladder — How to Build a CD Ladder — how-to — money-guides (saving) (FDIC/bank sources; check best-cd-rates.html and bond-ladder-explained.html first)
-- [ ] debt-snowball-vs-avalanche — Debt Snowball vs. Debt Avalanche — explainer — money-guides (budgeting) (CFPB sources; check debt-payoff-calculator.html first; may overlap)
+- [x] family-emergency-scams — Grandparent and Family Emergency Scams — explainer — money-guides (budgeting) (FTC sources)
+- [-] cd-ladder — How to Build a CD Ladder — how-to — money-guides (saving) (FDIC/bank sources; check best-cd-rates.html and bond-ladder-explained.html first) — skipped 2026-12-25: overlaps best-cd-rates.html ("The CD Ladder Strategy" section and FAQ), as in earlier runs; don't re-add
+- [-] debt-snowball-vs-avalanche — Debt Snowball vs. Debt Avalanche — explainer — money-guides (budgeting) (CFPB sources; check debt-payoff-calculator.html first; may overlap) — skipped 2026-12-25: main query overlaps debt-payoff-calculator.html (Avalanche vs. Snowball), as in earlier runs; don't re-add
 - [ ] pay-off-mortgage-or-invest — Paying Off a Mortgage Early vs. Investing: The Trade-Offs — explainer — money-guides (housing) (no personalized advice; check mortgage-prepayment-penalty.html and mortgage-amortization-explained.html first)
-- [ ] state-income-tax-rates-2026 — State Income Tax Rates for 2026 — stats — stats (state revenue department/Tax Foundation sources)
-- [ ] credit-card-foreign-transaction-fees — Foreign Transaction Fees: What Cards Charge Abroad — explainer — money-guides (credit) (CFPB/issuer sources)
-- [ ] qualifying-surviving-spouse — Qualifying Surviving Spouse Filing Status — explainer — money-guides (taxes) (IRS Pub 501; check head-of-household-filing-status.html and married-filing-jointly-vs-separately.html first)
+- [ ] state-income-tax-rates-2026 — State Income Tax Rates for 2026 — stats — stats (state revenue department/Tax Foundation sources) — dropped 2026-12-25 (not published): Tax Foundation's 2026 table is as of Feb. 11, 2026, and at least one state (Utah, Sept. 2026 law) later cut its rate retroactive to Jan. 1, 2026, so a 50-state table needs each state's rate re-checked against its revenue department; retry with per-state primary checks, or consider a 2027 version once January 2027 tables are out
+- [-] credit-card-foreign-transaction-fees — Foreign Transaction Fees: What Cards Charge Abroad — explainer — money-guides (credit) (CFPB/issuer sources) — skipped 2026-12-25: duplicate of published foreign-transaction-fees.html
+- [x] qualifying-surviving-spouse — Qualifying Surviving Spouse Filing Status — explainer — money-guides (taxes) (IRS Pub 501; check head-of-household-filing-status.html and married-filing-jointly-vs-separately.html first)
 - [ ] mortgage-rate-lock-extension — Rate Lock Extensions: Fees and When You Need One — explainer — money-guides (housing) (CFPB sources; check rate-lock-explained.html first; may overlap)
 
 ## Added 2026-12-25 (check overlap with existing pages before claiming)
 
-- [ ] irs-cp21b-notice — IRS CP21B Notice: Refund Due After Changes to Your Return — explainer — money-guides (taxes) (IRS sources; check irs-cp12-notice.html and irs-cp22a-notice.html first)
+- [x] irs-cp21b-notice — IRS CP21B Notice: Refund Due After Changes to Your Return — explainer — money-guides (taxes) (IRS sources; check irs-cp12-notice.html and irs-cp22a-notice.html first)
 - [ ] irs-cp24-notice — IRS CP24 Notice: Payment Discrepancy and a Refund — explainer — money-guides (taxes) (IRS sources; check irs-cp12-notice.html first)
 - [ ] irs-cp30-notice — IRS CP30 Notice: Estimated Tax Penalty Charged — explainer — money-guides (taxes) (IRS sources; check estimated-tax-payments.html first; may overlap)
 - [ ] irs-cp42-notice — IRS CP42 Notice: Refund Applied to a Spouse's Debt — explainer — money-guides (taxes) (IRS sources; check treasury-offset-program.html and irs-cp49-notice.html first)
