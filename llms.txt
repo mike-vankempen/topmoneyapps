@@ -768,6 +768,9 @@ A: TopMoneyApps maintains a consolidated personal finance statistics page at top
 - IRS CP53 Notice: Why Your Direct Deposit Refund Didn't Arrive: https://topmoneyapps.com/irs-cp53-notice.html
 - IRS CP87A Notice: Your Dependent Was Claimed on Another Return: https://topmoneyapps.com/irs-cp87a-notice.html
 - IRS CP80 Notice: Payments Credited but No Return on File: https://topmoneyapps.com/irs-cp80-notice.html
+- IRS Letter 4800C: Questionable Credit on Your Return: https://topmoneyapps.com/irs-letter-4800c.html
+- Net Investment Income Tax: Who Pays the 3.8% and How: https://topmoneyapps.com/net-investment-income-tax.html
+- Romance Scams: Warning Signs and How to Report Them: https://topmoneyapps.com/romance-scams.html
 
 ## Full Content Index
 
