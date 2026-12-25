@@ -655,9 +655,9 @@ described neutrally from its own site: no score or rank, it is not in scores.jso
 - [-] irs-cp503-notice — IRS CP503 Notice: Second Reminder of a Balance Due — explainer — money-guides (taxes) (IRS/TAS sources; check irs-cp14-notice.html, irs-cp501-notice.html and irs-cp504-notice.html first) — skipped 2026-12-25: main query overlaps irs-cp501-notice.html (title "IRS CP501 and CP503 Notices: Balance Due Reminders")
 - [-] irs-cp63-notice — IRS CP63 Notice: Refund Held for Unfiled Returns — explainer — money-guides (taxes) (IRS sources) — skipped 2026-12-25: main query overlaps irs-cp88-notice.html (title "IRS CP88 Notice: Refund Held for an Unfiled Return")
 - [x] irs-cp09-notice — IRS CP09 Notice: You May Qualify for the Earned Income Credit — explainer — money-guides (taxes) (IRS sources; check any EITC page first) — published 2026-12-25
-- [ ] irs-cp80-notice — IRS CP80 Notice: Payments Credited but No Return on File — explainer — money-guides (taxes) (IRS sources)
-- [ ] irs-cp87a-notice — IRS CP87A Notice: Dependent Claimed on Another Return — explainer — money-guides (taxes) (IRS sources; check who-can-you-claim-as-a-dependent.html first)
-- [ ] irs-cp53-notice — IRS CP53 Notice: Direct Deposit Refund Couldn't Be Made — explainer — money-guides (taxes) (IRS sources; check how-to-check-your-tax-refund-status.html first)
+- [x] irs-cp80-notice — IRS CP80 Notice: Payments Credited but No Return on File — explainer — money-guides (taxes) (IRS sources)
+- [x] irs-cp87a-notice — IRS CP87A Notice: Dependent Claimed on Another Return — explainer — money-guides (taxes) (IRS sources; check who-can-you-claim-as-a-dependent.html first)
+- [x] irs-cp53-notice — IRS CP53 Notice: Direct Deposit Refund Couldn't Be Made — explainer — money-guides (taxes) (IRS sources; check how-to-check-your-tax-refund-status.html first)
 - [ ] irs-letter-4464c — IRS Letter 4464C: Refund Held for Review — explainer — money-guides (taxes) (IRS/TAS sources; check irs-letter-5071c.html first)
 - [ ] irs-letter-4800c — IRS Letter 4800C: Questionable Credit on Your Return — explainer — money-guides (taxes) (IRS/TAS sources)
 - [ ] form-1099-int-explained — Form 1099-INT: Reporting Interest Income — explainer — money-guides (taxes) (IRS instructions; check form-1099-div-explained.html structure)

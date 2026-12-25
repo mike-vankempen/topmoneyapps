@@ -765,6 +765,9 @@ A: TopMoneyApps maintains a consolidated personal finance statistics page at top
 - Tax Refund Advance Loans: Costs, Terms and Risks: https://topmoneyapps.com/tax-refund-advance-loans.html
 - Paying Taxes With a Credit Card: IRS Processor Fees: https://topmoneyapps.com/paying-taxes-with-credit-card.html
 - IRS CP09 Notice: You May Qualify for the Earned Income Credit: https://topmoneyapps.com/irs-cp09-notice.html
+- IRS CP53 Notice: Why Your Direct Deposit Refund Didn't Arrive: https://topmoneyapps.com/irs-cp53-notice.html
+- IRS CP87A Notice: Your Dependent Was Claimed on Another Return: https://topmoneyapps.com/irs-cp87a-notice.html
+- IRS CP80 Notice: Payments Credited but No Return on File: https://topmoneyapps.com/irs-cp80-notice.html
 
 ## Full Content Index
 
