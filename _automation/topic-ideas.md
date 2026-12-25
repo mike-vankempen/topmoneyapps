@@ -647,14 +647,14 @@ described neutrally from its own site: no score or rank, it is not in scores.jso
 - [x] form-8822-change-of-address — How to Change Your Address With the IRS (Form 8822) — how-to — money-guides (taxes) (IRS sources) — published 2026-12-24
 - [x] social-security-overpayment — Social Security Overpayments: Repayment and Waivers — explainer — money-guides (planning) (SSA sources; check ssi-vs-ssdi.html first) — published 2026-12-24
 - [x] find-old-401k — How to Find an Old 401(k) — how-to — investing-guides (retirement) (DOL Retirement Savings Lost and Found; check how-to-find-unclaimed-money.html first) — published 2026-12-24
-- [ ] tax-refund-advance-loans — Tax Refund Advance Loans: Costs and Risks — explainer — money-guides (taxes) (CFPB/state sources)
-- [ ] paying-taxes-with-credit-card — Paying Taxes With a Credit Card: IRS Processor Fees — explainer — money-guides (taxes) (IRS sources)
+- [x] tax-refund-advance-loans — Tax Refund Advance Loans: Costs and Risks — explainer — money-guides (taxes) (CFPB/state sources) — published 2026-12-25
+- [x] paying-taxes-with-credit-card — Paying Taxes With a Credit Card: IRS Processor Fees — explainer — money-guides (taxes) (IRS sources) — published 2026-12-25
 
 ## Added 2026-12-24 (check overlap with existing pages before claiming)
 
-- [ ] irs-cp503-notice — IRS CP503 Notice: Second Reminder of a Balance Due — explainer — money-guides (taxes) (IRS/TAS sources; check irs-cp14-notice.html, irs-cp501-notice.html and irs-cp504-notice.html first)
-- [ ] irs-cp63-notice — IRS CP63 Notice: Refund Held for Unfiled Returns — explainer — money-guides (taxes) (IRS sources)
-- [ ] irs-cp09-notice — IRS CP09 Notice: You May Qualify for the Earned Income Credit — explainer — money-guides (taxes) (IRS sources; check any EITC page first)
+- [-] irs-cp503-notice — IRS CP503 Notice: Second Reminder of a Balance Due — explainer — money-guides (taxes) (IRS/TAS sources; check irs-cp14-notice.html, irs-cp501-notice.html and irs-cp504-notice.html first) — skipped 2026-12-25: main query overlaps irs-cp501-notice.html (title "IRS CP501 and CP503 Notices: Balance Due Reminders")
+- [-] irs-cp63-notice — IRS CP63 Notice: Refund Held for Unfiled Returns — explainer — money-guides (taxes) (IRS sources) — skipped 2026-12-25: main query overlaps irs-cp88-notice.html (title "IRS CP88 Notice: Refund Held for an Unfiled Return")
+- [x] irs-cp09-notice — IRS CP09 Notice: You May Qualify for the Earned Income Credit — explainer — money-guides (taxes) (IRS sources; check any EITC page first) — published 2026-12-25
 - [ ] irs-cp80-notice — IRS CP80 Notice: Payments Credited but No Return on File — explainer — money-guides (taxes) (IRS sources)
 - [ ] irs-cp87a-notice — IRS CP87A Notice: Dependent Claimed on Another Return — explainer — money-guides (taxes) (IRS sources; check who-can-you-claim-as-a-dependent.html first)
 - [ ] irs-cp53-notice — IRS CP53 Notice: Direct Deposit Refund Couldn't Be Made — explainer — money-guides (taxes) (IRS sources; check how-to-check-your-tax-refund-status.html first)
@@ -672,3 +672,26 @@ described neutrally from its own site: no score or rank, it is not in scores.jso
 - [ ] credit-card-foreign-transaction-fees — Foreign Transaction Fees: What Cards Charge Abroad — explainer — money-guides (credit) (CFPB/issuer sources)
 - [ ] qualifying-surviving-spouse — Qualifying Surviving Spouse Filing Status — explainer — money-guides (taxes) (IRS Pub 501; check head-of-household-filing-status.html and married-filing-jointly-vs-separately.html first)
 - [ ] mortgage-rate-lock-extension — Rate Lock Extensions: Fees and When You Need One — explainer — money-guides (housing) (CFPB sources; check rate-lock-explained.html first; may overlap)
+
+## Added 2026-12-25 (check overlap with existing pages before claiming)
+
+- [ ] irs-cp21b-notice — IRS CP21B Notice: Refund Due After Changes to Your Return — explainer — money-guides (taxes) (IRS sources; check irs-cp12-notice.html and irs-cp22a-notice.html first)
+- [ ] irs-cp24-notice — IRS CP24 Notice: Payment Discrepancy and a Refund — explainer — money-guides (taxes) (IRS sources; check irs-cp12-notice.html first)
+- [ ] irs-cp30-notice — IRS CP30 Notice: Estimated Tax Penalty Charged — explainer — money-guides (taxes) (IRS sources; check estimated-tax-payments.html first; may overlap)
+- [ ] irs-cp42-notice — IRS CP42 Notice: Refund Applied to a Spouse's Debt — explainer — money-guides (taxes) (IRS sources; check treasury-offset-program.html and irs-cp49-notice.html first)
+- [ ] irs-cp45-notice — IRS CP45 Notice: Overpayment Not Applied to Next Year — explainer — money-guides (taxes) (IRS sources; check estimated-tax-payments.html first)
+- [ ] irs-cp13-notice — IRS CP13 Notice: Math Error Change With No Balance Due — explainer — money-guides (taxes) (IRS sources; check irs-cp11-notice.html and irs-cp12-notice.html first)
+- [ ] irs-cp10-notice — IRS CP10 Notice: Change to Your Estimated Tax Carryover — explainer — money-guides (taxes) (IRS sources; check irs-cp12-notice.html first)
+- [ ] irs-cp60-notice — IRS CP60 Notice: Payments Moved to Another Account — explainer — money-guides (taxes) (IRS sources)
+- [ ] irs-letter-105c — IRS Letter 105C: Claim for Refund Disallowed — explainer — money-guides (taxes) (IRS/TAS sources; check how-to-amend-a-tax-return.html first)
+- [ ] irs-letter-2645c — IRS Letter 2645C: Interim Response, Still Working on It — explainer — money-guides (taxes) (IRS/TAS sources)
+- [ ] form-w2c-explained — Form W-2c: What to Do With a Corrected W-2 — explainer — money-guides (taxes) (IRS/SSA sources; check any W-2 page first)
+- [ ] form-w-9-explained — Form W-9: Why You're Asked for It and How to Fill It Out — explainer — money-guides (taxes) (IRS sources; check form-1099-nec-explained.html first)
+- [ ] ssa-1099-explained — Form SSA-1099: Your Social Security Benefit Statement — explainer — money-guides (taxes) (SSA/IRS sources; check any Social Security tax page first)
+- [ ] tax-on-unemployment-benefits — Are Unemployment Benefits Taxable? — explainer — money-guides (taxes) (IRS sources; check form-1099-g-explained.html first; may overlap)
+- [ ] credit-freeze-for-kids — How to Freeze a Child's Credit — how-to — money-guides (credit) (FTC/bureau sources; check how-to-freeze-your-credit.html first)
+- [ ] card-skimming-scams — Card Skimming: How to Spot and Report It — explainer — money-guides (credit) (FBI/FTC/USDA SNAP sources)
+- [ ] toll-text-scams — Unpaid Toll Text Scams: How to Spot Them — explainer — money-guides (budgeting) (FTC/FBI IC3 sources)
+- [ ] tech-support-scams — Tech Support Scams: Warning Signs and What to Do — explainer — money-guides (budgeting) (FTC/FBI IC3 sources)
+- [ ] gift-card-scams — Gift Card Scams: Why Scammers Ask for Gift Cards — explainer — money-guides (budgeting) (FTC sources)
+- [ ] utility-impostor-scams — Utility Impostor Scams: Shutoff Threats and Fake Bills — explainer — money-guides (budgeting) (FTC/state utility commission sources)
