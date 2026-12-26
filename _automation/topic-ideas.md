@@ -682,9 +682,9 @@ described neutrally from its own site: no score or rank, it is not in scores.jso
 - [x] irs-cp45-notice — IRS CP45 Notice: Overpayment Not Applied to Next Year — explainer — money-guides (taxes) (IRS sources; check estimated-tax-payments.html first)
 - [x] irs-cp13-notice — IRS CP13 Notice: Math Error Change With No Balance Due — explainer — money-guides (taxes) (IRS sources; check irs-cp11-notice.html and irs-cp12-notice.html first)
 - [x] irs-cp10-notice — IRS CP10 Notice: Change to Your Estimated Tax Carryover — explainer — money-guides (taxes) (IRS sources; check irs-cp12-notice.html first)
-- [ ] irs-cp60-notice — IRS CP60 Notice: Payments Moved to Another Account — explainer — money-guides (taxes) (IRS sources)
-- [ ] irs-letter-105c — IRS Letter 105C: Claim for Refund Disallowed — explainer — money-guides (taxes) (IRS/TAS sources; check how-to-amend-a-tax-return.html first)
-- [ ] irs-letter-2645c — IRS Letter 2645C: Interim Response, Still Working on It — explainer — money-guides (taxes) (IRS/TAS sources)
+- [x] irs-cp60-notice — IRS CP60 Notice: Payments Moved to Another Account — explainer — money-guides (taxes) (IRS sources)
+- [x] irs-letter-105c — IRS Letter 105C: Claim for Refund Disallowed — explainer — money-guides (taxes) (IRS/TAS sources; check how-to-amend-a-tax-return.html first)
+- [x] irs-letter-2645c — IRS Letter 2645C: Interim Response, Still Working on It — explainer — money-guides (taxes) (IRS/TAS sources)
 - [ ] form-w2c-explained — Form W-2c: What to Do With a Corrected W-2 — explainer — money-guides (taxes) (IRS/SSA sources; check any W-2 page first)
 - [-] form-w-9-explained — Form W-9: Why You're Asked for It and How to Fill It Out — explainer — money-guides (taxes) (IRS sources; check form-1099-nec-explained.html first) — skipped 2026-12-25: duplicate of published w9-form-explained.html
 - [ ] ssa-1099-explained — Form SSA-1099: Your Social Security Benefit Statement — explainer — money-guides (taxes) (SSA/IRS sources; check any Social Security tax page first)

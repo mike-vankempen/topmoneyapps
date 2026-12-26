@@ -5307,3 +5307,30 @@ Updated: December 2026
 Summary: Explains the IRS CP10 math error notice (an IRS correction reduced the overpayment you wanted applied to next year's estimated tax), what to do if you agree or disagree, the 60-day window to request reversal, appeal rights, refund timing and how to adjust 2026 estimated tax payments.
 Key facts: IRS CP10 page (reviewed Nov 30, 2026): mistakes corrected, estimated tax credit to next year affected; agree -> no response, correct your copy, refund in 4-6 weeks if no other debts; disagree -> contact by date on notice, phone fastest, fax during call; IRS reverses most changes that reduced the refund, may send to audit (contact within 6 weeks); missing the date loses formal reversal rights and Tax Court appeal, later documents still considered; other corrections -> Form 1040-X. IRM 3.14.1: CP10 = math error, reduced overpayment applied to estimated tax. IRC 6213(b): request abatement within 60 days after notice. NTA blog (Apr 2022): deadline at top right of notice, certified mail suggested, refund suit option after 60 days. Topic 651: allow 30 days for reply; adjust quarterly payments. Pub 505: 2026 due dates through Jan 15, 2027; penalty figured per period.
 Key FAQs: What does an IRS CP10 notice mean?; Do I need to respond to a CP10?; How long do I have to dispute a CP10?; What happens if I miss the CP10 deadline?; How do I adjust my estimated tax after a CP10?
+
+### IRS CP60 Notice: A Misapplied Payment Was Removed
+URL: https://topmoneyapps.com/irs-cp60-notice.html
+Title: IRS CP60 Notice: A Misapplied Payment Was Removed | TopMoneyApps
+Author: Mike Van Kempen
+Updated: December 2026
+Summary: Explains the IRS CP60 notice (the IRS removed a payment applied to your account in error, leaving a balance due), how to pay, how to dispute with proof of payment, and how interest and penalties work.
+Key facts: IRS CP60 page (reviewed Nov 30, 2026): payment incorrectly applied was removed; notice gives date and amount; pay by date or pay what you can and set up payment plan; disagree -> mail copy of proof of payment to address on notice; Form 2848 for representative. TAS CP60: call toll-free number with proof (cancelled checks) ready; Direct Pay/EFTPS free; checks payable to U.S. Treasury; payment plan 800-829-8374; TAS 877-777-4778. IRM 21.5.7/21.5.8: payment on wrong taxpayer's account moved to correct account, CP60 generated for debited account; CP260 business version; generally within four weeks of the transfer; multiple transfers combined in one notice. Topic 653: interest = federal short-term rate + 3%, compounded daily; failure-to-pay 0.5%/month up to 25% (0.25% on installment agreement, 1% after levy notice). Topic 158: online account payment history, Direct Pay look up payment, keep confirmation numbers.
+Key FAQs: What does an IRS CP60 notice mean?; Do I have to pay the CP60 balance?; What if the removed payment was mine?; Why would a payment be applied to my account by mistake?; Is there a business version of the CP60?
+
+### IRS Letter 105C: Your Refund Claim Was Disallowed
+URL: https://topmoneyapps.com/irs-letter-105c.html
+Title: IRS Letter 105C: Your Refund Claim Was Disallowed | TopMoneyApps
+Author: Mike Van Kempen
+Updated: December 2026
+Summary: Explains IRS Letter 105C (claim disallowance), common reasons refund claims are denied, the refund claim time limits, how to disagree and request Appeals, and the 2-year deadline to file a refund suit.
+Key facts: TAS Letter 105C and Notice of Claim Disallowance pages: legal notice the IRS is not allowing the credit or refund claimed; states reason, date, tax year; Letter 106C = partial disallowance; most common reasons: filed late, or timely but amount limited; agree -> do nothing; disagree -> reply with explanation and documents, ask for Independent Office of Appeals (Pub 5); refund about 6-8 weeks after IRS gets response and adjusts; ERC businesses may get 105C; TAS 877-777-4778. Pub 556 (Rev. 09/2013, reviewed Apr 30, 2026): claim within 3 years of filing or 2 years of payment, whichever later; 3-year and 2-year lookback limits; other disallowance reasons; suit allowed after 6 months with no decision. IRC 6532: suit no later than 2 years after mailing of notice of disallowance; reconsideration does not extend; extendable by written agreement.
+Key FAQs: What does IRS Letter 105C mean?; Do I have to respond to Letter 105C?; How long do I have to challenge a Letter 105C?; Does asking Appeals pause the 2-year deadline?; What is the difference between Letter 105C and Letter 106C?
+
+### IRS Letter 2645C: The IRS Needs More Time to Respond
+URL: https://topmoneyapps.com/irs-letter-2645c.html
+Title: IRS Letter 2645C: The IRS Needs More Time to Respond | TopMoneyApps
+Author: Mike Van Kempen
+Updated: December 2026
+Summary: Explains IRS Letter 2645C (interim letter): what it means, the IRS 30-day correspondence rule, what an interim letter must include, the follow-up Letter 2644C, and what to do while you wait.
+Key facts: IRM 21.3.3 (interim sections dated June 2, 2023 and Oct 1, 2025): final response or interim letter within 30 days of IRS received date; interim letter must give reason for delay and when final response will be mailed; computer-generated 2645C may give only a phone number; subsequent interim letter such as 2644C (Second Interim Response) required if promised date missed; since Jan 2018 Accounts Management CII/AMS interim letters state 60 days instead of 45. TaxAudit (July 22, 2025): confirms receipt and need for more time; not an audit notice; usually informational; versions asking for 60 or 90 days; call number on letter if no reply by end of time frame; installment agreement payments continue. H&R Block: IRS waiting on information or needs more time; 2644C example in CP2000 case.
+Key FAQs: What does IRS Letter 2645C mean?; Do I need to respond to Letter 2645C?; How long will the IRS take after a 2645C?; What if I don't hear back by the date in the letter?; Is Letter 2645C an audit?

@@ -780,6 +780,9 @@ A: TopMoneyApps maintains a consolidated personal finance statistics page at top
 - IRS CP42 Notice: Your Refund Paid a Spouse's Tax Debt: https://topmoneyapps.com/irs-cp42-notice.html
 - IRS CP45 Notice: Overpayment Not Applied to Next Year's Tax: https://topmoneyapps.com/irs-cp45-notice.html
 - IRS CP10 Notice: Return Error Cut Your Estimated Tax Credit: https://topmoneyapps.com/irs-cp10-notice.html
+- IRS CP60 Notice: A Misapplied Payment Was Removed: https://topmoneyapps.com/irs-cp60-notice.html
+- IRS Letter 105C: Your Refund Claim Was Disallowed: https://topmoneyapps.com/irs-letter-105c.html
+- IRS Letter 2645C: The IRS Needs More Time to Respond: https://topmoneyapps.com/irs-letter-2645c.html
 
 ## Full Content Index
 
