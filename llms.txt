@@ -777,6 +777,9 @@ A: TopMoneyApps maintains a consolidated personal finance statistics page at top
 - IRS CP30 Notice: Estimated Tax Penalty Charged: https://topmoneyapps.com/irs-cp30-notice.html
 - IRS CP24 Notice: Estimated Payment Mismatch and a Possible Credit: https://topmoneyapps.com/irs-cp24-notice.html
 - IRS CP13 Notice: Return Corrected, No Balance Due: https://topmoneyapps.com/irs-cp13-notice.html
+- IRS CP42 Notice: Your Refund Paid a Spouse's Tax Debt: https://topmoneyapps.com/irs-cp42-notice.html
+- IRS CP45 Notice: Overpayment Not Applied to Next Year's Tax: https://topmoneyapps.com/irs-cp45-notice.html
+- IRS CP10 Notice: Return Error Cut Your Estimated Tax Credit: https://topmoneyapps.com/irs-cp10-notice.html
 
 ## Full Content Index
 
