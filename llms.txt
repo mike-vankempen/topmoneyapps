@@ -783,6 +783,9 @@ A: TopMoneyApps maintains a consolidated personal finance statistics page at top
 - IRS CP60 Notice: A Misapplied Payment Was Removed: https://topmoneyapps.com/irs-cp60-notice.html
 - IRS Letter 105C: Your Refund Claim Was Disallowed: https://topmoneyapps.com/irs-letter-105c.html
 - IRS Letter 2645C: The IRS Needs More Time to Respond: https://topmoneyapps.com/irs-letter-2645c.html
+- Form W-2c: What to Do With a Corrected W-2: https://topmoneyapps.com/form-w2c-explained.html
+- Form SSA-1099: Your Social Security Benefit Statement: https://topmoneyapps.com/ssa-1099-explained.html
+- Card Skimming: How to Spot a Skimmer and What to Do: https://topmoneyapps.com/card-skimming-scams.html
 
 ## Full Content Index
 

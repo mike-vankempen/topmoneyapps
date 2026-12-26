@@ -685,12 +685,12 @@ described neutrally from its own site: no score or rank, it is not in scores.jso
 - [x] irs-cp60-notice — IRS CP60 Notice: Payments Moved to Another Account — explainer — money-guides (taxes) (IRS sources)
 - [x] irs-letter-105c — IRS Letter 105C: Claim for Refund Disallowed — explainer — money-guides (taxes) (IRS/TAS sources; check how-to-amend-a-tax-return.html first)
 - [x] irs-letter-2645c — IRS Letter 2645C: Interim Response, Still Working on It — explainer — money-guides (taxes) (IRS/TAS sources)
-- [ ] form-w2c-explained — Form W-2c: What to Do With a Corrected W-2 — explainer — money-guides (taxes) (IRS/SSA sources; check any W-2 page first)
+- [x] form-w2c-explained — Form W-2c: What to Do With a Corrected W-2 — explainer — money-guides (taxes) (IRS/SSA sources; check any W-2 page first)
 - [-] form-w-9-explained — Form W-9: Why You're Asked for It and How to Fill It Out — explainer — money-guides (taxes) (IRS sources; check form-1099-nec-explained.html first) — skipped 2026-12-25: duplicate of published w9-form-explained.html
-- [ ] ssa-1099-explained — Form SSA-1099: Your Social Security Benefit Statement — explainer — money-guides (taxes) (SSA/IRS sources; check any Social Security tax page first)
-- [ ] tax-on-unemployment-benefits — Are Unemployment Benefits Taxable? — explainer — money-guides (taxes) (IRS sources; check form-1099-g-explained.html first; may overlap)
-- [ ] credit-freeze-for-kids — How to Freeze a Child's Credit — how-to — money-guides (credit) (FTC/bureau sources; check how-to-freeze-your-credit.html first)
-- [ ] card-skimming-scams — Card Skimming: How to Spot and Report It — explainer — money-guides (credit) (FBI/FTC/USDA SNAP sources)
+- [x] ssa-1099-explained — Form SSA-1099: Your Social Security Benefit Statement — explainer — money-guides (taxes) (SSA/IRS sources; check any Social Security tax page first)
+- [-] tax-on-unemployment-benefits — Are Unemployment Benefits Taxable? — explainer — money-guides (taxes) (IRS sources; check form-1099-g-explained.html first; may overlap) — skipped 2026-12-26: main query overlaps form-1099-g-explained.html (H2 "Is Unemployment Taxable?") and unemployment-benefits-by-state-2026.html (H2 "Taxes on Unemployment Benefits")
+- [-] credit-freeze-for-kids — How to Freeze a Child's Credit — how-to — money-guides (credit) (FTC/bureau sources; check how-to-freeze-your-credit.html first) — skipped 2026-12-26: overlaps how-to-freeze-your-credit.html (H2 "Freezing a Child's Credit" and FAQ "Can I freeze my child's credit?")
+- [x] card-skimming-scams — Card Skimming: How to Spot and Report It — explainer — money-guides (credit) (FBI/FTC/USDA SNAP sources) — published 2026-12-26
 - [ ] toll-text-scams — Unpaid Toll Text Scams: How to Spot Them — explainer — money-guides (budgeting) (FTC/FBI IC3 sources)
 - [ ] tech-support-scams — Tech Support Scams: Warning Signs and What to Do — explainer — money-guides (budgeting) (FTC/FBI IC3 sources)
 - [ ] gift-card-scams — Gift Card Scams: Why Scammers Ask for Gift Cards — explainer — money-guides (budgeting) (FTC sources)
