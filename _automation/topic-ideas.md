@@ -671,16 +671,16 @@ described neutrally from its own site: no score or rank, it is not in scores.jso
 - [ ] state-income-tax-rates-2026 — State Income Tax Rates for 2026 — stats — stats (state revenue department/Tax Foundation sources) — dropped 2026-12-25 (not published): Tax Foundation's 2026 table is as of Feb. 11, 2026, and at least one state (Utah, Sept. 2026 law) later cut its rate retroactive to Jan. 1, 2026, so a 50-state table needs each state's rate re-checked against its revenue department; retry with per-state primary checks, or consider a 2027 version once January 2027 tables are out
 - [-] credit-card-foreign-transaction-fees — Foreign Transaction Fees: What Cards Charge Abroad — explainer — money-guides (credit) (CFPB/issuer sources) — skipped 2026-12-25: duplicate of published foreign-transaction-fees.html
 - [x] qualifying-surviving-spouse — Qualifying Surviving Spouse Filing Status — explainer — money-guides (taxes) (IRS Pub 501; check head-of-household-filing-status.html and married-filing-jointly-vs-separately.html first)
-- [ ] mortgage-rate-lock-extension — Rate Lock Extensions: Fees and When You Need One — explainer — money-guides (housing) (CFPB sources; check rate-lock-explained.html first; may overlap)
+- [-] mortgage-rate-lock-extension — Rate Lock Extensions: Fees and When You Need One — explainer — money-guides (housing) — skipped 2026-12-25: overlaps rate-lock-explained.html (extension fee section, takeaway and stat card)
 
 ## Added 2026-12-25 (check overlap with existing pages before claiming)
 
 - [x] irs-cp21b-notice — IRS CP21B Notice: Refund Due After Changes to Your Return — explainer — money-guides (taxes) (IRS sources; check irs-cp12-notice.html and irs-cp22a-notice.html first)
-- [ ] irs-cp24-notice — IRS CP24 Notice: Payment Discrepancy and a Refund — explainer — money-guides (taxes) (IRS sources; check irs-cp12-notice.html first)
-- [ ] irs-cp30-notice — IRS CP30 Notice: Estimated Tax Penalty Charged — explainer — money-guides (taxes) (IRS sources; check estimated-tax-payments.html first; may overlap)
+- [x] irs-cp24-notice — IRS CP24 Notice: Payment Discrepancy and a Refund — explainer — money-guides (taxes) (IRS sources; check irs-cp12-notice.html first)
+- [x] irs-cp30-notice — IRS CP30 Notice: Estimated Tax Penalty Charged — explainer — money-guides (taxes) (IRS sources; check estimated-tax-payments.html first; may overlap)
 - [ ] irs-cp42-notice — IRS CP42 Notice: Refund Applied to a Spouse's Debt — explainer — money-guides (taxes) (IRS sources; check treasury-offset-program.html and irs-cp49-notice.html first)
 - [ ] irs-cp45-notice — IRS CP45 Notice: Overpayment Not Applied to Next Year — explainer — money-guides (taxes) (IRS sources; check estimated-tax-payments.html first)
-- [ ] irs-cp13-notice — IRS CP13 Notice: Math Error Change With No Balance Due — explainer — money-guides (taxes) (IRS sources; check irs-cp11-notice.html and irs-cp12-notice.html first)
+- [x] irs-cp13-notice — IRS CP13 Notice: Math Error Change With No Balance Due — explainer — money-guides (taxes) (IRS sources; check irs-cp11-notice.html and irs-cp12-notice.html first)
 - [ ] irs-cp10-notice — IRS CP10 Notice: Change to Your Estimated Tax Carryover — explainer — money-guides (taxes) (IRS sources; check irs-cp12-notice.html first)
 - [ ] irs-cp60-notice — IRS CP60 Notice: Payments Moved to Another Account — explainer — money-guides (taxes) (IRS sources)
 - [ ] irs-letter-105c — IRS Letter 105C: Claim for Refund Disallowed — explainer — money-guides (taxes) (IRS/TAS sources; check how-to-amend-a-tax-return.html first)
