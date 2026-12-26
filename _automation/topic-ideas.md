@@ -691,9 +691,9 @@ described neutrally from its own site: no score or rank, it is not in scores.jso
 - [-] tax-on-unemployment-benefits — Are Unemployment Benefits Taxable? — explainer — money-guides (taxes) (IRS sources; check form-1099-g-explained.html first; may overlap) — skipped 2026-12-26: main query overlaps form-1099-g-explained.html (H2 "Is Unemployment Taxable?") and unemployment-benefits-by-state-2026.html (H2 "Taxes on Unemployment Benefits")
 - [-] credit-freeze-for-kids — How to Freeze a Child's Credit — how-to — money-guides (credit) (FTC/bureau sources; check how-to-freeze-your-credit.html first) — skipped 2026-12-26: overlaps how-to-freeze-your-credit.html (H2 "Freezing a Child's Credit" and FAQ "Can I freeze my child's credit?")
 - [x] card-skimming-scams — Card Skimming: How to Spot and Report It — explainer — money-guides (credit) (FBI/FTC/USDA SNAP sources) — published 2026-12-26
-- [ ] toll-text-scams — Unpaid Toll Text Scams: How to Spot Them — explainer — money-guides (budgeting) (FTC/FBI IC3 sources)
-- [ ] tech-support-scams — Tech Support Scams: Warning Signs and What to Do — explainer — money-guides (budgeting) (FTC/FBI IC3 sources)
-- [ ] gift-card-scams — Gift Card Scams: Why Scammers Ask for Gift Cards — explainer — money-guides (budgeting) (FTC sources)
+- [x] toll-text-scams — Unpaid Toll Text Scams: How to Spot Them — explainer — money-guides (budgeting) (FTC/FBI IC3 sources)
+- [x] tech-support-scams — Tech Support Scams: Warning Signs and What to Do — explainer — money-guides (budgeting) (FTC/FBI IC3 sources)
+- [x] gift-card-scams — Gift Card Scams: Why Scammers Ask for Gift Cards — explainer — money-guides (budgeting) (FTC sources)
 - [ ] utility-impostor-scams — Utility Impostor Scams: Shutoff Threats and Fake Bills — explainer — money-guides (budgeting) (FTC/state utility commission sources)
 
 ## Added 2026-12-25, second batch (check overlap with existing pages before claiming)
