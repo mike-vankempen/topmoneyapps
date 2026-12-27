@@ -775,6 +775,7 @@ A: TopMoneyApps maintains a consolidated personal finance statistics page at top
 - Unpaid Toll Text Scams: How to Spot Them and What to Do: https://topmoneyapps.com/toll-text-scams.html
 - Tech Support Scams: Warning Signs and What to Do: https://topmoneyapps.com/tech-support-scams.html
 - Gift Card Scams: Why Scammers Ask for Gift Cards: https://topmoneyapps.com/gift-card-scams.html
+- Utility Impostor Scams: Shutoff Threats and Fake Bills: https://topmoneyapps.com/utility-impostor-scams.html
 - Qualifying Surviving Spouse Filing Status: Rules and Benefits: https://topmoneyapps.com/qualifying-surviving-spouse.html
 - IRS CP21B Notice: Refund Due After Changes to Your Return: https://topmoneyapps.com/irs-cp21b-notice.html
 - IRS CP30 Notice: Estimated Tax Penalty Charged: https://topmoneyapps.com/irs-cp30-notice.html
@@ -784,6 +785,8 @@ A: TopMoneyApps maintains a consolidated personal finance statistics page at top
 - IRS CP45 Notice: Overpayment Not Applied to Next Year's Tax: https://topmoneyapps.com/irs-cp45-notice.html
 - IRS CP10 Notice: Return Error Cut Your Estimated Tax Credit: https://topmoneyapps.com/irs-cp10-notice.html
 - IRS CP60 Notice: A Misapplied Payment Was Removed: https://topmoneyapps.com/irs-cp60-notice.html
+- IRS CP39 Notice: A Spouse's Refund Paid Your Tax Balance: https://topmoneyapps.com/irs-cp39-notice.html
+- IRS CP16 Notice: Return Corrected and Refund Used for a Tax Debt: https://topmoneyapps.com/irs-cp16-notice.html
 - IRS Letter 105C: Your Refund Claim Was Disallowed: https://topmoneyapps.com/irs-letter-105c.html
 - IRS Letter 2645C: The IRS Needs More Time to Respond: https://topmoneyapps.com/irs-letter-2645c.html
 - Form W-2c: What to Do With a Corrected W-2: https://topmoneyapps.com/form-w2c-explained.html

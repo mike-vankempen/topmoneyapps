@@ -694,12 +694,12 @@ described neutrally from its own site: no score or rank, it is not in scores.jso
 - [x] toll-text-scams — Unpaid Toll Text Scams: How to Spot Them — explainer — money-guides (budgeting) (FTC/FBI IC3 sources)
 - [x] tech-support-scams — Tech Support Scams: Warning Signs and What to Do — explainer — money-guides (budgeting) (FTC/FBI IC3 sources)
 - [x] gift-card-scams — Gift Card Scams: Why Scammers Ask for Gift Cards — explainer — money-guides (budgeting) (FTC sources)
-- [ ] utility-impostor-scams — Utility Impostor Scams: Shutoff Threats and Fake Bills — explainer — money-guides (budgeting) (FTC/state utility commission sources)
+- [x] utility-impostor-scams — Utility Impostor Scams: Shutoff Threats and Fake Bills — explainer — money-guides (budgeting) (FTC/state utility commission sources) — published 2026-12-26
 
 ## Added 2026-12-25, second batch (check overlap with existing pages before claiming)
 
-- [ ] irs-cp39-notice — IRS CP39 Notice: Refund Applied to a Spouse's Balance Due — explainer — money-guides (taxes) (IRS sources; check irs-cp42-notice.html and injured-spouse-form-8379.html first)
-- [ ] irs-cp16-notice — IRS CP16 Notice: Return Corrected and Refund Applied to a Debt — explainer — money-guides (taxes) (IRS sources; check irs-cp12-notice.html and irs-cp49-notice.html first)
+- [x] irs-cp39-notice — IRS CP39 Notice: Refund Applied to a Spouse's Balance Due — explainer — money-guides (taxes) (IRS sources; check irs-cp42-notice.html and injured-spouse-form-8379.html first) — published 2026-12-26
+- [x] irs-cp16-notice — IRS CP16 Notice: Return Corrected and Refund Applied to a Debt — explainer — money-guides (taxes) (IRS sources; check irs-cp12-notice.html and irs-cp49-notice.html first) — published 2026-12-26
 - [ ] irs-cp44-notice — IRS CP44 Notice: Refund Delayed Because You May Owe — explainer — money-guides (taxes) (IRS sources; check irs-cp49-notice.html first)
 - [ ] irs-cp17-notice — IRS CP17 Notice: Refund of Excess Estimated Tax Credits — explainer — money-guides (taxes) (IRS sources; check irs-cp45-notice.html first)
 - [ ] irs-cp32a-notice — IRS CP32A Notice: Expired Refund Check — explainer — money-guides (taxes) (IRS sources; check how-to-check-your-tax-refund-status.html first)
