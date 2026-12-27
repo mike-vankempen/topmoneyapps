@@ -700,10 +700,10 @@ described neutrally from its own site: no score or rank, it is not in scores.jso
 
 - [x] irs-cp39-notice — IRS CP39 Notice: Refund Applied to a Spouse's Balance Due — explainer — money-guides (taxes) (IRS sources; check irs-cp42-notice.html and injured-spouse-form-8379.html first) — published 2026-12-26
 - [x] irs-cp16-notice — IRS CP16 Notice: Return Corrected and Refund Applied to a Debt — explainer — money-guides (taxes) (IRS sources; check irs-cp12-notice.html and irs-cp49-notice.html first) — published 2026-12-26
-- [ ] irs-cp44-notice — IRS CP44 Notice: Refund Delayed Because You May Owe — explainer — money-guides (taxes) (IRS sources; check irs-cp49-notice.html first)
-- [ ] irs-cp17-notice — IRS CP17 Notice: Refund of Excess Estimated Tax Credits — explainer — money-guides (taxes) (IRS sources; check irs-cp45-notice.html first)
-- [ ] irs-cp32a-notice — IRS CP32A Notice: Expired Refund Check — explainer — money-guides (taxes) (IRS sources; check how-to-check-your-tax-refund-status.html first)
-- [ ] irs-cp54b-notice — IRS CP54B Notice: Name and SSN Mismatch Delays Your Refund — explainer — money-guides (taxes) (IRS/SSA sources)
+- [x] irs-cp44-notice — IRS CP44 Notice: Refund Delayed Because You May Owe — explainer — money-guides (taxes) (IRS sources; check irs-cp49-notice.html first)
+- [-] irs-cp17-notice — IRS CP17 Notice: Refund of Excess Estimated Tax Credits — explainer — money-guides (taxes) (IRS sources; check irs-cp45-notice.html first) — skipped 2026-12-27: IRS has no Understanding your CP17 page (irs.gov/cp17 and the understanding-your-cp17-notice URL return 404); only primary source is a two-line IRM 21.3.1.6.13 entry (no action, refund in 4-6 weeks), and the only explainers found (H&R Block 2018, SuperMoney 2024) don't explain what 'unfrozen' excess ES credits are, so the cause can't be verified; not enough for an accurate page
+- [x] irs-cp32a-notice — IRS CP32A Notice: Expired Refund Check — explainer — money-guides (taxes) (IRS sources; check how-to-check-your-tax-refund-status.html first)
+- [x] irs-cp54b-notice — IRS CP54B Notice: Name and SSN Mismatch Delays Your Refund — explainer — money-guides (taxes) (IRS/SSA sources)
 - [ ] irs-cp30a-notice — IRS CP30A Notice: Estimated Tax Penalty Reduced or Removed — explainer — money-guides (taxes) (IRS sources; check irs-cp30-notice.html first; may overlap)
 - [ ] irs-cp23-notice — IRS CP23 Notice: Estimated Payment Mismatch and a Balance Due — explainer — money-guides (taxes) (IRS/TAS sources; check irs-cp24-notice.html first)
 - [ ] irs-cp25-notice — IRS CP25 Notice: Estimated Payment Mismatch, No Balance — explainer — money-guides (taxes) (IRS sources; check irs-cp24-notice.html first)

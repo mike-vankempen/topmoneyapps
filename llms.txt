@@ -786,6 +786,9 @@ A: TopMoneyApps maintains a consolidated personal finance statistics page at top
 - IRS CP10 Notice: Return Error Cut Your Estimated Tax Credit: https://topmoneyapps.com/irs-cp10-notice.html
 - IRS CP60 Notice: A Misapplied Payment Was Removed: https://topmoneyapps.com/irs-cp60-notice.html
 - IRS CP39 Notice: A Spouse's Refund Paid Your Tax Balance: https://topmoneyapps.com/irs-cp39-notice.html
+- IRS CP44 Notice: Refund Delayed Because You May Owe: https://topmoneyapps.com/irs-cp44-notice.html
+- IRS CP32A Notice: Your Refund Check Expired: https://topmoneyapps.com/irs-cp32a-notice.html
+- IRS CP54B Notice: Name and SSN Mismatch Holds Your Refund: https://topmoneyapps.com/irs-cp54b-notice.html
 - IRS CP16 Notice: Return Corrected and Refund Used for a Tax Debt: https://topmoneyapps.com/irs-cp16-notice.html
 - IRS Letter 105C: Your Refund Claim Was Disallowed: https://topmoneyapps.com/irs-letter-105c.html
 - IRS Letter 2645C: The IRS Needs More Time to Respond: https://topmoneyapps.com/irs-letter-2645c.html
