@@ -712,12 +712,12 @@ described neutrally from its own site: no score or rank, it is not in scores.jso
 - [ ] irs-cp22e-notice — IRS CP22E Notice: Balance Due After an Audit — explainer — money-guides (taxes) (IRS/TAS sources; check irs-cp22a-notice.html first)
 - [x] irs-cp14i-notice — IRS CP14I Notice: Balance Due on IRA or Retirement Plan Taxes — explainer — money-guides (taxes) (IRS sources; check form-5329-explained.html and irs-cp14-notice.html first)
 - [ ] irs-cp12m-notice — IRS CP12M Notice: Making Work Pay Credit Changed — explainer — money-guides (taxes) (IRS sources; confirm the notice is still issued before claiming)
-- [ ] irs-cp21c-notice — IRS CP21C Notice: Account Adjusted, Balance Zero — explainer — money-guides (taxes) (IRS sources; check irs-cp21b-notice.html first; may overlap)
+- [-] irs-cp21c-notice — IRS CP21C Notice: Account Adjusted, Balance Zero — explainer — money-guides (taxes) (IRS sources; check irs-cp21b-notice.html first; may overlap) — skipped 2026-12-27: IRS CP21C page is a few lines (changes made, balance zero, call if you disagree, 1040-X for further changes); irs-cp21b-notice.html already covers CP21C in its CP21A/CP21B/CP21C comparison table; a standalone page would be thin
 - [x] form-1099-ltc-explained — Form 1099-LTC: Long-Term Care and Accelerated Death Benefits — explainer — money-guides (taxes) (IRS Form 8853 sources)
-- [ ] form-843-explained — Form 843: How to Request a Refund or Penalty Abatement — explainer — money-guides (taxes) (IRS sources; check first-time-penalty-abatement.html first; may overlap)
+- [x] form-843-explained — Form 843: How to Request a Refund or Penalty Abatement — explainer — money-guides (taxes) (IRS sources; check first-time-penalty-abatement.html first; may overlap) — published 2026-12-27
 - [x] form-2848-power-of-attorney — Form 2848: Giving Someone Power of Attorney With the IRS — explainer — money-guides (taxes) (IRS sources; check how-to-choose-a-tax-preparer.html first)
-- [ ] form-8821-tax-information-authorization — Form 8821: Letting Someone See Your IRS Records — explainer — money-guides (taxes) (IRS sources; check form-2848 topic first)
-- [ ] schedule-8812-explained — Schedule 8812: Figuring the Child Tax Credit — explainer — money-guides (taxes) (IRS instructions; check child-tax-credit-2026.html first; may overlap)
+- [x] form-8821-tax-information-authorization — Form 8821: Letting Someone See Your IRS Records — explainer — money-guides (taxes) (IRS sources; check form-2848 topic first) — published 2026-12-27
+- [-] schedule-8812-explained — Schedule 8812: Figuring the Child Tax Credit — explainer — money-guides (taxes) (IRS instructions; check child-tax-credit-2026.html first; may overlap) — skipped 2026-12-27: overlaps child-tax-credit-2026.html (ACTC section with the Schedule 8812 worksheet, MAGI line 3, and 'How to Claim It' section on Schedule 8812)
 
 ## Added 2026-12-27
 
@@ -733,11 +733,11 @@ described neutrally from its own site: no score or rank, it is not in scores.jso
 - [ ] form-9465-installment-agreement — Form 9465: Requesting an IRS Installment Agreement — explainer — money-guides (taxes) (IRS sources; check irs-payment-plan.html first; may overlap)
 - [ ] form-4506-t-explained — Form 4506-T and 4506-C: Requesting a Tax Transcript for a Lender — explainer — money-guides (taxes) (IRS sources; check how-to-get-irs-tax-transcript.html first)
 - [ ] form-14039-identity-theft-affidavit — Form 14039: The IRS Identity Theft Affidavit — explainer — money-guides (taxes) (IRS/FTC sources; check what-to-do-after-identity-theft.html first)
-- [ ] form-8857-innocent-spouse — Form 8857: How to Request Innocent Spouse Relief — explainer — money-guides (taxes) (IRS sources; check irs-cp39-notice.html and irs-cp42-notice.html first)
-- [ ] form-8863-education-credits — Form 8863: Claiming the American Opportunity and Lifetime Learning Credits — explainer — money-guides (taxes) (IRS sources; check form-1098-t-explained.html first)
+- [-] form-8857-innocent-spouse — Form 8857: How to Request Innocent Spouse Relief — explainer — money-guides (taxes) (IRS sources; check irs-cp39-notice.html and irs-cp42-notice.html first) — skipped 2026-12-27: overlaps innocent-spouse-relief.html (Form 8857 is the filing form for that page's topic)
+- [-] form-8863-education-credits — Form 8863: Claiming the American Opportunity and Lifetime Learning Credits — explainer — money-guides (taxes) (IRS sources; check form-1098-t-explained.html first) — skipped 2026-12-27: overlaps education-tax-credits-2026.html (AOTC/LLC and Form 8863)
 - [ ] form-2441-explained — Form 2441: Claiming the Child and Dependent Care Credit — explainer — money-guides (taxes) (IRS sources; check child-and-dependent-care-credit-2026.html first; may overlap)
 - [ ] form-8880-explained — Form 8880: Claiming the Saver's Credit — explainer — money-guides (taxes) (IRS sources; check savers-credit.html first; may overlap)
-- [ ] form-8962-premium-tax-credit — Form 8962: Reconciling the Premium Tax Credit — explainer — money-guides (taxes) (IRS sources; check form-1095-a-explained.html first)
-- [ ] form-1310-refund-deceased-taxpayer — Form 1310: Claiming a Refund for Someone Who Died — explainer — money-guides (taxes) (IRS sources; grep "Form 1310" first: 3 pages mention it)
+- [-] form-8962-premium-tax-credit — Form 8962: Reconciling the Premium Tax Credit — explainer — money-guides (taxes) (IRS sources; check form-1095-a-explained.html first) — skipped 2026-12-27: overlaps premium-tax-credit.html and form-1095-a-explained.html ('How Form 1095-A Feeds Form 8962')
+- [x] form-1310-refund-deceased-taxpayer — Form 1310: Claiming a Refund for Someone Who Died — explainer — money-guides (taxes) (IRS sources; grep "Form 1310" first: 3 pages mention it) — published 2026-12-27 (other pages mention Form 1310 only in passing)
 - [ ] form-56-fiduciary-notice — Form 56: Notifying the IRS You Are an Executor or Trustee — explainer — money-guides (taxes) (IRS sources; check form-2848-power-of-attorney.html first)
 - [ ] form-8822-b-explained — Form 8822-B: Changing a Business Address or Responsible Party — explainer — money-guides (taxes) (IRS sources; check form-8822-change-of-address.html first)
