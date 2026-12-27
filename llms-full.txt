@@ -5272,6 +5272,33 @@ Summary: Explains the IRS CP24 notice (the IRS changed your return because the e
 Key facts: IRS CP24 page (reviewed Nov 30, 2026): verify all estimated payments and any prior-year amount applied; agree -> no response, correct your copy, remaining refund in 4-6 weeks if no other debts; disagree -> contact the number on the notice by the date shown; missing or misapplied payment or a payment you didn't make -> call with return and documents; erroneous refunds must be returned; other corrections need Form 1040-X. TAS CP 24 page (updated July 7, 2026): causes (payment not received or posted, applied to another year or taxpayer, amount mismatch); contact within 60 days; by mail include notice copy and allow 90+ days; TAS 877-777-4778. CP23: same mismatch with a balance due. Topic 161: return erroneous refund checks within 21 days; direct deposit -> bank ACH return and call 800-829-1040. Check online account before filing.
 Key FAQs: What does an IRS CP24 notice mean?; Do I need to respond to a CP24?; How long does a CP24 refund take?; Why did I get a CP24 if I don't pay estimated taxes?; What if the CP24 lists a payment I didn't make?
 
+### IRS CP30A Notice: Estimated Tax Penalty Reduced or Removed
+URL: https://topmoneyapps.com/irs-cp30a-notice.html
+Title: IRS CP30A Notice: Estimated Tax Penalty Reduced or Removed | TopMoneyApps
+Author: Mike Van Kempen
+Updated: December 2026
+Summary: Explains the IRS CP30A notice (the IRS reduced or removed the estimated tax penalty reported on your return because its calculation came out lower), why it happens, what to do if you agree or disagree, refunds and offsets, joint filers and how to avoid the penalty next year.
+Key facts: IRS CP30A page (reviewed Nov 30, 2026): penalty on return greater than penalty due per IRS records at processing; automatic waiver possible in federal disaster areas; disagree -> call number on notice with supporting info; balance due -> pay now; refunds can be offset for other federal taxes, child support, state taxes, other debts, or held for unfiled returns; joint filers each get a copy, pay once, refund issued once. IRM 3.14.1: CP30A = "ES Penalty Reduced or Removed Estimated Tax Penalty/Overpaid/Balance Due". Penalty based on underpayment amount, period, quarterly underpayment interest rates. Safe harbor: owe < $1,000, or paid 90% of current-year or 100% of prior-year tax (110% if prior-year AGI > $150,000, $75,000 MFS). Due dates April 15, June 15, Sept 15, Jan 15. Waivers: casualty/disaster/unusual circumstance; retired after 62 or disabled in tax year or prior year with reasonable cause.
+Key FAQs: What does an IRS CP30A notice mean?; Do I need to respond to a CP30A?; Why did the IRS remove my estimated tax penalty?; Why is my CP30A refund smaller than expected?; My spouse and I both got a CP30A. Do we pay twice?
+
+### IRS CP23 Notice: Estimated Payment Mismatch and a Balance Due
+URL: https://topmoneyapps.com/irs-cp23-notice.html
+Title: IRS CP23 Notice: Estimated Payment Mismatch and a Balance Due | TopMoneyApps
+Author: Mike Van Kempen
+Updated: December 2026
+Summary: Explains the IRS CP23 notice (the IRS changed your return because claimed estimated tax payments didn't match its records, leaving a balance due), common causes, how to compare payments, how to pay or set up a plan, how to disagree, penalties and interest, and how CP23 differs from CP24 and CP25.
+Key facts: IRS CP23 page (reviewed Nov 30, 2026): most common cause is an incorrect entry on the estimated tax line; verify listed payments and prior-year amount applied; agree -> pay by notice date or arrange payment plan, correct your copy; disagree -> contact by date shown; missing/misapplied payment -> call with return and documents; usually a late payment penalty if not paid in full; interest can't be reduced for reasonable cause or first-time relief but adjusts if tax/penalty reduced; misapplied payment fixed -> penalty and interest adjust automatically. TAS CP 23 (updated Sept 5, 2024): general guidance to contact within 60 days; by mail include notice copy, allow 30-60+ days; TAS 877-777-4778. IRM 3.14.1: CP23 balance due $5+, CP24 overpaid $1+, CP25 even balance; may contain math errors; PL 119-39 requires line numbers and IRC sections in math error explanations. Failure-to-pay penalty 0.5%/month up to 25%, 0.25% during approved plan if filed on time.
+Key FAQs: What does an IRS CP23 notice mean?; Why did I get a CP23 if I don't pay estimated taxes?; How long do I have to dispute a CP23?; Will I owe a penalty if I can't pay the CP23 in full?; What if the IRS missed a payment I made?
+
+### IRS CP27 Notice: You May Qualify for the EITC Without Children
+URL: https://topmoneyapps.com/irs-cp27-notice.html
+Title: IRS CP27 Notice: You May Qualify for the EITC Without Children | TopMoneyApps
+Author: Mike Van Kempen
+Updated: December 2026
+Summary: Explains the IRS CP27 notice (you may qualify for the Earned Income Tax Credit without a qualifying child but didn't claim it), who qualifies, how to complete and mail Form 15112, refund timing, credit amounts for tax years 2024-2026 and how CP27 differs from CP09.
+Key facts: IRS CP27 page (reviewed Nov 30, 2026): complete Form 15112; if eligible sign and mail in envelope provided, if not don't return it; refund in 6-8 weeks if no tax or other debts; denial -> explanation letter; no word after 8 weeks -> call 800-829-0922; lost envelope -> mail to address at top left of worksheet. Form 15112 (Rev. Feb 2026): four disqualifying statements (not in U.S. > 6 months, can be claimed as dependent, SSN card "Not Valid for Employment" for federal benefit, qualifying child of another person). No-child rules: age 25 to under 65, U.S. residence more than half the year, not a dependent. EITC max with no children: 2024 $632 (AGI $18,591 / $25,511 MFJ, investment income $11,600); 2025 $649 ($19,104 / $26,214, $11,950); 2026 $664 ($19,540 / $26,820, $12,200). IRM 3.14.1: CP27 = without qualifying children, CP09 = with (Form 15111). Schedule 3-A may be required from tax year 2026.
+Key FAQs: What does an IRS CP27 notice mean?; Do I have to respond to a CP27?; How long does a CP27 refund take?; How much is the EITC with no children?; I lost the CP27 envelope. Where do I mail Form 15112?
+
 ### IRS CP13 Notice: Return Corrected, No Balance Due
 URL: https://topmoneyapps.com/irs-cp13-notice.html
 Title: IRS CP13 Notice: Return Corrected, No Balance Due | TopMoneyApps
