@@ -806,6 +806,9 @@ A: TopMoneyApps maintains a consolidated personal finance statistics page at top
 - IRS CP2100 Notice: What Payers Must Do About Bad TINs: https://topmoneyapps.com/irs-cp2100-notice.html
 - IRS CP161 Notice: Your Business Has a Balance Due: https://topmoneyapps.com/irs-cp161-notice.html
 - IRS Letter 5747C: Verify Your Identity in Person: https://topmoneyapps.com/irs-letter-5747c.html
+- Form 9465: How to Request an IRS Payment Plan by Mail: https://topmoneyapps.com/form-9465-installment-agreement.html
+- Form 14039: How to Report Tax Identity Theft to the IRS: https://topmoneyapps.com/form-14039-identity-theft-affidavit.html
+- Form 56: How to Tell the IRS You're an Executor or Trustee: https://topmoneyapps.com/form-56-fiduciary-notice.html
 - Card Skimming: How to Spot a Skimmer and What to Do: https://topmoneyapps.com/card-skimming-scams.html
 
 ## Full Content Index
