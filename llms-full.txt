@@ -5631,3 +5631,30 @@ Updated: December 2026
 Summary: Explains the IRS CP79 notice, sent after an audit denied the EITC, child tax credits, credit for other dependents or AOTC: when Form 8862 is required, exceptions, CP79A and CP79B bans and audit reconsideration.
 Key facts: IRS CP79 page (reviewed Nov. 30, 2026): no action needed now; attach Form 8862 to claim credits in the future; credits are EITC, AOTC, CTC, ACTC, Refundable CTC, ODC; EITC without qualifying children can be claimed without Form 8862; disagree by audit reconsideration. CP79A: 2-year ban for reckless or intentional disregard; CP79B: 10-year ban for fraud. Form 8862 instructions (Rev. December 2025): required after EITC (after 1996) or CTC/ACTC/ODC/AOTC (after 2015) reduced or disallowed for reasons other than math or clerical error; exceptions; ban appeal; e-filed returns claiming credit during a ban rejected; valid SSN required for CTC/ACTC from tax year 2025; no refunds before mid-February for EITC/ACTC returns. Pub 3598 (Rev. 11-2023): audit reconsideration reasons, Form 12661, Form 1040-X if paid in full.
 Key FAQs: What does an IRS CP79 notice mean?; Do I need to respond to a CP79?; What is the difference between CP79, CP79A and CP79B?; Can I claim the EITC without a child after a CP79?; What if I disagree with the audit behind my CP79?
+
+### IRS CP74 Notice: You're Recertified for the EITC and Credits
+URL: https://topmoneyapps.com/irs-cp74-notice.html
+Title: IRS CP74 Notice: You're Recertified for the EITC and Credits | TopMoneyApps
+Author: Mike Van Kempen
+Updated: December 2026
+Summary: Explains the IRS CP74 notice, sent when the IRS accepts a Form 8862 and recertifies you for the EITC, child tax credits, credit for other dependents or AOTC: what to do, refund timing, which credits are covered and when Form 8862 is needed again.
+Key facts: IRS CP74 page (reviewed Dec. 2, 2026): IRS reviewed Form 8862 and you showed eligibility; no action needed; refund within 6 weeks if no other taxes or debts; credits may include EITC, AOTC, CTC, ACTC, ODC; reviewed only because denied in an earlier audit. IRS denied-credit page (Dec. 7, 2026): no Form 8862 needed with next return after a CP74 saying you were recertified; 2-/10-year bans; 20% erroneous claim penalty. Sample CP74 lists credits that no longer need Form 8862 and any that still do (AOTC in the sample). Form 8862 instructions (Rev. 12/2025): form required again if a credit is later reduced or disallowed for a non-math/clerical reason; no refunds before mid-February for EITC/ACTC returns.
+Key FAQs: What does an IRS CP74 notice mean?; Do I need to respond to a CP74?; When will I get my refund after a CP74?; Do I need to file Form 8862 again after a CP74?; Can I lose recertification?
+
+### IRS Letter 2802C: Fix Your W-4 Before a Lock-In Letter
+URL: https://topmoneyapps.com/irs-letter-2802c.html
+Title: IRS Letter 2802C: Fix Your W-4 Before a Lock-In Letter | TopMoneyApps
+Author: Mike Van Kempen
+Updated: December 2026
+Summary: Explains IRS Letter 2802C, the Withholding Compliance Program's self-correct letter: how to fix your W-4, what lock-in Letters 2800C and 2801C do, the timeline to request a change, the $500 false W-4 penalty and release from the program.
+Key facts: IRS 2802C page (reviewed Dec. 4, 2026): withholding doesn't comply with IRS guidelines; self-correcting letter; use Tax Withholding Estimator and give employer a new W-4; no IRS action needed; disregard if already corrected. Lock-in: Letter 2800C to employer, 2801C to employee, mailed together; employer must disregard W-4s that decrease withholding but honor increases. IRM 5.19.11: respond within 30 days to request modification; lock-in starts first pay period ending on or after 60 days from letter date; $500 IRC 6682 penalty for false W-4; exempt W-4 generally expires Feb. 15; release letters 2809C/2813C. 2801C contacts: 855-839-2235, fax 855-202-8300, Andover MA. Release request after 3 consecutive years of timely filing and payment.
+Key FAQs: What is IRS Letter 2802C?; Do I have to respond to the IRS about Letter 2802C?; What is a lock-in letter?; How long before a lock-in takes effect?; Can I get out of the Withholding Compliance Program?
+
+### Form 8938: Who Must Report Foreign Financial Assets
+URL: https://topmoneyapps.com/form-8938-explained.html
+Title: Form 8938: Who Must Report Foreign Financial Assets | TopMoneyApps
+Author: Mike Van Kempen
+Updated: December 2026
+Summary: Explains IRS Form 8938, Statement of Specified Foreign Financial Assets: who must file, reporting thresholds for U.S. residents and people living abroad, which assets count and don't, valuation, duplicative reporting, penalties and how it differs from the FBAR.
+Key facts: Instructions for Form 8938 (Rev. December 2026, continuous use): thresholds more than $50,000 last day/$75,000 any time (unmarried or MFS, in U.S.), $100,000/$150,000 (MFJ, in U.S.), $200,000/$300,000 and $400,000/$600,000 abroad; abroad = bona fide resident for a full tax year or 330 full days in 12 months; no Form 8938 if no return required; attach to return; Treasury Fiscal Service year-end exchange rate; duplicative reporting for Forms 3520, 5471, 8621, 8865; $10,000 penalty plus up to $50,000 after 90 days from notice; 40% accuracy penalty (75% fraud); statute open until 3 years after information furnished; 6 years if over $5,000 omitted. IRS Q&A: directly held foreign real estate, currency, collectibles, gold and foreign social security not reported; U.S.-institution accounts (IRAs, 401(k)s, U.S. mutual funds) not reported; file 1040-X with Form 8938 if omitted. FBAR is separate ($10,000 aggregate, filed with FinCEN).
+Key FAQs: What is the Form 8938 threshold for 2026?; Do I have to file Form 8938 if I don't have to file a tax return?; Do I report my foreign house on Form 8938?; Do I need to file both Form 8938 and the FBAR?; What is the penalty for not filing Form 8938?
