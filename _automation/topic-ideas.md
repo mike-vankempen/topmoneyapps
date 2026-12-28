@@ -741,3 +741,27 @@ described neutrally from its own site: no score or rank, it is not in scores.jso
 - [x] form-1310-refund-deceased-taxpayer — Form 1310: Claiming a Refund for Someone Who Died — explainer — money-guides (taxes) (IRS sources; grep "Form 1310" first: 3 pages mention it) — published 2026-12-27 (other pages mention Form 1310 only in passing)
 - [x] form-56-fiduciary-notice — Form 56: Notifying the IRS You Are an Executor or Trustee — explainer — money-guides (taxes) (IRS sources; check form-2848-power-of-attorney.html first) — published 2026-12-28 (executor-of-estate-duties.html mentions Form 56 only in passing)
 - [-] form-8822-b-explained — Form 8822-B: Changing a Business Address or Responsible Party — explainer — money-guides (taxes) (IRS sources; check form-8822-change-of-address.html first) — skipped 2026-12-28: overlaps form-8822-change-of-address.html (H2 "Changing a Business Address: Form 8822-B")
+
+## Added 2026-12-28 (check overlap with existing pages before claiming)
+
+- [x] fbar-explained — FBAR Explained: Who Must File FinCEN Form 114 — explainer — money-guides (taxes) (IRS/FinCEN sources) — published 2026-12-28
+- [x] irs-cp508c-notice — IRS CP508C Notice: Your Tax Debt and Your Passport — explainer — money-guides (taxes) (IRS/TAS sources; irs-cp504-notice.html has a short passport section) — published 2026-12-28
+- [x] irs-cp91-notice — IRS CP91 Notice: Levy on Up to 15% of Social Security — explainer — money-guides (taxes) (IRS/IRM 5.11.7 sources; check irs-cp90-notice.html first) — published 2026-12-28
+- [ ] irs-cp57-notice — IRS CP57 Notice: Payment Returned for Insufficient Funds — explainer — money-guides (taxes) (IRS has no "Understanding your CP57" page as of 2026-12-28; needs IRM or other primary source)
+- [ ] irs-letter-950 — IRS Letter 950: The 30-Day Letter After an Audit — explainer — money-guides (taxes) (IRS/TAS sources; check irs-cp3219a-notice.html first)
+- [ ] irs-letter-2205 — IRS Letter 2205: Your Return Has Been Selected for Audit — explainer — money-guides (taxes) (IRS/TAS sources)
+- [ ] irs-cp79-notice — IRS CP79 Notice: Banned From Claiming the EITC — explainer — money-guides (taxes) (IRS sources; check irs-cp75-notice.html first)
+- [ ] irs-cp74-notice — IRS CP74 Notice: You're Recertified for the EITC — explainer — money-guides (taxes) (IRS sources; check irs-cp75-notice.html first; may overlap)
+- [ ] irs-letter-2802c — IRS Letter 2802C: W-4 Withholding Lock-In Letter — explainer — money-guides (taxes) (IRS sources; check w4-form-explained.html first)
+- [ ] form-8938-explained — Form 8938: Reporting Specified Foreign Financial Assets — explainer — money-guides (taxes) (IRS instructions; check fbar-explained.html first; may overlap)
+- [ ] minimum-wage-increases-2027 — State Minimum Wage Increases for 2027 — stats — stats (DOL/state labor department sources; check minimum-wage-by-state-2026.html first)
+- [ ] social-security-earnings-test-2027 — Social Security Earnings Test Limits for 2027 — explainer — money-guides (planning) (SSA sources; check social-security-cola-2027.html first; may overlap)
+- [ ] estate-tax-exemption-2027 — Estate Tax Exemption for 2027 — explainer — money-guides (planning) (IRS sources; check estate-tax-exemption-2026.html first)
+- [ ] form-8283-noncash-donations — Form 8283: Reporting Noncash Charitable Donations — explainer — money-guides (taxes) (IRS instructions; check car-donation-tax-deduction.html first)
+- [ ] form-1040-sr-explained — Form 1040-SR: The Tax Return for Seniors — explainer — money-guides (taxes) (IRS sources)
+- [ ] irs-cp08-notice — IRS CP08 Notice: You May Qualify for the Additional Child Tax Credit — explainer — money-guides (taxes) (IRS sources; check irs-cp09-notice.html and child-tax-credit-2026.html first)
+- [ ] irs-cp62-notice — IRS CP62 Notice: Payment Applied to Your Account — explainer — money-guides (taxes) (IRS sources; check irs-cp60-notice.html first)
+- [ ] irs-letter-4364c — IRS Letter 4364C: Amended Return or Adjustment Accepted — explainer — money-guides (taxes) (IRS/TAS sources; check how-to-amend-a-tax-return.html first)
+- [ ] irs-cp259-notice — IRS CP259 Notice: Business Return Not Filed — explainer — money-guides (taxes) (IRS sources; check irs-cp59-notice.html first)
+- [ ] irs-letter-1058 — IRS Letter 1058 (LT11): Final Notice of Intent to Levy — explainer — money-guides (taxes) (IRS sources; check irs-cp504-notice.html and irs-cp90-notice.html first; may overlap)
+- [ ] schedule-b-explained — Schedule B: Reporting Interest, Dividends and Foreign Accounts — explainer — money-guides (taxes) (IRS instructions; check form-1099-div-explained.html and fbar-explained.html first)
