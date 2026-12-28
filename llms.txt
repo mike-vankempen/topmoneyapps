@@ -812,6 +812,9 @@ A: TopMoneyApps maintains a consolidated personal finance statistics page at top
 - IRS CP508C Notice: Your Tax Debt and Your Passport: https://topmoneyapps.com/irs-cp508c-notice.html
 - IRS CP91 Notice: Levy on Up to 15% of Social Security: https://topmoneyapps.com/irs-cp91-notice.html
 - FBAR Explained: Who Must File FinCEN Form 114: https://topmoneyapps.com/fbar-explained.html
+- IRS Letter 950: The 30-Day Letter After a Field Audit: https://topmoneyapps.com/irs-letter-950.html
+- IRS Letter 2205: Your Return Was Selected for Audit: https://topmoneyapps.com/irs-letter-2205.html
+- IRS CP79 Notice: Form 8862 Needed to Claim Credits Again: https://topmoneyapps.com/irs-cp79-notice.html
 - Card Skimming: How to Spot a Skimmer and What to Do: https://topmoneyapps.com/card-skimming-scams.html
 
 ## Full Content Index

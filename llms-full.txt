@@ -5604,3 +5604,30 @@ Updated: December 2026
 Summary: Explains the Report of Foreign Bank and Financial Accounts (FBAR, FinCEN Form 114): who must file, the $10,000 aggregate test, exceptions, what counts as a foreign account, deadlines, e-filing, recordkeeping, penalties and how it differs from Form 8938.
 Key facts: IRS FBAR page (reviewed July 30, 2026): U.S. persons with financial interest in or signature authority over foreign accounts with aggregate value over $10,000 at any time in the calendar year; taxable income irrelevant; exceptions (IRA, retirement plan, government, military banking, trust beneficiary, correspondent accounts, consolidated FBAR, spouse with Form 114a); due April 15, automatic extension to Oct. 15; e-file via BSA E-Filing, not with tax return; keep records 5 years; hotline 866-270-0733. FinCEN: individuals file without registering; CPAs/attorneys/EAs register as institutions. IRS 8938 comparison (Sept. 19, 2026): cumulative $10,000 example; asset chart; max value from statements converted at year-end rate; Form 8938 thresholds $50,000/$75,000 single in U.S., $100,000/$150,000 joint, $200,000/$300,000 and $400,000/$600,000 abroad; 8938 penalty up to $10,000 plus up to $60,000. 2026 Schedule B instructions: line 7a yes even if FBAR not required; civil penalty up to $16,536; willful up to greater of $165,353 or 50% of balance; inflation-adjusted.
 Key FAQs: Who has to file an FBAR?; When is the FBAR due?; Do I file the FBAR with my tax return?; Do I need to file an FBAR if my account didn't earn income?; What is the penalty for not filing an FBAR?
+
+### IRS Letter 950: The 30-Day Letter After a Field Audit
+URL: https://topmoneyapps.com/irs-letter-950.html
+Title: IRS Letter 950: The 30-Day Letter After a Field Audit | TopMoneyApps
+Author: Mike Van Kempen
+Updated: December 2026
+Summary: Explains IRS Letter 950, the 30-Day Letter-Straight Deficiency sent after an unagreed field audit: what comes with it, how to agree or protest to Appeals, extensions, the statute of limitations and the notice of deficiency.
+Key facts: IRS appeal letters page (reviewed July 16, 2026): Letter 950 used for unagreed straight deficiency, overassessment or mixed cases; sign agreement or protest to the sending office within 30 days. IRM 4.10.8 (effective Aug. 28, 2025): Letter 950 for field exam, Letter 915 office exam, 950-B bankruptcy, 950-F overassessment/no-change with adjustments, 950-Z LB&I; includes exam report (Form 4549-A, Form 870 waiver for individuals) and Pub 3498; 240+ days on statute gets 30-day letter, fewer gets Letter 5153 with 10 days; extensions for reasonable circumstances, normally up to 30 days. Pub 3498 (Rev. 5-2025): small case request $25,000 or less per period (Form 12203), formal protest above; Appeals needs 365 days on ASED; 90-day letter, 150 days outside U.S.; agreed balance under $100,000 paid within 21 calendar days (10 business days at $100,000+) avoids more interest/penalties; 6603 deposit. Pub 5: formal protest contents and penalties of perjury statement.
+Key FAQs: What is IRS Letter 950?; How long do I have to respond to Letter 950?; What is the difference between Letter 950 and Letter 525?; Do I need a formal written protest?; What happens if I ignore Letter 950?
+
+### IRS Letter 2205: Your Return Was Selected for Audit
+URL: https://topmoneyapps.com/irs-letter-2205.html
+Title: IRS Letter 2205: Your Return Was Selected for Audit | TopMoneyApps
+Author: Mike Van Kempen
+Updated: December 2026
+Summary: Explains IRS Letter 2205, the initial contact letter for an in-person field audit: Letter 2205 vs. 2205-A, the 14-day response window, the first call, representation, records and how audits end.
+Key facts: IRM 4.10.2 (effective Aug. 28, 2025): revenue agents use Letter 2205 (no issues listed) or 2205-A (issues listed), 2205-D for partnerships; allow 14 calendar days including mailing; mailed with Pub 1 and Notice 609; separate letters to joint filers; confirmation Letter 3253/3254 with Form 4564; at least 10 business days to get a representative; office exam letters 2202 and 3572. IRS audits page (reviewed Dec. 9, 2026): notified by mail, no audit started by phone; field audit at home, business or representative office; returns filed in last 3 years, usually no more than 6; keep records 3 years. Pub 3498 (Rev. 5-2025): no change, agreed or unagreed outcomes; representation rights; 6603 deposit stops interest.
+Key FAQs: What is IRS Letter 2205?; How long do I have to respond to Letter 2205?; What is the difference between Letter 2205 and 2205-A?; Where does a field audit take place?; Can I have someone else handle the audit?
+
+### IRS CP79 Notice: Form 8862 Needed to Claim Credits Again
+URL: https://topmoneyapps.com/irs-cp79-notice.html
+Title: IRS CP79 Notice: Form 8862 Needed to Claim Credits Again | TopMoneyApps
+Author: Mike Van Kempen
+Updated: December 2026
+Summary: Explains the IRS CP79 notice, sent after an audit denied the EITC, child tax credits, credit for other dependents or AOTC: when Form 8862 is required, exceptions, CP79A and CP79B bans and audit reconsideration.
+Key facts: IRS CP79 page (reviewed Nov. 30, 2026): no action needed now; attach Form 8862 to claim credits in the future; credits are EITC, AOTC, CTC, ACTC, Refundable CTC, ODC; EITC without qualifying children can be claimed without Form 8862; disagree by audit reconsideration. CP79A: 2-year ban for reckless or intentional disregard; CP79B: 10-year ban for fraud. Form 8862 instructions (Rev. December 2025): required after EITC (after 1996) or CTC/ACTC/ODC/AOTC (after 2015) reduced or disallowed for reasons other than math or clerical error; exceptions; ban appeal; e-filed returns claiming credit during a ban rejected; valid SSN required for CTC/ACTC from tax year 2025; no refunds before mid-February for EITC/ACTC returns. Pub 3598 (Rev. 11-2023): audit reconsideration reasons, Form 12661, Form 1040-X if paid in full.
+Key FAQs: What does an IRS CP79 notice mean?; Do I need to respond to a CP79?; What is the difference between CP79, CP79A and CP79B?; Can I claim the EITC without a child after a CP79?; What if I disagree with the audit behind my CP79?

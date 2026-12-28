@@ -748,9 +748,9 @@ described neutrally from its own site: no score or rank, it is not in scores.jso
 - [x] irs-cp508c-notice — IRS CP508C Notice: Your Tax Debt and Your Passport — explainer — money-guides (taxes) (IRS/TAS sources; irs-cp504-notice.html has a short passport section) — published 2026-12-28
 - [x] irs-cp91-notice — IRS CP91 Notice: Levy on Up to 15% of Social Security — explainer — money-guides (taxes) (IRS/IRM 5.11.7 sources; check irs-cp90-notice.html first) — published 2026-12-28
 - [ ] irs-cp57-notice — IRS CP57 Notice: Payment Returned for Insufficient Funds — explainer — money-guides (taxes) (IRS has no "Understanding your CP57" page as of 2026-12-28; needs IRM or other primary source)
-- [ ] irs-letter-950 — IRS Letter 950: The 30-Day Letter After an Audit — explainer — money-guides (taxes) (IRS/TAS sources; check irs-cp3219a-notice.html first)
-- [ ] irs-letter-2205 — IRS Letter 2205: Your Return Has Been Selected for Audit — explainer — money-guides (taxes) (IRS/TAS sources)
-- [ ] irs-cp79-notice — IRS CP79 Notice: Banned From Claiming the EITC — explainer — money-guides (taxes) (IRS sources; check irs-cp75-notice.html first)
+- [x] irs-letter-950 — IRS Letter 950: The 30-Day Letter After an Audit — explainer — money-guides (taxes) (IRS/TAS sources; check irs-cp3219a-notice.html first)
+- [x] irs-letter-2205 — IRS Letter 2205: Your Return Has Been Selected for Audit — explainer — money-guides (taxes) (IRS/TAS sources)
+- [x] irs-cp79-notice — IRS CP79 Notice: Banned From Claiming the EITC (published as "Form 8862 Needed to Claim Credits Again": CP79 is the recertification notice; CP79A/CP79B are the bans) — explainer — money-guides (taxes) (IRS sources; check irs-cp75-notice.html first)
 - [ ] irs-cp74-notice — IRS CP74 Notice: You're Recertified for the EITC — explainer — money-guides (taxes) (IRS sources; check irs-cp75-notice.html first; may overlap)
 - [ ] irs-letter-2802c — IRS Letter 2802C: W-4 Withholding Lock-In Letter — explainer — money-guides (taxes) (IRS sources; check w4-form-explained.html first)
 - [ ] form-8938-explained — Form 8938: Reporting Specified Foreign Financial Assets — explainer — money-guides (taxes) (IRS instructions; check fbar-explained.html first; may overlap)
