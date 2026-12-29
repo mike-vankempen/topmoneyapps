@@ -771,11 +771,11 @@ described neutrally from its own site: no score or rank, it is not in scores.jso
 - [x] irs-interest-rates-2027 — IRS Interest Rates for 2027: 8% on Unpaid Taxes in Q1 — explainer — money-guides (taxes) (IRS sources; update when the Q2 2027 rate is announced) — published 2026-12-29
 - [x] fsa-contribution-limits-2027 — FSA Contribution Limits for 2027 — explainer — money-guides (taxes) (Rev. Proc. 2026-35) — published 2026-12-29
 - [x] earned-income-tax-credit-2027 — Earned Income Tax Credit 2027: Amounts and Income Limits — explainer — money-guides (taxes) (Rev. Proc. 2026-35; check earned-income-tax-credit-2026.html first) — published 2026-12-29
-- [ ] child-tax-credit-2027 — Child Tax Credit 2027: $2,300 and Income Limits — explainer — money-guides (taxes) (Rev. Proc. 2026-35; check child-tax-credit-2026.html and tax-brackets-2027.html first)
-- [ ] adoption-tax-credit-2027 — Adoption Tax Credit 2027: $18,250 Maximum — explainer — money-guides (taxes) (Rev. Proc. 2026-35; check adoption-tax-credit-2026.html first)
-- [ ] alternative-minimum-tax-2027 — Alternative Minimum Tax 2027: Exemptions and Phase-Outs — explainer — money-guides (taxes) (Rev. Proc. 2026-35; check alternative-minimum-tax-2026.html first)
-- [ ] kiddie-tax-2027 — Kiddie Tax 2027 Thresholds — explainer — money-guides (taxes) (Rev. Proc. 2026-35; check kiddie-tax-2026.html first)
+- [x] child-tax-credit-2027 — Child Tax Credit 2027: $2,300 and Income Limits — explainer — money-guides (taxes) (Rev. Proc. 2026-35; check child-tax-credit-2026.html and tax-brackets-2027.html first)
+- [-] adoption-tax-credit-2027 — Adoption Tax Credit 2027: $18,250 Maximum — explainer — money-guides (taxes) (Rev. Proc. 2026-35; check adoption-tax-credit-2026.html first) — skipped 2026-12-29: overlaps adoption-tax-credit-2026.html ("2026 and 2027 Adoption Credit Amounts" section)
+- [x] alternative-minimum-tax-2027 — Alternative Minimum Tax 2027: Exemptions and Phase-Outs — explainer — money-guides (taxes) (Rev. Proc. 2026-35; check alternative-minimum-tax-2026.html first)
+- [-] kiddie-tax-2027 — Kiddie Tax 2027 Thresholds — explainer — money-guides (taxes) (Rev. Proc. 2026-35; check kiddie-tax-2026.html first) — skipped 2026-12-29: overlaps kiddie-tax-2026.html ("2026 and 2027 Kiddie Tax Amounts" section, 2027 FAQ)
 - [ ] irs-mileage-rate-2027 — IRS Standard Mileage Rates for 2027 — explainer — money-guides (taxes) (IRS had not announced 2027 rates as of 2026-12-29; check irs-mileage-rate-2026.html "What About 2027?" section)
 - [ ] commuter-benefits-2027 — Commuter Benefits 2027: $350 Transit and Parking Limits — explainer — money-guides (taxes) (Rev. Proc. 2026-35 sec. .18, Pub 15-B; check fsa-contribution-limits-2027.html first; may be thin)
-- [ ] foreign-earned-income-exclusion-2027 — Foreign Earned Income Exclusion 2027: $137,300 — explainer — money-guides (taxes) (Rev. Proc. 2026-35, Pub 54)
+- [x] foreign-earned-income-exclusion-2027 — Foreign Earned Income Exclusion 2027: $137,300 — explainer — money-guides (taxes) (Rev. Proc. 2026-35, Pub 54)
 - [ ] educational-assistance-exclusion — Employer Educational Assistance: $5,400 Tax-Free for 2027 — explainer — money-guides (taxes) (Rev. Proc. 2026-35 sec. .17, Pub 15-B, Pub 970)
