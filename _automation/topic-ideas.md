@@ -721,8 +721,8 @@ described neutrally from its own site: no score or rank, it is not in scores.jso
 
 ## Added 2026-12-27
 
-- [ ] irs-cp21i-notice — IRS CP21I Notice: IRA Tax Account Adjusted — explainer — money-guides (taxes) (IRS sources; check irs-cp14i-notice.html first)
-- [ ] irs-cp22i-notice — IRS CP22I Notice: IRA Tax Change With a Balance Due — explainer — money-guides (taxes) (IRS sources; check irs-cp14i-notice.html first)
+- [-] irs-cp21i-notice — IRS CP21I Notice: IRA Tax Account Adjusted — explainer — money-guides (taxes) (IRS sources; check irs-cp14i-notice.html first) — skipped 2026-12-29: IRS CP21I page is a short generic adjustment page (nearly identical to CP22I) and the IRA tax causes overlap irs-cp14i-notice.html (missed RMD / excess contribution sections)
+- [-] irs-cp22i-notice — IRS CP22I Notice: IRA Tax Change With a Balance Due — explainer — money-guides (taxes) (IRS sources; check irs-cp14i-notice.html first) — skipped 2026-12-29: IRS CP22I page is a short generic adjustment page (nearly identical to CP21I) and the IRA tax causes overlap irs-cp14i-notice.html
 - [x] irs-cp2100-notice — IRS CP2100 Notice: Backup Withholding Notice for Payers — explainer — money-guides (taxes) (IRS sources; check w9-form-explained.html first)
 - [-] irs-cp71c-notice — IRS CP71C Notice: Annual Reminder of a Balance Due — explainer — money-guides (taxes) (IRS sources; check irs-cp71-notice.html first; may overlap) — skipped 2026-12-27: covered by irs-cp71-notice.html (CP71C reminder, payment plan/CNC FAQ)
 - [x] irs-cp161-notice — IRS CP161 Notice: Business Balance Due — explainer — money-guides (taxes) (IRS sources)
@@ -776,6 +776,7 @@ described neutrally from its own site: no score or rank, it is not in scores.jso
 - [x] alternative-minimum-tax-2027 — Alternative Minimum Tax 2027: Exemptions and Phase-Outs — explainer — money-guides (taxes) (Rev. Proc. 2026-35; check alternative-minimum-tax-2026.html first)
 - [-] kiddie-tax-2027 — Kiddie Tax 2027 Thresholds — explainer — money-guides (taxes) (Rev. Proc. 2026-35; check kiddie-tax-2026.html first) — skipped 2026-12-29: overlaps kiddie-tax-2026.html ("2026 and 2027 Kiddie Tax Amounts" section, 2027 FAQ)
 - [ ] irs-mileage-rate-2027 — IRS Standard Mileage Rates for 2027 — explainer — money-guides (taxes) (IRS had not announced 2027 rates as of 2026-12-29; check irs-mileage-rate-2026.html "What About 2027?" section)
-- [ ] commuter-benefits-2027 — Commuter Benefits 2027: $350 Transit and Parking Limits — explainer — money-guides (taxes) (Rev. Proc. 2026-35 sec. .18, Pub 15-B; check fsa-contribution-limits-2027.html first; may be thin)
+- [x] commuter-benefits-2027 — Commuter Benefits 2027: $350 Transit and Parking Limits — explainer — money-guides (taxes) (Rev. Proc. 2026-35 sec. .18, Pub 15-B; check fsa-contribution-limits-2027.html first; may be thin) — published 2026-12-29
 - [x] foreign-earned-income-exclusion-2027 — Foreign Earned Income Exclusion 2027: $137,300 — explainer — money-guides (taxes) (Rev. Proc. 2026-35, Pub 54)
-- [ ] educational-assistance-exclusion — Employer Educational Assistance: $5,400 Tax-Free for 2027 — explainer — money-guides (taxes) (Rev. Proc. 2026-35 sec. .17, Pub 15-B, Pub 970)
+- [x] educational-assistance-exclusion — Employer Educational Assistance: $5,400 Tax-Free for 2027 — explainer — money-guides (taxes) (Rev. Proc. 2026-35 sec. .17, Pub 15-B, Pub 970) — published 2026-12-29 as educational-assistance-exclusion-2027
+- [x] qsehra-limits-2027 — QSEHRA Limits 2027: $6,700 Self-Only and $13,550 Family — explainer — money-guides (insurance) (Rev. Proc. 2026-35 sec. .68, Notice 2017-67; check hra-vs-hsa.html and ichra-explained.html first) — published 2026-12-29
