@@ -821,6 +821,9 @@ A: TopMoneyApps maintains a consolidated personal finance statistics page at top
 - Form 8938: Who Must Report Foreign Financial Assets: https://topmoneyapps.com/form-8938-explained.html
 - Form 1040-SR: The Tax Return for Seniors Explained: https://topmoneyapps.com/form-1040-sr-explained.html
 - Form 8283: How to Report Noncash Charitable Donations: https://topmoneyapps.com/form-8283-noncash-donations.html
+- IRS CP08 Notice: Claiming the Additional Child Tax Credit: https://topmoneyapps.com/irs-cp08-notice.html
+- IRS CP259 Notice: Your Business Tax Return Wasn't Filed: https://topmoneyapps.com/irs-cp259-notice.html
+- Schedule B: Reporting Interest, Dividends and Foreign Accounts: https://topmoneyapps.com/schedule-b-explained.html
 - Card Skimming: How to Spot a Skimmer and What to Do: https://topmoneyapps.com/card-skimming-scams.html
 
 ## Full Content Index

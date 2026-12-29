@@ -759,9 +759,9 @@ described neutrally from its own site: no score or rank, it is not in scores.jso
 - [x] estate-tax-exemption-2027 — Estate Tax Exemption for 2027 — explainer — money-guides (planning) (IRS sources; check estate-tax-exemption-2026.html first)
 - [x] form-8283-noncash-donations — Form 8283: Reporting Noncash Charitable Donations — explainer — money-guides (taxes) (IRS instructions; check car-donation-tax-deduction.html first)
 - [x] form-1040-sr-explained — Form 1040-SR: The Tax Return for Seniors — explainer — money-guides (taxes) (IRS sources)
-- [ ] irs-cp08-notice — IRS CP08 Notice: You May Qualify for the Additional Child Tax Credit — explainer — money-guides (taxes) (IRS sources; check irs-cp09-notice.html and child-tax-credit-2026.html first)
+- [x] irs-cp08-notice — IRS CP08 Notice: You May Qualify for the Additional Child Tax Credit — explainer — money-guides (taxes) (IRS sources; check irs-cp09-notice.html and child-tax-credit-2026.html first) — published 2026-12-29
 - [ ] irs-cp62-notice — IRS CP62 Notice: Payment Applied to Your Account — explainer — money-guides (taxes) (IRS sources; check irs-cp60-notice.html first)
 - [ ] irs-letter-4364c — IRS Letter 4364C: Amended Return or Adjustment Accepted — explainer — money-guides (taxes) (IRS/TAS sources; check how-to-amend-a-tax-return.html first)
-- [ ] irs-cp259-notice — IRS CP259 Notice: Business Return Not Filed — explainer — money-guides (taxes) (IRS sources; check irs-cp59-notice.html first)
+- [x] irs-cp259-notice — IRS CP259 Notice: Business Return Not Filed — explainer — money-guides (taxes) (IRS sources; check irs-cp59-notice.html first) — published 2026-12-29
 - [-] irs-letter-1058 — IRS Letter 1058 (LT11): Final Notice of Intent to Levy — explainer — money-guides (taxes) (IRS sources; check irs-cp504-notice.html and irs-cp90-notice.html first; may overlap) — skipped 2026-12-28: already skipped 2026-12-24 for overlap with irs-cp90-notice.html and irs-cp504-notice.html
-- [ ] schedule-b-explained — Schedule B: Reporting Interest, Dividends and Foreign Accounts — explainer — money-guides (taxes) (IRS instructions; check form-1099-div-explained.html and fbar-explained.html first)
+- [x] schedule-b-explained — Schedule B: Reporting Interest, Dividends and Foreign Accounts — explainer — money-guides (taxes) (IRS instructions; check form-1099-div-explained.html and fbar-explained.html first) — published 2026-12-29
