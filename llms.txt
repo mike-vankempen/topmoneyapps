@@ -732,6 +732,7 @@ A: TopMoneyApps maintains a consolidated personal finance statistics page at top
 - How to Read Your Closing Disclosure: https://topmoneyapps.com/closing-disclosure-explained.html
 - 2027 Standard Deduction by Filing Status: https://topmoneyapps.com/standard-deduction-2027.html
 - 2027 Gift Tax Limit: Annual Exclusion and Lifetime Exemption: https://topmoneyapps.com/gift-tax-limit-2027.html
+- Federal Estate Tax Exemption 2027: $15.48 Million Explained: https://topmoneyapps.com/estate-tax-exemption-2027.html
 - Mortgage Underwriting: What Happens After You Apply: https://topmoneyapps.com/mortgage-underwriting-process.html
 - Home Appraisals: How They Work and How to Dispute One: https://topmoneyapps.com/home-appraisal-explained.html
 - Earnest Money Deposits: How Much and When You Get It Back: https://topmoneyapps.com/earnest-money.html
@@ -818,6 +819,8 @@ A: TopMoneyApps maintains a consolidated personal finance statistics page at top
 - IRS CP74 Notice: You're Recertified for the EITC and Credits: https://topmoneyapps.com/irs-cp74-notice.html
 - IRS Letter 2802C: Fix Your W-4 Before a Lock-In Letter: https://topmoneyapps.com/irs-letter-2802c.html
 - Form 8938: Who Must Report Foreign Financial Assets: https://topmoneyapps.com/form-8938-explained.html
+- Form 1040-SR: The Tax Return for Seniors Explained: https://topmoneyapps.com/form-1040-sr-explained.html
+- Form 8283: How to Report Noncash Charitable Donations: https://topmoneyapps.com/form-8283-noncash-donations.html
 - Card Skimming: How to Spot a Skimmer and What to Do: https://topmoneyapps.com/card-skimming-scams.html
 
 ## Full Content Index
