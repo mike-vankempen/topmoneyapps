@@ -794,9 +794,9 @@ described neutrally from its own site: no score or rank, it is not in scores.jso
 - [x] etrade-vs-robinhood — E*TRADE vs. Robinhood — comparison — comparisons — published 2026-12-30
 - [x] etrade-vs-webull — E*TRADE vs. Webull — comparison — comparisons — published 2026-12-30
 - [x] public-vs-schwab — Public.com vs. Schwab — comparison — comparisons — published 2026-12-30
-- [ ] wealthfront-vs-fidelity — Wealthfront vs. Fidelity Go — comparison — comparisons (check robo pages first)
-- [ ] betterment-vs-fidelity — Betterment vs. Fidelity Go — comparison — comparisons (check robo pages first)
-- [ ] webull-vs-betterment — Webull vs. Betterment — comparison — comparisons
+- [x] wealthfront-vs-fidelity — Wealthfront vs. Fidelity Go — comparison — comparisons (check robo pages first) — published 2026-12-30
+- [x] betterment-vs-fidelity — Betterment vs. Fidelity Go — comparison — comparisons (check robo pages first) — published 2026-12-30
+- [x] webull-vs-betterment — Webull vs. Betterment — comparison — comparisons — published 2026-12-30
 - [ ] vanguard-vs-public — Vanguard vs. Public.com — comparison — comparisons
 - [ ] m1-finance-vs-webull — M1 Finance vs. Webull — comparison — comparisons
 - [ ] ynab-vs-simplifi — YNAB vs. Simplifi — comparison — comparisons

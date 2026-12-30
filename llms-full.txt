@@ -277,6 +277,30 @@ Updated: December 2026
 Summary: Both charge $0 commission on online U.S. stocks and ETFs. Options: Schwab $0.65/contract; Public $0 on stock/ETF options plus a $0.06-$0.18/contract rebate if enrolled, $0.35/contract on index options. Margin (Dec 2026): Public 5.40% up to $50,000 (FFTR + 1.15%; FFTR 4.25%); Schwab 12.325% ($100-$24,999.99) on a 10.50% base rate. Cash: Public High-Yield Cash Account 3.3% APY, 4% with Reserve (as of 12/10/2026); Schwab 0.01% APY on brokerage cash, SWVXX 4.05% 7-day yield (12/29/2026). Public Reserve $20/month or $200/year; IRA match 1% (4% with Reserve). Fractional: Public $5 minimum; Schwab from $1 on 7,000+ stocks and ETFs. Transfer out: Public $100 ACAT; Schwab $50 full. App Store (Dec 2026): Public 4.7 (86K), Schwab 4.8 (1.2M). TopMoneyApps scores: Schwab 4.93/5, Public.com 4.12/5.
 Key FAQs: Is Public.com or Schwab better for beginners? Is Public.com cheaper than Schwab for options? Which has lower margin rates, Public.com or Schwab? How much is Public Reserve? Do Public.com and Schwab charge to transfer out? Are Public.com and Schwab safe?
 
+### Wealthfront vs. Fidelity Go
+URL: https://topmoneyapps.com/wealthfront-vs-fidelity.html
+Title: Wealthfront vs. Fidelity Go (2026): Fees, Minimums, Taxes | TopMoneyApps
+Author: Mike Van Kempen
+Updated: December 2026
+Summary: Fidelity Go: $0 advisory fee under $25,000, 0.35% a year at $25,000 and above; Fidelity Flex mutual funds with zero expense ratios; $0 to open, invests at $10; tax-loss harvesting in taxable accounts at $25,000+ (limited basis); unlimited 30-minute coaching calls at $25,000+; accounts: individual, joint, Traditional/Roth/Rollover/SEP IRA, HSA. Wealthfront: 0.25% a year; taxable-portfolio ETFs 0.03%-0.07% weighted average; $500 minimum; automated tax-loss harvesting, direct indexing over $100,000; customize ETFs and weights; accounts: individual, joint, trust, 529, Traditional/Roth/SEP IRA; Cash Account 3.80% base APY (Dec 11, 2026), FDIC up to $8M ($16M joint). App Store (Dec 2026): Fidelity 4.8, Wealthfront 4.8. TopMoneyApps scores: Fidelity 4.93/5, Wealthfront 4.13/5. Verdict: Fidelity Go cheaper under $25,000; Wealthfront for customization and tax features.
+Key FAQs: Is Wealthfront or Fidelity Go cheaper? What is the minimum for Wealthfront and Fidelity Go? Does Fidelity Go do tax-loss harvesting? Can I pick my own investments in Wealthfront or Fidelity Go? Which is ranked higher, Wealthfront or Fidelity?
+
+### Betterment vs. Fidelity Go
+URL: https://topmoneyapps.com/betterment-vs-fidelity.html
+Title: Betterment vs. Fidelity Go (2026): Fees, Minimums, Advice | TopMoneyApps
+Author: Mike Van Kempen
+Updated: December 2026
+Summary: Betterment: $5/month under $24,000, 0.25% a year at $24,000+ (Cash Reserve counts) or with $200+ monthly recurring deposits, plus ETF fund fees; 0.15% ($1M-$2M) and 0.10% (over $2M); Premium 0.65% on first $1M, $100,000 minimum, in-house CFP team; no minimum to open; tax-loss harvesting on taxable individual, joint and trust accounts; custom portfolios; Cash Reserve 3.75% APY (Dec 14, 2026), FDIC up to $4M individual/$8M joint. Fidelity Go: $0 under $25,000, 0.35% at $25,000+; zero-expense-ratio Flex funds; invests at $10; tax-loss harvesting at $25,000+ in taxable accounts; coaching calls at $25,000+. App Store (Dec 2026): Fidelity 4.8, Betterment 4.8. TopMoneyApps scores: Fidelity 4.93/5, Betterment 4.13/5. Verdict: Fidelity Go cheaper under $25,000; Betterment for tax tools, custom portfolios and planner access.
+Key FAQs: Is Betterment or Fidelity Go cheaper? What is the minimum for Betterment and Fidelity Go? Does Fidelity Go do tax-loss harvesting like Betterment? Can I talk to a financial advisor at Betterment or Fidelity Go? Which is ranked higher, Betterment or Fidelity?
+
+### Webull vs. Betterment
+URL: https://topmoneyapps.com/webull-vs-betterment.html
+Title: Webull vs. Betterment (2026): Trading App vs. Robo-Advisor | TopMoneyApps
+Author: Mike Van Kempen
+Updated: December 2026
+Summary: Webull: $0 commission on U.S.-listed stocks, ETFs and options (self-directed), $0.50/contract on certain index options, $0.10/contract on oversized orders; fractional shares from $1; Webull Advisors 0.15%-0.30% a year by strategy, $1 minimum monthly fee, 3-month free period; Premium $3.99/month or $40/year with 3.85% APY on cash in individual and joint cash accounts as of Dec 30, 2026 (0.5% without Premium); FDIC up to $5M on settled cash. Betterment: $5/month under $24,000 or 0.25% a year at $24,000+ or with $200+ monthly deposits, plus ETF fees; tax-loss harvesting on taxable accounts; Premium 0.65% with $100,000 minimum; Cash Reserve 3.75% APY (Dec 14, 2026). App Store (Dec 2026): Webull 4.7, Betterment 4.8. TopMoneyApps scores: Webull 4.27/5, Betterment 4.13/5. Verdict: Webull for self-directed investors; Betterment for automated investing.
+Key FAQs: Is Webull or Betterment better for beginners? Is Webull cheaper than Betterment? Does Webull have a robo-advisor? Which pays more on cash, Webull or Betterment? Which is ranked higher, Webull or Betterment?
+
 ### Monarch Money vs. Quicken Simplifi
 URL: https://topmoneyapps.com/monarch-money-vs-simplifi.html
 Title: Monarch Money vs. Simplifi (2026): Price, Features, Sharing | TopMoneyApps
