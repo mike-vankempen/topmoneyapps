@@ -775,7 +775,7 @@ described neutrally from its own site: no score or rank, it is not in scores.jso
 - [-] adoption-tax-credit-2027 — Adoption Tax Credit 2027: $18,250 Maximum — explainer — money-guides (taxes) (Rev. Proc. 2026-35; check adoption-tax-credit-2026.html first) — skipped 2026-12-29: overlaps adoption-tax-credit-2026.html ("2026 and 2027 Adoption Credit Amounts" section)
 - [x] alternative-minimum-tax-2027 — Alternative Minimum Tax 2027: Exemptions and Phase-Outs — explainer — money-guides (taxes) (Rev. Proc. 2026-35; check alternative-minimum-tax-2026.html first)
 - [-] kiddie-tax-2027 — Kiddie Tax 2027 Thresholds — explainer — money-guides (taxes) (Rev. Proc. 2026-35; check kiddie-tax-2026.html first) — skipped 2026-12-29: overlaps kiddie-tax-2026.html ("2026 and 2027 Kiddie Tax Amounts" section, 2027 FAQ)
-- [ ] irs-mileage-rate-2027 — IRS Standard Mileage Rates for 2027 — explainer — money-guides (taxes) (IRS had not announced 2027 rates as of 2026-12-29; check irs-mileage-rate-2026.html "What About 2027?" section)
+- [x] irs-mileage-rate-2027 — IRS Standard Mileage Rates for 2027 — explainer — money-guides (taxes) — published 2026-12-30 (IRS announced rates Dec. 28, 2026)
 - [x] commuter-benefits-2027 — Commuter Benefits 2027: $350 Transit and Parking Limits — explainer — money-guides (taxes) (Rev. Proc. 2026-35 sec. .18, Pub 15-B; check fsa-contribution-limits-2027.html first; may be thin) — published 2026-12-29
 - [x] foreign-earned-income-exclusion-2027 — Foreign Earned Income Exclusion 2027: $137,300 — explainer — money-guides (taxes) (Rev. Proc. 2026-35, Pub 54)
 - [x] educational-assistance-exclusion — Employer Educational Assistance: $5,400 Tax-Free for 2027 — explainer — money-guides (taxes) (Rev. Proc. 2026-35 sec. .17, Pub 15-B, Pub 970) — published 2026-12-29 as educational-assistance-exclusion-2027
@@ -792,8 +792,8 @@ described neutrally from its own site: no score or rank, it is not in scores.jso
 - [x] webull-vs-schwab — Webull vs. Schwab — comparison — comparisons — published 2026-12-30
 - [x] robinhood-vs-vanguard — Robinhood vs. Vanguard — comparison — comparisons — published 2026-12-30
 - [x] etrade-vs-robinhood — E*TRADE vs. Robinhood — comparison — comparisons — published 2026-12-30
-- [ ] etrade-vs-webull — E*TRADE vs. Webull — comparison — comparisons
-- [ ] public-vs-schwab — Public.com vs. Schwab — comparison — comparisons
+- [x] etrade-vs-webull — E*TRADE vs. Webull — comparison — comparisons — published 2026-12-30
+- [x] public-vs-schwab — Public.com vs. Schwab — comparison — comparisons — published 2026-12-30
 - [ ] wealthfront-vs-fidelity — Wealthfront vs. Fidelity Go — comparison — comparisons (check robo pages first)
 - [ ] betterment-vs-fidelity — Betterment vs. Fidelity Go — comparison — comparisons (check robo pages first)
 - [ ] webull-vs-betterment — Webull vs. Betterment — comparison — comparisons

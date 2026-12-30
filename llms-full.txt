@@ -261,6 +261,22 @@ Updated: December 2026
 Summary: Both charge $0 commission on online U.S. stocks and ETFs. Options: E*TRADE $0.65/contract ($0.50 with 30+ trades a quarter); Robinhood $0 commission plus a combined $0.04/contract regulatory and clearing fee. Margin (Dec 2026): Robinhood 5.50% up to $50,000; E*TRADE 12.95% (under $10,000) to 10.95% ($250,000-$499,999.99) on a 10.45% base rate. Robinhood Gold ($5/month or $50/year) 3.75% APY on brokerage cash (Dec 21, 2026) and 3% IRA match (1% without Gold). E*TRADE: futures $1.50/contract/side, crypto 0.50%, Core Portfolios 0.30%/year with $500 minimum. Full transfer out: E*TRADE $75, Robinhood $100. App Store (Dec 2026): E*TRADE 4.7, Robinhood 4.3. TopMoneyApps scores: E*TRADE 4.87/5, Robinhood 4.00/5. Verdict: E*TRADE for research, futures and managed portfolios; Robinhood for cheaper options and margin.
 Key FAQs: Is E*TRADE or Robinhood better for beginners? Is Robinhood cheaper than E*TRADE for options? Which has lower margin rates, E*TRADE or Robinhood? Does E*TRADE charge to transfer out? Are E*TRADE and Robinhood safe?
 
+### E*TRADE vs. Webull
+URL: https://topmoneyapps.com/etrade-vs-webull.html
+Title: E*TRADE vs. Webull (2026): Fees, Options, Margin and Cash | TopMoneyApps
+Author: Mike Van Kempen
+Updated: December 2026
+Summary: Both charge $0 commission on online U.S. stocks and ETFs. Options: E*TRADE $0.65/contract ($0.50 with 30+ trades a quarter); Webull $0 commission on U.S.-listed options plus regulatory fees, $0.50/contract on certain index options. Margin (Dec 2026): E*TRADE 12.95% under $10,000 down to 10.95% ($250K-$499,999.99) on a 10.45% base rate eff. 12/14/2026; Webull 8.74% at all tiers, Premium 5.70%-4.40%. Webull Premium $3.99/month or $40/year: 3.85% APY on cash in individual/joint cash accounts, 3.5% IRA contribution match (1% standard). Managed: E*TRADE Core Portfolios 0.30%, $500 minimum; Webull Advisors 0.15%-0.30%. Crypto 0.50% (E*TRADE) vs. 1% spread (Webull). Full transfer out $75 at both. App Store (Dec 2026): E*TRADE 4.7 (381K), Webull 4.7 (345K). TopMoneyApps scores: E*TRADE 4.87/5, Webull 4.27/5.
+Key FAQs: Is E*TRADE or Webull better for beginners? Is Webull cheaper than E*TRADE for options? Which has lower margin rates, E*TRADE or Webull? How much is Webull Premium? Do E*TRADE and Webull charge to transfer out? Are E*TRADE and Webull safe?
+
+### Public.com vs. Charles Schwab
+URL: https://topmoneyapps.com/public-vs-schwab.html
+Title: Public.com vs. Schwab (2026): Fees, Options, Margin and Cash | TopMoneyApps
+Author: Mike Van Kempen
+Updated: December 2026
+Summary: Both charge $0 commission on online U.S. stocks and ETFs. Options: Schwab $0.65/contract; Public $0 on stock/ETF options plus a $0.06-$0.18/contract rebate if enrolled, $0.35/contract on index options. Margin (Dec 2026): Public 5.40% up to $50,000 (FFTR + 1.15%; FFTR 4.25%); Schwab 12.325% ($100-$24,999.99) on a 10.50% base rate. Cash: Public High-Yield Cash Account 3.3% APY, 4% with Reserve (as of 12/10/2026); Schwab 0.01% APY on brokerage cash, SWVXX 4.05% 7-day yield (12/29/2026). Public Reserve $20/month or $200/year; IRA match 1% (4% with Reserve). Fractional: Public $5 minimum; Schwab from $1 on 7,000+ stocks and ETFs. Transfer out: Public $100 ACAT; Schwab $50 full. App Store (Dec 2026): Public 4.7 (86K), Schwab 4.8 (1.2M). TopMoneyApps scores: Schwab 4.93/5, Public.com 4.12/5.
+Key FAQs: Is Public.com or Schwab better for beginners? Is Public.com cheaper than Schwab for options? Which has lower margin rates, Public.com or Schwab? How much is Public Reserve? Do Public.com and Schwab charge to transfer out? Are Public.com and Schwab safe?
+
 ### Monarch Money vs. Quicken Simplifi
 URL: https://topmoneyapps.com/monarch-money-vs-simplifi.html
 Title: Monarch Money vs. Simplifi (2026): Price, Features, Sharing | TopMoneyApps
@@ -2418,6 +2434,14 @@ Updated: December 2026
 Summary: The 2026 IRS business standard mileage rate is 72.5 cents per mile for Jan 1-Jun 30, 2026 and 76 cents from Jul 1, 2026 (Announcement 2026-11, fuel prices); medical/military moving 20.5 then 23.5 cents; charity 14 cents (set by Sec. 170(i)). No 2027 rate announced as of Dec 3, 2026.
 Key facts: Rates by year (business/medical-moving/charity, cents): 2026 H2 76/23.5/14; 2026 H1 72.5/20.5/14; 2025 70/21/14; 2024 67/21/14; 2023 65.5/22/14; 2022 H2 62.5/22/14; 2022 H1 58.5/18/14 (IRS). Depreciation component 35 cents for 2026, 33 for 2025; FAVR max vehicle cost $61,700 (Notice 2026-10). Must choose standard rate in first year for an owned car; not allowed with 5+ cars used at once or after section 179/special depreciation; parking and tolls deductible separately (Pub 463, Topic 510). Most employees can't deduct unreimbursed car expenses; exceptions: Armed Forces reservists, qualified performing artists, fee-basis state/local officials, impairment-related work expenses (Pub 529, Rev. Dec 2026). Example: 5,000 miles each half of 2026 = $7,425.
 Key FAQs: What is the IRS mileage rate for 2026? Why are there two mileage rates in 2026? What is the 2027 IRS mileage rate? Can W-2 employees deduct mileage in 2026? Can I deduct parking and tolls on top of the standard mileage rate?
+
+### IRS Mileage Rate 2027: 76.5 Cents Per Business Mile
+URL: https://topmoneyapps.com/irs-mileage-rate-2027.html
+Title: IRS Mileage Rate 2027: 76.5 Cents Per Business Mile | TopMoneyApps
+Author: Mike Van Kempen
+Updated: December 2026
+Summary: IRS Notice 2027-2 and IR-2026-155 (Dec. 28, 2026) set 2027 standard mileage rates for miles driven on or after Jan 1, 2027: business 76.5 cents (up 0.5 cent from the Jul-Dec 2026 rate of 76 cents; 72.5 cents Jan-Jun 2026), medical and eligible military/intelligence community moving 22.5 cents (down 1 cent from July 2026), charity 14 cents (fixed by Sec. 170(i)). Rates apply to electric, hybrid, gas and diesel vehicles. Depreciation component 36 cents/mile for 2027 (35 for 2026); FAVR and employer-provided vehicle maximum $62,200 (2026: $61,700). Most employees can't deduct unreimbursed travel (OBBBA sec. 70110); exceptions: reservists, fee-basis officials, certain performing artists, eligible educators. Example: 12,000 business miles x $0.765 = $9,180.
+Key FAQs: What is the IRS mileage rate for 2027? How much did the 2027 mileage rate go up? Which mileage rate do I use on my 2026 tax return? Does the 2027 mileage rate apply to electric cars? Can W-2 employees deduct mileage in 2027?
 
 ### How to Amend a Tax Return (Form 1040-X), Step by Step
 URL: https://topmoneyapps.com/how-to-amend-a-tax-return.html
