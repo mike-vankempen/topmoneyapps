@@ -221,6 +221,30 @@ Updated: November 2026
 Summary: Both charge $0 on U.S. stocks, ETFs and stock options. Robinhood Gold costs $5/month or $50/year for 3.60% APY on cash (Gold only) and a 3% IRA match; Public Reserve costs $20/month or $200/year for 3.75% APY and a 4% match, and Public's free tier pays 3.30% APY (Sept 17, 2026). Public pays a $0.06-$0.18 options rebate per contract. Margin 5.25% (Robinhood) vs. 5.15% (Public) up to $50,000. Fractional shares from $1 (Robinhood) vs. $5 (Public). Both charge $100 to transfer out and both receive payment for order flow. TopMoneyApps scores: Public.com 4.12/5, Robinhood 4.00/5. Verdict: Public if you won't pay for a subscription; Robinhood if you will pay for Gold.
 Key FAQs: Is Robinhood or Public better for beginners? Is Robinhood Gold or Public Reserve worth it? Does Public pay you for options trades? Do Robinhood and Public sell your orders? Are Robinhood and Public safe?
 
+### Robinhood vs. Charles Schwab
+URL: https://topmoneyapps.com/robinhood-vs-schwab.html
+Title: Robinhood vs. Schwab (2026): Fees, Options, Margin and Cash | TopMoneyApps
+Author: Mike Van Kempen
+Updated: December 2026
+Summary: Both charge $0 commission on online U.S. stocks and ETFs and sell fractional shares from $1. Options: Schwab $0.65/contract; Robinhood $0 commission plus a combined $0.04/contract regulatory and clearing fee. Margin: Robinhood 5.50% up to $50,000; Schwab 12.325% ($100-$24,999.99) to 10.575% ($250,000-$499,999.99) on a 10.50% base rate (Dec 2026). Cash: Robinhood Gold ($5/month or $50/year) 3.75% APY on brokerage cash (Dec 10, 2026); Schwab 0.01% APY on uninvested brokerage cash, 4.05% 7-day yield on SWVXX (Dec 29, 2026). IRA match: Robinhood 1% (3% with Gold); none listed at Schwab. Schwab Intelligent Portfolios: no advisory fee, $5,000 minimum. Robinhood charges $100 to transfer out. App Store: Robinhood 4.3, Schwab 4.8 (Dec 2026). TopMoneyApps scores: Charles Schwab 4.93/5, Robinhood 4.00/5. Verdict: Schwab for multi-account long-term investors and advice; Robinhood for cheaper options and margin.
+Key FAQs: Is Robinhood or Schwab better for beginners? Is Robinhood cheaper than Schwab for options? Which has lower margin rates, Robinhood or Schwab? Does Schwab pay interest on uninvested cash? Are Robinhood and Schwab safe?
+
+### E*TRADE vs. Charles Schwab
+URL: https://topmoneyapps.com/etrade-vs-schwab.html
+Title: E*TRADE vs. Schwab (2026): Fees, Options, Margin and Cash | TopMoneyApps
+Author: Mike Van Kempen
+Updated: December 2026
+Summary: Both charge $0 on online U.S. stocks and ETFs and $0.65 per options contract; E*TRADE charges $0.50 with 30+ trades a quarter. Futures $1.50/contract/side at E*TRADE ($0.75 E-nano) vs. $2.25 at Schwab; crypto 0.50% vs. 0.75% of trade value. Margin (Dec 2026): Schwab 12.325% to 10.575% on a 10.50% base; E*TRADE 12.95% to 10.95% on a 10.45% base. Robo: Schwab Intelligent Portfolios no advisory fee, $5,000 minimum; E*TRADE Core Portfolios 0.30%/year, $500 minimum. E*TRADE charges $75 for a full outgoing transfer. Schwab 24/5 trading on all S&P 500, Nasdaq-100 and Dow 30 stocks plus 600+ ETFs; E*TRADE overnight session 8 p.m.-4 a.m. ET Sunday-Thursday. Schwab App Store 4.8 (Dec 2026). TopMoneyApps scores: Charles Schwab 4.93/5, E*TRADE 4.87/5. Verdict: Schwab for no-fee robo and lower margin; E*TRADE for active options, futures and crypto traders.
+Key FAQs: Is E*TRADE or Schwab cheaper for options? Which has lower margin rates, E*TRADE or Schwab? Is Schwab Intelligent Portfolios cheaper than E*TRADE Core Portfolios? Does E*TRADE charge to transfer out? Are E*TRADE and Schwab safe?
+
+### Monarch Money vs. Quicken Simplifi
+URL: https://topmoneyapps.com/monarch-money-vs-simplifi.html
+Title: Monarch Money vs. Simplifi (2026): Price, Features, Sharing | TopMoneyApps
+Author: Mike Van Kempen
+Updated: December 2026
+Summary: Monarch Core $99.99/year or $14.99/month; Plus $199.99/year; first week free and money-back guarantee. Quicken Simplifi $6.99/month billed annually (about $84/year); $3.99/month first year for new members ordering directly by Jan 4, 2027; App Store in-app $84.99/year or $9.99/month. Monarch: flex or category budgeting, rollovers, goals, Sankey reports, invite one or more household members at no extra cost. Simplifi: Spending Plan, projected cash flow up to 12 months, Retirement Planner, 14,000+ institutions, share with one other person, phone and chat support. App Store (Dec 2026): Monarch 4.9 (125K ratings), Simplifi 4.5 (12K). TopMoneyApps scores: Monarch Money 3.95/5, Simplifi by Quicken 3.43/5. Verdict: Monarch for couples and detail-oriented budgeters; Simplifi for solo users who want a lower price.
+Key FAQs: Is Monarch Money or Simplifi cheaper? Which is better for couples, Monarch or Simplifi? Does Simplifi have a free trial? What does Monarch Plus add? Can Simplifi forecast my cash flow?
+
 ### M1 Finance vs. Fidelity
 URL: https://topmoneyapps.com/m1-finance-vs-fidelity.html
 Title: M1 Finance vs. Fidelity (2026): Fees, Cash and Automation | TopMoneyApps

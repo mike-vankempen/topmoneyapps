@@ -783,3 +783,26 @@ described neutrally from its own site: no score or rank, it is not in scores.jso
 - [x] section-179-limit-2027 — Section 179 Limit 2027: $2.64 Million and $4.23 Million Phaseout — explainer — money-guides (taxes) (Rev. Proc. 2026-35 sec. .26, Pub 946; check section-179-deduction.html first) — published 2026-12-29
 - [x] long-term-care-premium-deduction-2027 — Long-Term Care Premium Deduction 2027: Limits by Age — explainer — money-guides (taxes) (Rev. Proc. 2026-35 secs. .29/.67, Pub 502; check long-term-care-insurance-explained.html first) — published 2026-12-29
 - [x] qbi-deduction-2027 — QBI Deduction 2027: Income Thresholds and $415 Minimum — explainer — money-guides (taxes) (Rev. Proc. 2026-35 sec. .28; check qualified-business-income-deduction.html first) — published 2026-12-29
+
+## Added 2026-12-30 (app comparisons from scores.json; check overlap with existing pages before claiming)
+
+- [x] robinhood-vs-schwab — Robinhood vs. Schwab — comparison — comparisons — published 2026-12-30
+- [x] etrade-vs-schwab — E*TRADE vs. Schwab — comparison — comparisons — published 2026-12-30
+- [x] monarch-money-vs-simplifi — Monarch Money vs. Simplifi — comparison — comparisons — published 2026-12-30
+- [ ] webull-vs-schwab — Webull vs. Schwab — comparison — comparisons
+- [ ] robinhood-vs-vanguard — Robinhood vs. Vanguard — comparison — comparisons
+- [ ] etrade-vs-robinhood — E*TRADE vs. Robinhood — comparison — comparisons
+- [ ] etrade-vs-webull — E*TRADE vs. Webull — comparison — comparisons
+- [ ] public-vs-schwab — Public.com vs. Schwab — comparison — comparisons
+- [ ] wealthfront-vs-fidelity — Wealthfront vs. Fidelity Go — comparison — comparisons (check robo pages first)
+- [ ] betterment-vs-fidelity — Betterment vs. Fidelity Go — comparison — comparisons (check robo pages first)
+- [ ] webull-vs-betterment — Webull vs. Betterment — comparison — comparisons
+- [ ] vanguard-vs-public — Vanguard vs. Public.com — comparison — comparisons
+- [ ] m1-finance-vs-webull — M1 Finance vs. Webull — comparison — comparisons
+- [ ] ynab-vs-simplifi — YNAB vs. Simplifi — comparison — comparisons
+- [ ] rocket-money-vs-simplifi — Rocket Money vs. Simplifi — comparison — comparisons
+- [ ] empower-vs-simplifi — Empower vs. Simplifi — comparison — comparisons
+- [ ] copilot-vs-rocket-money — Copilot vs. Rocket Money — comparison — comparisons
+- [ ] monarch-money-vs-tiller — Monarch Money vs. Tiller — comparison — comparisons (Tiller has no App Store rating in scores.json)
+- [ ] arrived-vs-roofstock — Arrived vs. Roofstock — comparison — comparisons
+- [ ] fundrise-vs-roofstock — Fundrise vs. Roofstock — comparison — comparisons
