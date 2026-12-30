@@ -237,6 +237,30 @@ Updated: December 2026
 Summary: Both charge $0 on online U.S. stocks and ETFs and $0.65 per options contract; E*TRADE charges $0.50 with 30+ trades a quarter. Futures $1.50/contract/side at E*TRADE ($0.75 E-nano) vs. $2.25 at Schwab; crypto 0.50% vs. 0.75% of trade value. Margin (Dec 2026): Schwab 12.325% to 10.575% on a 10.50% base; E*TRADE 12.95% to 10.95% on a 10.45% base. Robo: Schwab Intelligent Portfolios no advisory fee, $5,000 minimum; E*TRADE Core Portfolios 0.30%/year, $500 minimum. E*TRADE charges $75 for a full outgoing transfer. Schwab 24/5 trading on all S&P 500, Nasdaq-100 and Dow 30 stocks plus 600+ ETFs; E*TRADE overnight session 8 p.m.-4 a.m. ET Sunday-Thursday. Schwab App Store 4.8 (Dec 2026). TopMoneyApps scores: Charles Schwab 4.93/5, E*TRADE 4.87/5. Verdict: Schwab for no-fee robo and lower margin; E*TRADE for active options, futures and crypto traders.
 Key FAQs: Is E*TRADE or Schwab cheaper for options? Which has lower margin rates, E*TRADE or Schwab? Is Schwab Intelligent Portfolios cheaper than E*TRADE Core Portfolios? Does E*TRADE charge to transfer out? Are E*TRADE and Schwab safe?
 
+### Webull vs. Charles Schwab
+URL: https://topmoneyapps.com/webull-vs-schwab.html
+Title: Webull vs. Schwab (2026): Fees, Options, Margin and Cash | TopMoneyApps
+Author: Mike Van Kempen
+Updated: December 2026
+Summary: Both charge $0 commission on online U.S. stocks and ETFs and sell fractional shares from $1. Options: Schwab $0.65/contract; Webull $0 commission on U.S.-listed options plus regulatory fees, $0.50/contract on certain index options. Margin (Dec 2026): Webull 8.74% at all tiers, 5.70% to 4.40% with Premium; Schwab 12.325% ($100-$24,999.99) to 10.575% on a 10.50% base rate. Webull Premium $3.99/month or $40/year: 3.85% APY on cash in individual and joint cash accounts, 3.5% IRA contribution match. Schwab 0.01% APY on uninvested brokerage cash; SWVXX 4.05% 7-day yield (Dec 29, 2026). Full transfer out: Webull $75, Schwab $50. App Store (Dec 2026): Webull 4.7, Schwab 4.8. TopMoneyApps scores: Charles Schwab 4.93/5, Webull 4.27/5. Verdict: Schwab for multi-account investors, advice and support; Webull for cheaper options and margin.
+Key FAQs: Is Webull or Schwab better for beginners? Is Webull cheaper than Schwab for options? Which has lower margin rates, Webull or Schwab? How much is Webull Premium? Are Webull and Schwab safe?
+
+### Robinhood vs. Vanguard
+URL: https://topmoneyapps.com/robinhood-vs-vanguard.html
+Title: Robinhood vs. Vanguard (2026): Fees, Options, Margin and Cash | TopMoneyApps
+Author: Mike Van Kempen
+Updated: December 2026
+Summary: Both charge $0 commission on online U.S. stocks and ETFs and have no account minimums. Options: Vanguard $1/contract (under $1M at Vanguard); Robinhood $0 commission plus a combined $0.04/contract regulatory and clearing fee. Margin (Dec 2026): Robinhood 5.50% up to $50,000; Vanguard standard 12.50% (up to $19,999) to 10.50% ($250,000-$499,999) on a 10.00% base rate. Cash: Vanguard default settlement fund VMFXX 4.16% 7-day SEC yield (Dec 29, 2026); Robinhood Gold ($5/month or $50/year) 3.75% APY (Dec 21, 2026). IRA match: Robinhood 1% (3% with Gold); none listed at Vanguard. Vanguard Digital Advisor $100 minimum, about $15-$16/year per $10,000 (index). Both charge $100 for a full transfer out. App Store (Dec 2026): Robinhood 4.3, Vanguard 4.6. TopMoneyApps scores: Vanguard 4.35/5, Robinhood 4.00/5. Verdict: Vanguard for buy-and-hold fund investors; Robinhood for cheaper options and margin.
+Key FAQs: Is Robinhood or Vanguard better for beginners? Is Robinhood cheaper than Vanguard for options? Which has lower margin rates, Robinhood or Vanguard? Does Vanguard pay interest on uninvested cash? Do Robinhood and Vanguard charge to transfer out?
+
+### E*TRADE vs. Robinhood
+URL: https://topmoneyapps.com/etrade-vs-robinhood.html
+Title: E*TRADE vs. Robinhood (2026): Fees, Options, Margin and Cash | TopMoneyApps
+Author: Mike Van Kempen
+Updated: December 2026
+Summary: Both charge $0 commission on online U.S. stocks and ETFs. Options: E*TRADE $0.65/contract ($0.50 with 30+ trades a quarter); Robinhood $0 commission plus a combined $0.04/contract regulatory and clearing fee. Margin (Dec 2026): Robinhood 5.50% up to $50,000; E*TRADE 12.95% (under $10,000) to 10.95% ($250,000-$499,999.99) on a 10.45% base rate. Robinhood Gold ($5/month or $50/year) 3.75% APY on brokerage cash (Dec 21, 2026) and 3% IRA match (1% without Gold). E*TRADE: futures $1.50/contract/side, crypto 0.50%, Core Portfolios 0.30%/year with $500 minimum. Full transfer out: E*TRADE $75, Robinhood $100. App Store (Dec 2026): E*TRADE 4.7, Robinhood 4.3. TopMoneyApps scores: E*TRADE 4.87/5, Robinhood 4.00/5. Verdict: E*TRADE for research, futures and managed portfolios; Robinhood for cheaper options and margin.
+Key FAQs: Is E*TRADE or Robinhood better for beginners? Is Robinhood cheaper than E*TRADE for options? Which has lower margin rates, E*TRADE or Robinhood? Does E*TRADE charge to transfer out? Are E*TRADE and Robinhood safe?
+
 ### Monarch Money vs. Quicken Simplifi
 URL: https://topmoneyapps.com/monarch-money-vs-simplifi.html
 Title: Monarch Money vs. Simplifi (2026): Price, Features, Sharing | TopMoneyApps
