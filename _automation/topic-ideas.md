@@ -800,9 +800,9 @@ described neutrally from its own site: no score or rank, it is not in scores.jso
 - [x] vanguard-vs-public — Vanguard vs. Public.com — comparison — comparisons — published 2026-12-30
 - [x] m1-finance-vs-webull — M1 Finance vs. Webull — comparison — comparisons — published 2026-12-30
 - [x] ynab-vs-simplifi — YNAB vs. Simplifi — comparison — comparisons — published 2026-12-30
-- [ ] rocket-money-vs-simplifi — Rocket Money vs. Simplifi — comparison — comparisons
-- [ ] empower-vs-simplifi — Empower vs. Simplifi — comparison — comparisons
-- [ ] copilot-vs-rocket-money — Copilot vs. Rocket Money — comparison — comparisons
+- [x] rocket-money-vs-simplifi — Rocket Money vs. Simplifi — comparison — comparisons
+- [x] empower-vs-simplifi — Empower vs. Simplifi — comparison — comparisons
+- [x] copilot-vs-rocket-money — Copilot vs. Rocket Money — comparison — comparisons
 - [ ] monarch-money-vs-tiller — Monarch Money vs. Tiller — comparison — comparisons (Tiller has no App Store rating in scores.json)
 - [ ] arrived-vs-roofstock — Arrived vs. Roofstock — comparison — comparisons
 - [ ] fundrise-vs-roofstock — Fundrise vs. Roofstock — comparison — comparisons

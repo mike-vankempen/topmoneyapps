@@ -325,6 +325,30 @@ Updated: December 2026
 Summary: YNAB costs $109 a year or $14.99 a month (Dec 2026), uses zero-based "give every dollar a job" budgeting, has a 34-day free trial with no credit card when you sign up directly, a free year for verified college students, and sharing for up to six people on one subscription. Quicken Simplifi costs $6.99 a month billed annually (about $84 a year; $84.99/year or $9.99/month in the App Store); new members ordering directly by Jan 4, 2027 pay $3.99/month for the first year. Simplifi has a Spending Plan with a 12-month cash flow projection, watchlists and savings goals, a 30-day refund window instead of a free trial, and one additional shared member. App Store (Dec 2026): YNAB 4.8 (62,595 ratings), Simplifi 4.5 (12,298). TopMoneyApps scores: YNAB 3.58/5, Simplifi by Quicken 3.43/5.
 Key FAQs: Is YNAB or Simplifi cheaper? Does YNAB or Simplifi have a free trial? Which is better for couples, YNAB or Simplifi? Is YNAB zero-based budgeting? Can Simplifi forecast my cash flow?
 
+### Rocket Money vs. Quicken Simplifi
+URL: https://topmoneyapps.com/rocket-money-vs-simplifi.html
+Title: Rocket Money vs. Simplifi (2026): Price, Features, Bills | TopMoneyApps
+Author: Mike Van Kempen
+Updated: December 2026
+Summary: Rocket Money (Dec 2026) has a free mobile plan; Premium is "pay what you think is fair," typically $7-$14/month per Rocket Money, with a 7-day free trial; Premium+ is $15/month plus tax and includes Rowan (AI assistant by text), phone support and bill negotiation with no success fee (Premium+ only since Nov 2, 2026; earlier fee 35%-60% of first-year savings). Premium members can have Rocket Money cancel many subscriptions (typically 2-10 business days); credit score from Experian (FICO Score 2); web access for Premium only. Quicken Simplifi costs $6.99/month billed annually ($84.99/year or $9.99/month in the App Store; $3.99/month first year for new members ordering directly by Jan 4, 2027), 30-day refund, Spending Plan, 12-month projected cash flow, investment returns, Retirement Planner, one additional shared member, US and Canada only. App Store (Dec 2026): Rocket Money 4.5 (420,743 ratings), Simplifi 4.5 (12,297). TopMoneyApps scores: Rocket Money 3.48/5, Simplifi by Quicken 3.43/5.
+Key FAQs: Is Rocket Money or Simplifi cheaper? Can Simplifi cancel subscriptions for me? Does Rocket Money still negotiate bills? Does Simplifi have a free trial? Which app forecasts cash flow?
+
+### Empower vs. Quicken Simplifi
+URL: https://topmoneyapps.com/empower-vs-simplifi.html
+Title: Empower vs. Simplifi (2026): Free Tracker or Paid Budget? | TopMoneyApps
+Author: Mike Van Kempen
+Updated: December 2026
+Summary: Empower's Personal Dashboard and financial tools are free (spending categories, budgets, net worth, debt, investment performance and allocation checks, retirement planner with scenario and recession tests). Empower sells optional services: Personal Cash 3.75% APY as of Dec 10, 2026 (4.00% for Private Client; no fees or minimums; up to $5M aggregate FDIC via UMB program banks) and Personal Strategy management from $100,000 at 0.89% a year up to $999,999 (0.79% on first $3M for $1M+ Private Client). Quicken Simplifi costs $6.99/month billed annually ($84.99/year or $9.99/month in the App Store), with a Spending Plan, 12-month projected cash flow, rollover, watchlists, TWR/IRR returns, Retirement Planner and one additional shared member. App Store (Dec 2026): Empower (listed as "Empower®") 4.8 (435,266 ratings), Simplifi 4.5 (12,297). TopMoneyApps scores: Empower 4.33/5, Simplifi by Quicken 3.43/5.
+Key FAQs: Is Empower really free? How much does Simplifi cost? Is Empower or Simplifi better for budgeting? Which is better for retirement planning? Can I share Simplifi or Empower with a partner?
+
+### Copilot Money vs. Rocket Money
+URL: https://topmoneyapps.com/copilot-vs-rocket-money.html
+Title: Copilot vs. Rocket Money (2026): Price, Features, Platforms | TopMoneyApps
+Author: Mike Van Kempen
+Updated: December 2026
+Summary: Copilot Money (Dec 2026) has one plan: $109/year as a limited-time offer (normally $119) or $18/month, one-month free trial; iPhone, iPad, Mac and web (no Android listed); 16,000+ US institutions, US only; up to 3 people share at no extra cost; money assistant included; no credit score tracking; does not sell data or show ads. Rocket Money has a free mobile plan, pay-what-you-choose Premium (typically $7-$14/month per Rocket Money; subscription cancellation service, unlimited budgets, net worth, partner login, web access) and $15/month Premium+ (Rowan AI assistant by text, bill negotiation with no success fee, phone support); iOS and Android; Experian FICO Score 2. App Store (Dec 2026): Copilot 4.8 (31,713 ratings), Rocket Money 4.5 (420,743). TopMoneyApps scores: Copilot 3.58/5, Rocket Money 3.48/5.
+Key FAQs: Is Copilot or Rocket Money cheaper? Is Copilot Money available on Android? Can Copilot cancel subscriptions for me? Which is better for couples, Copilot or Rocket Money? Does Copilot show my credit score?
+
 ### Monarch Money vs. Quicken Simplifi
 URL: https://topmoneyapps.com/monarch-money-vs-simplifi.html
 Title: Monarch Money vs. Simplifi (2026): Price, Features, Sharing | TopMoneyApps
