@@ -2531,6 +2531,30 @@ Updated: December 2026
 Summary: IRS Notice 2027-2 and IR-2026-155 (Dec. 28, 2026) set 2027 standard mileage rates for miles driven on or after Jan 1, 2027: business 76.5 cents (up 0.5 cent from the Jul-Dec 2026 rate of 76 cents; 72.5 cents Jan-Jun 2026), medical and eligible military/intelligence community moving 22.5 cents (down 1 cent from July 2026), charity 14 cents (fixed by Sec. 170(i)). Rates apply to electric, hybrid, gas and diesel vehicles. Depreciation component 36 cents/mile for 2027 (35 for 2026); FAVR and employer-provided vehicle maximum $62,200 (2026: $61,700). Most employees can't deduct unreimbursed travel (OBBBA sec. 70110); exceptions: reservists, fee-basis officials, certain performing artists, eligible educators. Example: 12,000 business miles x $0.765 = $9,180.
 Key FAQs: What is the IRS mileage rate for 2027? How much did the 2027 mileage rate go up? Which mileage rate do I use on my 2026 tax return? Does the 2027 mileage rate apply to electric cars? Can W-2 employees deduct mileage in 2027?
 
+### VA Disability Rates 2027: Monthly Pay by Rating
+URL: https://topmoneyapps.com/va-disability-rates-2027.html
+Title: VA Disability Rates 2027: Monthly Pay by Rating | TopMoneyApps
+Author: Mike Van Kempen
+Updated: December 2026
+Summary: VA compensation rate tables (2027 rates effective Dec 1, 2026; page updated Dec 17, 2026): basic rates for a veteran with no dependents rose 3.6%, matching the 2027 Social Security COLA (SSA, Oct 14, 2026). Veteran alone: 10% $186.92 (was $180.42), 20% $369.50, 30% $572.36, 40% $824.49, 50% $1,173.68, 60% $1,486.68, 70% $1,873.55, 80% $2,177.83, 90% $2,447.34, 100% $4,080.37 (was $3,938.58). With spouse: 30% $640.36, 100% $4,307.87; spouse and 1 child at 100% $4,474.47. Added amounts at 100%: $113.04 per extra child under 18, $365.14 per child 18+ in school, $208.66 spouse Aid and Attendance. 10%-20% ratings get no dependent increase. Combined ratings use VA's whole-person table (two 10% ratings = 19%, rounded to 20%). VA disability compensation is not taxable (IRS Pub 525).
+Key FAQs: How much is 100% VA disability in 2027? How much did VA disability go up for 2027? When do the 2027 VA disability rates take effect? Do dependents increase VA disability pay at 10% or 20%? Is VA disability compensation taxable?
+
+### SNAP Benefits 2027: Maximum Amounts by Household Size
+URL: https://topmoneyapps.com/snap-benefits-2027.html
+Title: SNAP Benefits 2027: Maximum Amounts by Household Size | TopMoneyApps
+Author: Mike Van Kempen
+Updated: December 2026
+Summary: USDA Food and Nutrition Administration fiscal year 2027 SNAP standards (Oct 1, 2026-Sept 30, 2027), 48 states and DC: maximum monthly allotments $306 (1), $562 (2), $808 (3), $1,023 (4), $1,217 (5), $1,463 (6), $1,616 (7), $1,841 (8), +$225 per person for households of 9-17. Alaska urban/Rural 1/Rural 2 $392/$499/$608 for one person; Hawaii $496; Guam $452; Virgin Islands $394. Minimum benefit for 1-2 person households $25. Benefit = maximum allotment minus 30% of net monthly income. Deductions: 20% of earned income, $217 standard deduction for 1-3 people ($229/4, $268/5, $308/6+), excess shelter cap $769, homeless shelter $205.66, medical above $35 for elderly/disabled. Gross limit 130% of poverty ($1,729 for 1, $3,575 for 4), net limit 100% ($1,330, $2,750). Resource limit $3,000 or $4,750 with a member 60+ or disabled.
+Key FAQs: What is the maximum SNAP benefit for 2027? How much SNAP will a family of four get in 2027? What is the minimum SNAP benefit in 2027? When did the 2027 SNAP amounts take effect? How much money can you have in the bank and get SNAP?
+
+### Bank Holidays 2027: Federal Reserve Closing Dates
+URL: https://topmoneyapps.com/bank-holidays-2027.html
+Title: Bank Holidays 2027: Federal Reserve Closing Dates | TopMoneyApps
+Author: Mike Van Kempen
+Updated: December 2026
+Summary: Federal Reserve K.8 and Federal Reserve Financial Services schedules: 11 Fed holidays in 2027 - New Year's Day Fri Jan 1, MLK Day Jan 18, Washington's Birthday Feb 15, Memorial Day May 31, Juneteenth Sat June 19 (Fed Banks open Fri June 18; Board closed), Independence Day Sun July 4 (closed Mon July 5), Labor Day Sept 6, Columbus Day Oct 11, Veterans Day Thu Nov 11, Thanksgiving Nov 25, Christmas Sat Dec 25 (Fed Banks open Fri Dec 24). New Year's Day 2028 is a Saturday, so Fed Banks are open Fri Dec 31, 2027. FedACH pauses around holidays (e.g., MLK: ends 3 a.m. ET Jan 16, resumes 5:30 p.m. ET Jan 18); FedNow operates on holidays. NYSE 2027 holidays differ: closed Good Friday Mar 26, June 18 and Dec 24; open Columbus Day and Veterans Day; early close 1 p.m. Nov 26.
+Key FAQs: How many bank holidays are there in 2027? Are banks closed on Friday, December 24, 2027? Are banks closed on July 5, 2027? Are banks closed on Good Friday 2027? Do ACH payments go through on bank holidays?
+
 ### How to Amend a Tax Return (Form 1040-X), Step by Step
 URL: https://topmoneyapps.com/how-to-amend-a-tax-return.html
 Title: How to Amend a Tax Return (Form 1040-X), Step by Step | TopMoneyApps

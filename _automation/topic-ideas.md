@@ -806,3 +806,25 @@ described neutrally from its own site: no score or rank, it is not in scores.jso
 - [x] monarch-money-vs-tiller — Monarch Money vs. Tiller — comparison — comparisons (Tiller has no App Store rating in scores.json) — published 2026-12-31
 - [x] arrived-vs-roofstock — Arrived vs. Roofstock — comparison — comparisons — published 2026-12-31
 - [ ] fundrise-vs-roofstock — Fundrise vs. Roofstock — comparison — comparisons — dropped 2026-12-31 (not published): fundrise.com refused shell downloads (HTTP 405) and WebFetch requests were not sent (permission prompt unanswered), so no Fundrise fact could be verified this run; Roofstock facts (now property management + Stessa listings) are in arrived-vs-roofstock.html. Retry when Fundrise pages can be opened
+
+## Added 2026-12-31 (government-benefit and calendar topics; check overlap with existing pages before claiming)
+
+- [x] va-disability-rates-2027 — VA Disability Rates 2027: Monthly Pay by Rating — explainer — money-guides (planning) — published 2026-12-31
+- [x] snap-benefits-2027 — SNAP Benefits 2027: Maximum Amounts by Household Size — explainer — money-guides (planning) — published 2026-12-31
+- [x] bank-holidays-2027 — Bank Holidays 2027: Federal Reserve Closing Dates — explainer — money-guides (budgeting) — published 2026-12-31
+- [ ] social-security-payment-schedule-2027 — Social Security Payment Schedule 2027 — explainer — money-guides (planning) (SSA Pub. EN-05-10031-2027; its dates are in calendar graphics that the fetcher could not read on 2026-12-31 and ssa.gov refuses shell downloads; needs a readable SSA source for SSI holiday shifts)
+- [ ] va-special-monthly-compensation-2027 — VA Special Monthly Compensation (SMC) Rates 2027 — explainer — money-guides (planning) (va.gov SMC rate tables, fetchable by shell; check va-disability-rates-2027.html first)
+- [ ] va-dic-rates-2027 — VA Dependency and Indemnity Compensation (DIC) Rates 2027 — explainer — money-guides (insurance) (va.gov survivor rate tables)
+- [ ] va-pension-rates-2027 — VA Veterans Pension Rates 2027 (MAPR) — explainer — money-guides (planning) (va.gov pension rate tables)
+- [ ] wic-income-limits-2027 — WIC Income Limits 2026-2027 — explainer — money-guides (planning) (USDA income eligibility guidelines; check federal-poverty-level-2026.html and snap-benefits-2027.html first)
+- [ ] school-meals-income-limits — Free and Reduced-Price School Meals: 2026-27 Income Limits — explainer — money-guides (planning) (USDA income eligibility guidelines)
+- [ ] liheap-energy-assistance — LIHEAP: How to Get Help Paying Heating and Cooling Bills — explainer — money-guides (budgeting) (HHS ACF sources; check average-heating-bill-winter-2026.html first)
+- [ ] lifeline-phone-internet-discount — Lifeline: The FCC Phone and Internet Discount — explainer — money-guides (budgeting) (FCC/USAC sources; check average-cell-phone-bill-2026.html and average-internet-bill-2026.html first)
+- [ ] pell-grant-2026-27 — Pell Grant 2026-27: Maximum Award and Eligibility — explainer — money-guides (planning) (studentaid.gov may be unreachable; check fafsa-explained.html first)
+- [ ] military-pay-raise-2027 — Military Pay Raise 2027 — explainer — money-guides (planning) (DFAS pay tables; confirm the raise is final before claiming)
+- [ ] federal-employee-pay-raise-2027 — Federal Employee Pay Raise 2027 — explainer — money-guides (planning) (OPM pay tables; opm.gov refused shell downloads on 2026-12-31)
+- [ ] federal-poverty-level-2027 — 2027 Federal Poverty Guidelines — explainer — money-guides (planning) (HHS/Federal Register, usually published in mid-January; check federal-poverty-level-2026.html first)
+- [ ] second-chance-checking — Second Chance Checking Accounts: How They Work — explainer — money-guides (budgeting) (CFPB/FDIC sources; check chexsystems-report.html first)
+- [ ] how-to-cash-a-check-without-a-bank-account — How to Cash a Check Without a Bank Account — how-to — money-guides (budgeting) (CFPB sources; check cashiers-check-vs-money-order.html first)
+- [ ] ebt-card-skimming — EBT Card Skimming: Protecting and Replacing SNAP Benefits — explainer — money-guides (budgeting) (USDA sources; check card-skimming-scams.html and snap-benefits-2027.html first)
+- [ ] ssi-payment-amounts-2027 — SSI Payment Amounts 2027 — explainer — money-guides (planning) (SSA sources; check social-security-cola-2027.html and ssi-vs-ssdi.html first; may overlap)
