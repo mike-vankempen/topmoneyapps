@@ -301,6 +301,30 @@ Updated: December 2026
 Summary: Webull: $0 commission on U.S.-listed stocks, ETFs and options (self-directed), $0.50/contract on certain index options, $0.10/contract on oversized orders; fractional shares from $1; Webull Advisors 0.15%-0.30% a year by strategy, $1 minimum monthly fee, 3-month free period; Premium $3.99/month or $40/year with 3.85% APY on cash in individual and joint cash accounts as of Dec 30, 2026 (0.5% without Premium); FDIC up to $5M on settled cash. Betterment: $5/month under $24,000 or 0.25% a year at $24,000+ or with $200+ monthly deposits, plus ETF fees; tax-loss harvesting on taxable accounts; Premium 0.65% with $100,000 minimum; Cash Reserve 3.75% APY (Dec 14, 2026). App Store (Dec 2026): Webull 4.7, Betterment 4.8. TopMoneyApps scores: Webull 4.27/5, Betterment 4.13/5. Verdict: Webull for self-directed investors; Betterment for automated investing.
 Key FAQs: Is Webull or Betterment better for beginners? Is Webull cheaper than Betterment? Does Webull have a robo-advisor? Which pays more on cash, Webull or Betterment? Which is ranked higher, Webull or Betterment?
 
+### Vanguard vs. Public.com
+URL: https://topmoneyapps.com/vanguard-vs-public.html
+Title: Vanguard vs. Public.com (2026): Fees, Options, Margin and Cash | TopMoneyApps
+Author: Mike Van Kempen
+Updated: December 2026
+Summary: Both charge $0 on online U.S. stock and ETF trades. Options: Vanguard $1 per contract for clients with under $1M in qualifying assets (fee schedule eff. July 10, 2026; unchanged Jan 15, 2027); Public $0 on stock/ETF options plus a $0.06-$0.18/contract rebate if enrolled, $0.35/contract on index options. Margin (Dec 2026): Public 5.40% up to $50,000 (FFTR 4.25% as of Dec 10, 2026); Vanguard 12.50% up to $19,999 on a 10.00% base rate (Dec 11, 2026). Cash: Vanguard settlement fund VMFXX 4.16% 7-day SEC yield (Dec 29, 2026); Public High-Yield Cash Account 3.3% APY, 4% with Reserve ($20/month or $200/year) as of 12/10/2026. Public IRA match 1% (4% with Reserve). Vanguard Digital Advisor $100 minimum, about $15-$16 a year per $10,000 for all-index portfolios. Transfer out: $100 at both. App Store (Dec 2026): Vanguard 4.6 (178K), Public 4.7 (86K). TopMoneyApps scores: Vanguard 4.35/5, Public.com 4.12/5.
+Key FAQs: Is Public.com cheaper than Vanguard for options? Which has lower margin rates, Vanguard or Public.com? Does Vanguard or Public.com pay more on uninvested cash? Is Vanguard or Public.com better for beginners? Do Vanguard and Public.com charge to transfer out?
+
+### M1 Finance vs. Webull
+URL: https://topmoneyapps.com/m1-finance-vs-webull.html
+Title: M1 Finance vs. Webull (2026): Pies, Trading, Fees and Margin | TopMoneyApps
+Author: Mike Van Kempen
+Updated: December 2026
+Summary: Both charge $0 commission on U.S. stocks and ETFs. M1 charges a $3 monthly platform or IRA fee unless you have $10,000 in M1 assets (or an active personal loan), trades stocks and ETFs in windows around 9:30 a.m. and 3 p.m. ET, has no options or limit orders, and fractional shares to 1/100,000. Webull: no account fee or deposit minimum, $0 on U.S.-listed options ($0.50/contract on certain index options), overnight and weekend sessions, fractional shares from $1. Margin (Dec 2026): M1 6.15%; Webull 8.74% standard, 5.70% under $25,000 with Premium ($3.99/month or $40/year), as of Dec 16, 2026. Cash: M1 High-Yield Cash 3.60% APY (Dec 10, 2026); Webull's rate is variable and shown in its app. Transfer out: M1 $100 ($200 for IRAs); Webull $75. App Store (Dec 2026): both 4.7 (Webull 345K, M1 76K). TopMoneyApps scores: Webull 4.27/5, M1 Finance 3.92/5.
+Key FAQs: Is M1 Finance or Webull cheaper? Can you day trade or trade options on M1 Finance? Which has lower margin rates, M1 Finance or Webull? Which pays more on uninvested cash? Does Webull have automated portfolios like M1's pies?
+
+### YNAB vs. Simplifi
+URL: https://topmoneyapps.com/ynab-vs-simplifi.html
+Title: YNAB vs. Simplifi (2026): Price, Method, Sharing | TopMoneyApps
+Author: Mike Van Kempen
+Updated: December 2026
+Summary: YNAB costs $109 a year or $14.99 a month (Dec 2026), uses zero-based "give every dollar a job" budgeting, has a 34-day free trial with no credit card when you sign up directly, a free year for verified college students, and sharing for up to six people on one subscription. Quicken Simplifi costs $6.99 a month billed annually (about $84 a year; $84.99/year or $9.99/month in the App Store); new members ordering directly by Jan 4, 2027 pay $3.99/month for the first year. Simplifi has a Spending Plan with a 12-month cash flow projection, watchlists and savings goals, a 30-day refund window instead of a free trial, and one additional shared member. App Store (Dec 2026): YNAB 4.8 (62,595 ratings), Simplifi 4.5 (12,298). TopMoneyApps scores: YNAB 3.58/5, Simplifi by Quicken 3.43/5.
+Key FAQs: Is YNAB or Simplifi cheaper? Does YNAB or Simplifi have a free trial? Which is better for couples, YNAB or Simplifi? Is YNAB zero-based budgeting? Can Simplifi forecast my cash flow?
+
 ### Monarch Money vs. Quicken Simplifi
 URL: https://topmoneyapps.com/monarch-money-vs-simplifi.html
 Title: Monarch Money vs. Simplifi (2026): Price, Features, Sharing | TopMoneyApps
