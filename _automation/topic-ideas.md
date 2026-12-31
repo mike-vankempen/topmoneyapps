@@ -803,6 +803,6 @@ described neutrally from its own site: no score or rank, it is not in scores.jso
 - [x] rocket-money-vs-simplifi — Rocket Money vs. Simplifi — comparison — comparisons
 - [x] empower-vs-simplifi — Empower vs. Simplifi — comparison — comparisons
 - [x] copilot-vs-rocket-money — Copilot vs. Rocket Money — comparison — comparisons
-- [ ] monarch-money-vs-tiller — Monarch Money vs. Tiller — comparison — comparisons (Tiller has no App Store rating in scores.json)
-- [ ] arrived-vs-roofstock — Arrived vs. Roofstock — comparison — comparisons
-- [ ] fundrise-vs-roofstock — Fundrise vs. Roofstock — comparison — comparisons
+- [x] monarch-money-vs-tiller — Monarch Money vs. Tiller — comparison — comparisons (Tiller has no App Store rating in scores.json) — published 2026-12-31
+- [x] arrived-vs-roofstock — Arrived vs. Roofstock — comparison — comparisons — published 2026-12-31
+- [ ] fundrise-vs-roofstock — Fundrise vs. Roofstock — comparison — comparisons — dropped 2026-12-31 (not published): fundrise.com refused shell downloads (HTTP 405) and WebFetch requests were not sent (permission prompt unanswered), so no Fundrise fact could be verified this run; Roofstock facts (now property management + Stessa listings) are in arrived-vs-roofstock.html. Retry when Fundrise pages can be opened

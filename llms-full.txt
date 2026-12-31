@@ -349,6 +349,14 @@ Updated: December 2026
 Summary: Copilot Money (Dec 2026) has one plan: $109/year as a limited-time offer (normally $119) or $18/month, one-month free trial; iPhone, iPad, Mac and web (no Android listed); 16,000+ US institutions, US only; up to 3 people share at no extra cost; money assistant included; no credit score tracking; does not sell data or show ads. Rocket Money has a free mobile plan, pay-what-you-choose Premium (typically $7-$14/month per Rocket Money; subscription cancellation service, unlimited budgets, net worth, partner login, web access) and $15/month Premium+ (Rowan AI assistant by text, bill negotiation with no success fee, phone support); iOS and Android; Experian FICO Score 2. App Store (Dec 2026): Copilot 4.8 (31,713 ratings), Rocket Money 4.5 (420,743). TopMoneyApps scores: Copilot 3.58/5, Rocket Money 3.48/5.
 Key FAQs: Is Copilot or Rocket Money cheaper? Is Copilot Money available on Android? Can Copilot cancel subscriptions for me? Which is better for couples, Copilot or Rocket Money? Does Copilot show my credit score?
 
+### Monarch Money vs. Tiller
+URL: https://topmoneyapps.com/monarch-money-vs-tiller.html
+Title: Monarch Money vs. Tiller (2026): App or Spreadsheet Budget? | TopMoneyApps
+Author: Mike Van Kempen
+Updated: December 2026
+Summary: Monarch Money (Dec 2026) Core costs $99.99/year or $14.99/month and Plus $199.99/year; first week free; money-back guarantee; WELCOME code for 30% off first year of annual Core (new users); flex or category budgeting, rollovers, goals, rules, Sankey reports, recurring bills; iPhone, Android and web; one or more household members at no extra cost. Tiller costs $99/year after a 30-day free trial (card required; full refund within 30 days of payment; no monthly plan); imports transactions and balances daily from 21,000+ institutions into Google Sheets or Microsoft Excel; Foundation Template, AutoCat, up to five linked spreadsheets; no app to install (Tiller Console mobile web app); built for US banks; you keep the spreadsheet if you cancel. App Store (Dec 2026): Monarch 4.9 (125,349 ratings); Tiller has no App Store app. TopMoneyApps scores: Monarch Money 3.95/5, Tiller Money 2.80/5.
+Key FAQs: Is Monarch Money or Tiller cheaper? Does Tiller have a mobile app? Can I share Monarch or Tiller with my partner? What happens to my data if I cancel Tiller? Do I need to know spreadsheets to use Tiller?
+
 ### Monarch Money vs. Quicken Simplifi
 URL: https://topmoneyapps.com/monarch-money-vs-simplifi.html
 Title: Monarch Money vs. Simplifi (2026): Price, Features, Sharing | TopMoneyApps
@@ -2309,6 +2317,14 @@ Author: Mike Van Kempen
 Updated: November 2026
 Summary: Fundrise has a TopMoneyApps score of 3.83/5 and RealtyMogul 2.95/5. Fundrise starts at $10 in a taxable account ($1,000 for an IRA) and charges a 0.15% advisory fee plus a 0.85% management fee on its real estate funds; May 1, 2026 prospectuses list total annual operating expenses of 1.78% (Flagship Fund) and 2.13% (Income Fund). Its interval funds offer to buy back at least 5% of shares each quarter. RealtyMogul's Income REIT and Apartment Growth REIT are paused for new investors (new cash subscriptions paused since July 11, 2025) and stopped repurchasing shares effective April 21, 2026; the Income REIT cut distributions from 3.0% to 1.5% annualized in Q2 2026 and the Apartment Growth REIT has paid none since Q4 2025. RealtyMogul REIT minimum: $5,000; private placements (accredited only): typically $25,000 or $35,000. REIT asset management fees: 1.00% (Income) and 1.25% (Apartment Growth). Fundrise app: 4.8 on the Apple App Store (Nov. 2026); RealtyMogul lists no app. Fundrise average advisory client returns: 6.24% in 2025, 5.75% in 2024, -7.45% in 2023 (past performance).
 Key FAQs: Can you still invest in RealtyMogul's REITs? Can you withdraw money from RealtyMogul's REITs? What is the minimum investment for Fundrise? How much does Fundrise charge? Can you sell Fundrise shares anytime?
+
+### Arrived vs. Roofstock
+URL: https://topmoneyapps.com/arrived-vs-roofstock.html
+Title: Arrived vs. Roofstock (2026): Rental Shares or a Whole Home? | TopMoneyApps
+Author: Mike Van Kempen
+Updated: December 2026
+Summary: Arrived sells shares of single-family and vacation rentals and pooled funds from $100 (non-accredited OK; US citizens or green card holders, 18+, 50 states; max 9.8% of a property's equity); asset management fee 0.1%-0.30% per quarter (0.15% of purchase price per quarter for single-family homes, 0.25% for SFR and Seattle City funds, 0.3% for Real Estate Income Fund); property management 8% of gross rent on single-family homes; secondary market after 6-month hold in a one-week monthly window, no guaranteed buyer; fund redemptions quarterly after 6 months, generally capped at 5% per quarter and 20% per year; monthly distributions; 1099-DIV; checkbook IRA/solo 401(k) (partner provider Rocket Dollar); App Store 4.8 (1,235 ratings, Dec 2026). Roofstock now leads with property management (merged with Mynd in 2024; owns Stessa and RentPrep); its old marketplace address redirects to Stessa's "Investment Properties Powered by Roofstock" page (947,051 listings on Dec 31, 2026); flat management fee $129/month for one home, $119 each for two, $109 each for 3-10 in most markets, leasing fee 50% of one month's rent, $299 renewal; up to one month rent guarantee and $3,000 eviction protection when Roofstock placed the resident. TopMoneyApps scores: Arrived 3.33/5, Roofstock 2.85/5.
+Key FAQs: What is the difference between Arrived and Roofstock? Does Roofstock still have a marketplace? How much does Roofstock property management cost? Can I sell my Arrived shares anytime? Can I use an IRA with Arrived?
 
 ### Betterment vs. Vanguard Digital Advisor (2026): Fees Compared
 URL: https://topmoneyapps.com/betterment-vs-vanguard.html
