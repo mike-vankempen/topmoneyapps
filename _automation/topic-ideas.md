@@ -813,9 +813,9 @@ described neutrally from its own site: no score or rank, it is not in scores.jso
 - [x] snap-benefits-2027 — SNAP Benefits 2027: Maximum Amounts by Household Size — explainer — money-guides (planning) — published 2026-12-31
 - [x] bank-holidays-2027 — Bank Holidays 2027: Federal Reserve Closing Dates — explainer — money-guides (budgeting) — published 2026-12-31
 - [ ] social-security-payment-schedule-2027 — Social Security Payment Schedule 2027 — explainer — money-guides (planning) (SSA Pub. EN-05-10031-2027; its dates are in calendar graphics that the fetcher could not read on 2026-12-31 and ssa.gov refuses shell downloads; needs a readable SSA source for SSI holiday shifts)
-- [ ] va-special-monthly-compensation-2027 — VA Special Monthly Compensation (SMC) Rates 2027 — explainer — money-guides (planning) (va.gov SMC rate tables, fetchable by shell; check va-disability-rates-2027.html first)
-- [ ] va-dic-rates-2027 — VA Dependency and Indemnity Compensation (DIC) Rates 2027 — explainer — money-guides (insurance) (va.gov survivor rate tables)
-- [ ] va-pension-rates-2027 — VA Veterans Pension Rates 2027 (MAPR) — explainer — money-guides (planning) (va.gov pension rate tables)
+- [x] va-special-monthly-compensation-2027 — VA Special Monthly Compensation (SMC) Rates 2027 — explainer — money-guides — published 2026-12-31
+- [x] va-dic-rates-2027 — VA Dependency and Indemnity Compensation (DIC) Rates 2027 — explainer — money-guides — published 2026-12-31
+- [x] va-pension-rates-2027 — VA Veterans Pension Rates 2027 (MAPR) — explainer — money-guides — published 2026-12-31
 - [ ] wic-income-limits-2027 — WIC Income Limits 2026-2027 — explainer — money-guides (planning) (USDA income eligibility guidelines; check federal-poverty-level-2026.html and snap-benefits-2027.html first)
 - [ ] school-meals-income-limits — Free and Reduced-Price School Meals: 2026-27 Income Limits — explainer — money-guides (planning) (USDA income eligibility guidelines)
 - [ ] liheap-energy-assistance — LIHEAP: How to Get Help Paying Heating and Cooling Bills — explainer — money-guides (budgeting) (HHS ACF sources; check average-heating-bill-winter-2026.html first)
