@@ -828,3 +828,30 @@ described neutrally from its own site: no score or rank, it is not in scores.jso
 - [x] how-to-cash-a-check-without-a-bank-account — How to Cash a Check Without a Bank Account — how-to — money-guides (budgeting) (CFPB sources; check cashiers-check-vs-money-order.html first) — published 2027-01-01
 - [x] ebt-card-skimming — EBT Card Skimming: Protecting and Replacing SNAP Benefits — explainer — money-guides (budgeting) (USDA sources; check card-skimming-scams.html and snap-benefits-2027.html first)
 - [-] ssi-payment-amounts-2027 — SSI Payment Amounts 2027 — explainer — money-guides (planning) (SSA sources; check social-security-cola-2027.html and ssi-vs-ssdi.html first; may overlap) — skipped 2027-01-01: main query overlaps ssi-vs-ssdi.html ("2026 and 2027 Amounts" H2) and social-security-cola-2027.html (SSI federal payment rows)
+
+## Added 2027-01-01 (IRS notices, tax payments and banking how-tos; check overlap with existing pages before claiming)
+
+- [x] capital-gains-tax-rates-2027 — 2027 Capital Gains Tax Rates and Brackets — explainer — investing-guides — published 2027-01-01
+- [x] irs-cp06-notice — IRS CP06 Notice: Premium Tax Credit Audit — explainer — money-guides (taxes) — published 2027-01-01
+- [x] irs-cp40-notice — IRS CP40 Notice: Tax Debt Sent to a Private Collector — explainer — money-guides (taxes) — published 2027-01-01
+- [-] irs-cp63-notice — IRS CP63 Notice: Refund Held for Unfiled Returns — explainer — money-guides (taxes) — skipped 2027-01-01: main query (refund held because a return is unfiled) overlaps irs-cp88-notice.html ("Refund Held for an Unfiled Return")
+- [ ] irs-cp92-notice — IRS CP92 Notice: State Tax Refund Levied — explainer — money-guides (taxes) (IRS has an "Understanding your CP92 notice" page; check irs-cp504-notice.html and treasury-offset-program.html first)
+- [ ] irs-cp297-notice — IRS CP297 Notice: Intent to Levy Federal Payments — explainer — money-guides (taxes) (IRS page exists; check irs-cp91-notice.html and irs-cp90-notice.html first; may overlap)
+- [ ] irs-cp3219n-notice — IRS CP3219N: Notice of Deficiency for an Unfiled Return — explainer — money-guides (taxes) (IRS page exists; check irs-cp59-notice.html and irs-cp3219a-notice.html first; may overlap)
+- [ ] irs-cp2566r-notice — IRS CP2566R Notice: IRS Figured Your Tax After CP63 — explainer — money-guides (taxes) (IRS page exists; check irs-cp88-notice.html first)
+- [ ] irs-cp105-notice — IRS CP105 Notice: Math Error Created a Balance Due — explainer — money-guides (taxes) (IRS page exists; check irs-cp11-notice.html first; may overlap)
+- [ ] irs-cp115-notice — IRS CP115 Notice: Math Error Created an Overpayment — explainer — money-guides (taxes) (IRS page exists; check irs-cp12-notice.html first; may overlap)
+- [ ] irs-cp126-notice — IRS CP126 Notice: Return Changed for a Miscalculation — explainer — money-guides (taxes) (IRS page exists; check irs-cp11-notice.html and irs-cp12-notice.html first; may overlap)
+- [ ] irs-cp187-notice — IRS CP187 Notice: Unpaid Balance Needs Attention — explainer — money-guides (taxes) (IRS page exists; check irs-cp14-notice.html and irs-cp501-notice.html first; may overlap)
+- [ ] irs-letter-4464c — IRS Letter 4464C: Refund Held for Review — explainer — money-guides (taxes) (no IRS "Understanding" page found 2027-01-01; needs IRS/TAS primary source)
+- [ ] how-to-write-a-check — How to Write a Check, Step by Step — how-to — money-guides (budgeting) (CFPB/Fed sources; check how-to-cash-a-check-without-a-bank-account.html and check-washing-scam.html first)
+- [ ] how-to-get-a-voided-check — How to Get a Voided Check for Direct Deposit — how-to — money-guides (budgeting) (bank/CFPB sources; check routing-number-vs-account-number.html first)
+- [ ] secured-vs-unsecured-loans — Secured vs. Unsecured Loans: Key Differences — explainer — money-guides (credit) (CFPB sources; check personal-loan-explained.html and what-is-a-credit-builder-loan.html first)
+- [ ] form-w-2g-explained — Form W-2G: How Gambling Winnings Are Reported — explainer — money-guides (taxes) (IRS sources only; tax reporting, no gambling strategy; check lottery-winnings-taxes.html first)
+- [ ] backup-withholding-explained — Backup Withholding: Why 24% Was Withheld — explainer — money-guides (taxes) (IRS sources; check w9-form-explained.html first)
+- [ ] dividend-tax-rates-2027 — Qualified vs. Ordinary Dividends: 2027 Tax Rates — explainer — investing-guides (Rev. Proc. 2026-35; check capital-gains-tax-rates-2027.html and dividend-tax-rates-2026.html first; may overlap)
+- [ ] how-to-pay-irs-direct-pay — How to Pay the IRS With Direct Pay — how-to — money-guides (taxes) (IRS sources; check paying-taxes-with-credit-card.html and irs-payment-plan.html first)
+- [ ] irs-online-account — How to Use Your IRS Online Account — how-to — money-guides (taxes) (IRS sources; check how-to-get-irs-tax-transcript.html first)
+- [ ] eftps-explained — EFTPS: Paying Federal Taxes Online for Free — explainer — money-guides (taxes) (IRS/Treasury sources; check estimated-tax-payments.html first)
+- [ ] taxpayer-bill-of-rights — The Taxpayer Bill of Rights: Your 10 Rights — explainer — money-guides (taxes) (IRS/TAS sources; check taxpayer-advocate-service.html first)
+- [ ] low-income-taxpayer-clinics — Low Income Taxpayer Clinics: Free Help With IRS Problems — explainer — money-guides (taxes) (TAS/IRS Pub 4134; check taxpayer-advocate-service.html first)
