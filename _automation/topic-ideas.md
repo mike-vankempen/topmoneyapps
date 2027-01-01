@@ -819,12 +819,12 @@ described neutrally from its own site: no score or rank, it is not in scores.jso
 - [x] wic-income-limits-2027 — WIC Income Limits 2026-2027 — explainer — money-guides (planning) — published 2026-12-31
 - [x] school-meals-income-limits — Free and Reduced-Price School Meals: 2026-27 Income Limits — explainer — money-guides (planning) — published 2026-12-31 as school-meals-income-limits-2026-27.html
 - [x] liheap-energy-assistance — LIHEAP: How to Get Help Paying Heating and Cooling Bills — explainer — money-guides (budgeting) — published 2026-12-31
-- [ ] lifeline-phone-internet-discount — Lifeline: The FCC Phone and Internet Discount — explainer — money-guides (budgeting) (FCC/USAC sources; check average-cell-phone-bill-2026.html and average-internet-bill-2026.html first)
+- [x] lifeline-phone-internet-discount — Lifeline: The FCC Phone and Internet Discount — explainer — money-guides (budgeting) (FCC/USAC sources; check average-cell-phone-bill-2026.html and average-internet-bill-2026.html first) — published 2027-01-01
 - [ ] pell-grant-2026-27 — Pell Grant 2026-27: Maximum Award and Eligibility — explainer — money-guides (planning) (studentaid.gov may be unreachable; check fafsa-explained.html first)
 - [ ] military-pay-raise-2027 — Military Pay Raise 2027 — explainer — money-guides (planning) (DFAS pay tables; confirm the raise is final before claiming)
 - [ ] federal-employee-pay-raise-2027 — Federal Employee Pay Raise 2027 — explainer — money-guides (planning) (OPM pay tables; opm.gov refused shell downloads on 2026-12-31)
 - [ ] federal-poverty-level-2027 — 2027 Federal Poverty Guidelines — explainer — money-guides (planning) (HHS/Federal Register, usually published in mid-January; check federal-poverty-level-2026.html first)
-- [ ] second-chance-checking — Second Chance Checking Accounts: How They Work — explainer — money-guides (budgeting) (CFPB/FDIC sources; check chexsystems-report.html first)
-- [ ] how-to-cash-a-check-without-a-bank-account — How to Cash a Check Without a Bank Account — how-to — money-guides (budgeting) (CFPB sources; check cashiers-check-vs-money-order.html first)
+- [x] second-chance-checking — Second Chance Checking Accounts: How They Work — explainer — money-guides (budgeting) (CFPB/FDIC sources; check chexsystems-report.html first) — published 2027-01-01
+- [x] how-to-cash-a-check-without-a-bank-account — How to Cash a Check Without a Bank Account — how-to — money-guides (budgeting) (CFPB sources; check cashiers-check-vs-money-order.html first) — published 2027-01-01
 - [ ] ebt-card-skimming — EBT Card Skimming: Protecting and Replacing SNAP Benefits — explainer — money-guides (budgeting) (USDA sources; check card-skimming-scams.html and snap-benefits-2027.html first)
 - [ ] ssi-payment-amounts-2027 — SSI Payment Amounts 2027 — explainer — money-guides (planning) (SSA sources; check social-security-cola-2027.html and ssi-vs-ssdi.html first; may overlap)
