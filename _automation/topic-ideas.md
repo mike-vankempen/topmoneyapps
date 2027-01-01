@@ -835,9 +835,9 @@ described neutrally from its own site: no score or rank, it is not in scores.jso
 - [x] irs-cp06-notice — IRS CP06 Notice: Premium Tax Credit Audit — explainer — money-guides (taxes) — published 2027-01-01
 - [x] irs-cp40-notice — IRS CP40 Notice: Tax Debt Sent to a Private Collector — explainer — money-guides (taxes) — published 2027-01-01
 - [-] irs-cp63-notice — IRS CP63 Notice: Refund Held for Unfiled Returns — explainer — money-guides (taxes) — skipped 2027-01-01: main query (refund held because a return is unfiled) overlaps irs-cp88-notice.html ("Refund Held for an Unfiled Return")
-- [ ] irs-cp92-notice — IRS CP92 Notice: State Tax Refund Levied — explainer — money-guides (taxes) (IRS has an "Understanding your CP92 notice" page; check irs-cp504-notice.html and treasury-offset-program.html first)
-- [ ] irs-cp297-notice — IRS CP297 Notice: Intent to Levy Federal Payments — explainer — money-guides (taxes) (IRS page exists; check irs-cp91-notice.html and irs-cp90-notice.html first; may overlap)
-- [ ] irs-cp3219n-notice — IRS CP3219N: Notice of Deficiency for an Unfiled Return — explainer — money-guides (taxes) (IRS page exists; check irs-cp59-notice.html and irs-cp3219a-notice.html first; may overlap)
+- [x] irs-cp92-notice — IRS CP92 Notice: Your State Tax Refund Was Levied — explainer — money-guides (taxes) — published 2027-01-01
+- [x] irs-cp297-notice — IRS CP297 Notice: Business Intent to Levy Federal Payments — explainer — money-guides (taxes) — published 2027-01-01 (business FPLP notice; CP90 page covers individuals)
+- [x] irs-cp3219n-notice — IRS CP3219N: Notice of Deficiency for an Unfiled Return — explainer — money-guides (taxes) — published 2027-01-01
 - [ ] irs-cp2566r-notice — IRS CP2566R Notice: IRS Figured Your Tax After CP63 — explainer — money-guides (taxes) (IRS page exists; check irs-cp88-notice.html first)
 - [ ] irs-cp105-notice — IRS CP105 Notice: Math Error Created a Balance Due — explainer — money-guides (taxes) (IRS page exists; check irs-cp11-notice.html first; may overlap)
 - [ ] irs-cp115-notice — IRS CP115 Notice: Math Error Created an Overpayment — explainer — money-guides (taxes) (IRS page exists; check irs-cp12-notice.html first; may overlap)
