@@ -816,9 +816,9 @@ described neutrally from its own site: no score or rank, it is not in scores.jso
 - [x] va-special-monthly-compensation-2027 — VA Special Monthly Compensation (SMC) Rates 2027 — explainer — money-guides — published 2026-12-31
 - [x] va-dic-rates-2027 — VA Dependency and Indemnity Compensation (DIC) Rates 2027 — explainer — money-guides — published 2026-12-31
 - [x] va-pension-rates-2027 — VA Veterans Pension Rates 2027 (MAPR) — explainer — money-guides — published 2026-12-31
-- [ ] wic-income-limits-2027 — WIC Income Limits 2026-2027 — explainer — money-guides (planning) (USDA income eligibility guidelines; check federal-poverty-level-2026.html and snap-benefits-2027.html first)
-- [ ] school-meals-income-limits — Free and Reduced-Price School Meals: 2026-27 Income Limits — explainer — money-guides (planning) (USDA income eligibility guidelines)
-- [ ] liheap-energy-assistance — LIHEAP: How to Get Help Paying Heating and Cooling Bills — explainer — money-guides (budgeting) (HHS ACF sources; check average-heating-bill-winter-2026.html first)
+- [x] wic-income-limits-2027 — WIC Income Limits 2026-2027 — explainer — money-guides (planning) — published 2026-12-31
+- [x] school-meals-income-limits — Free and Reduced-Price School Meals: 2026-27 Income Limits — explainer — money-guides (planning) — published 2026-12-31 as school-meals-income-limits-2026-27.html
+- [x] liheap-energy-assistance — LIHEAP: How to Get Help Paying Heating and Cooling Bills — explainer — money-guides (budgeting) — published 2026-12-31
 - [ ] lifeline-phone-internet-discount — Lifeline: The FCC Phone and Internet Discount — explainer — money-guides (budgeting) (FCC/USAC sources; check average-cell-phone-bill-2026.html and average-internet-bill-2026.html first)
 - [ ] pell-grant-2026-27 — Pell Grant 2026-27: Maximum Award and Eligibility — explainer — money-guides (planning) (studentaid.gov may be unreachable; check fafsa-explained.html first)
 - [ ] military-pay-raise-2027 — Military Pay Raise 2027 — explainer — money-guides (planning) (DFAS pay tables; confirm the raise is final before claiming)
