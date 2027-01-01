@@ -6076,3 +6076,27 @@ Author: Mike Van Kempen
 Updated: January 2027
 Summary: Options: the bank or credit union the check is drawn on (CFPB: must cash with required ID if funds are in the account; may charge non-customers a fee; some states require fee-free wage access), retail and grocery stores (fees commonly under $10 per Chase), prepaid cards and payment apps with mobile deposit (fees for instant access, deposit caps), check-cashing stores (New York caps fees at 1.5% for public assistance checks and 2.2% or $1, whichever is greater, for other checks, under a January 2023 regulation; DFS November 2026 fee data request), signing a check over to a trusted person. Other banks are not obligated to cash checks. Stale checks over six months old need not be honored under federal law. Federal benefits (Social Security, SSI, VA) must be paid electronically; Direct Express card (800-333-1795). FDIC 2023: 4.2% of households unbanked. Bank On accounts: no overdraft fees, $5 or less monthly, $25 or less opening deposit.
 Key FAQs: Where can I cash a check without a bank account? Does a bank have to cash its own check if I'm not a customer? Can a bank refuse to cash a check that is more than six months old? How much do check-cashing stores charge? How can I get Social Security without a bank account?
+
+### EBT Card Skimming: Protecting and Replacing SNAP Benefits
+URL: https://topmoneyapps.com/ebt-card-skimming.html
+Title: EBT Card Skimming: Protecting and Replacing SNAP Benefits | TopMoneyApps
+Author: Mike Van Kempen
+Updated: January 2027
+Summary: Skimming copies an EBT card's magnetic stripe and PIN; GAO (GAO-25-107964, Sept. 2025) says most SNAP cards lack microchips. Federal authority to replace stolen SNAP benefits (Consolidated Appropriations Act, 2023, extended to Dec. 20, 2024) was not extended by the American Relief Act, 2025 (USDA); benefits stolen on or after Dec. 21, 2024 can't be replaced with federal funds (GAO). Prior rule: two claims per year (GAO). States replaced more than $320 million from Oct. 2022 to Dec. 2024 (GAO), for nearly 670,000 households (NPR). SNAP about $96 billion to about 43 million people in FY2025 (GAO). Chip cards as of May 2025: California issued (4.4 million clients by April 29, 2025, CDSS); MD, NJ, AL, OK in progress; OK, IL, MA mobile pilots (GAO). USDA tips: change PIN at least monthly before issuance, avoid simple PINs, agencies never call or text for PIN; contact local SNAP office if stolen. California ebtEDGE app: freeze card, block out-of-state and internet transactions.
+Key FAQs: Will my stolen SNAP benefits be replaced? What should I do if my EBT card was skimmed? Which states have chip EBT cards? How often should I change my EBT PIN? Does the SNAP office ever call for your PIN?
+
+### Social Security Payment Schedule 2027: All Dates
+URL: https://topmoneyapps.com/social-security-payment-schedule-2027.html
+Title: Social Security Payment Schedule 2027: All Dates | TopMoneyApps
+Author: Mike Van Kempen
+Updated: January 2027
+Summary: SSA pays RSDI benefits on the second Wednesday (birthdays 1st-10th), third Wednesday (11th-20th) or fourth Wednesday (21st-31st); people entitled before May 1997 and those getting both SS and SSI are paid SS on the 3rd; SSI on the 1st; weekend/holiday dates move to the business day before. 2027 Wednesday dates: Jan 13/20/27, Feb 10/17/24, Mar 10/17/24, Apr 14/21/28, May 12/19/26, Jun 9/16/23, Jul 14/21/28, Aug 11/18/25, Sep 8/15/22, Oct 13/20/27, Nov 10/17/24, Dec 8/15/22. 3rd-of-month early: Dec 31, 2026 (January), Apr 2, Jul 2, Oct 1. SSI early: Dec 31, 2026 (January), Apr 30 (May), Jul 30 (August), Dec 30, 2027 (January 2028). Two SSI payments in one month is not a duplicate (SSA). Allow three extra mailing days before contacting SSA. Dates computed from SSA rules and matched to Kiplinger and Money schedules.
+Key FAQs: When will I get my Social Security check in January 2027? What day is Social Security paid if my birthday is on the 15th? Why did I get two SSI payments in one month? Who gets Social Security on the 3rd of the month? What happens if my Social Security payment date is a holiday?
+
+### Pell Grant 2026-27: Maximum Award and Eligibility
+URL: https://topmoneyapps.com/pell-grant-2026-27.html
+Title: Pell Grant 2026-27: Maximum Award and Eligibility | TopMoneyApps
+Author: Mike Van Kempen
+Updated: January 2027
+Summary: 2026-27 Federal Pell Grant (GEN-26-01, Jan. 30, 2026): maximum $7,395 (unchanged; kept by FY2026 appropriations law H.R. 7148 signed Feb. 3, 2026, $22.475 billion), minimum $740. New under Pub. L. 119-21: SAI at or above twice the maximum ($14,790) is ineligible; foreign earned income exclusion added to AGI. Calculated Pell = max minus SAI, rounded to nearest $5, at least $740, capped at cost of attendance; part-time adjusted by enrollment intensity. Max Pell income test: AGI at or below 175% of poverty guideline (225% single parent), 2024 guideline used; Min Pell 275%/325% dependent, 275%/350%/400% independent. Up to 150% of scheduled award per year; 12-semester lifetime limit. Apply via FAFSA.
+Key FAQs: What is the maximum Pell Grant for 2026-27? What SAI do you need to get a Pell Grant in 2026-27? How is a Pell Grant calculated? How many years can you get a Pell Grant? Do you have to apply separately for a Pell Grant?

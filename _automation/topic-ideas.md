@@ -812,7 +812,7 @@ described neutrally from its own site: no score or rank, it is not in scores.jso
 - [x] va-disability-rates-2027 — VA Disability Rates 2027: Monthly Pay by Rating — explainer — money-guides (planning) — published 2026-12-31
 - [x] snap-benefits-2027 — SNAP Benefits 2027: Maximum Amounts by Household Size — explainer — money-guides (planning) — published 2026-12-31
 - [x] bank-holidays-2027 — Bank Holidays 2027: Federal Reserve Closing Dates — explainer — money-guides (budgeting) — published 2026-12-31
-- [ ] social-security-payment-schedule-2027 — Social Security Payment Schedule 2027 — explainer — money-guides (planning) (SSA Pub. EN-05-10031-2027; its dates are in calendar graphics that the fetcher could not read on 2026-12-31 and ssa.gov refuses shell downloads; needs a readable SSA source for SSI holiday shifts)
+- [x] social-security-payment-schedule-2027 — Social Security Payment Schedule 2027 — explainer — money-guides (planning) — published 2027-01-01 (rules from SSA pages; dates computed and matched to Kiplinger and Money)
 - [x] va-special-monthly-compensation-2027 — VA Special Monthly Compensation (SMC) Rates 2027 — explainer — money-guides — published 2026-12-31
 - [x] va-dic-rates-2027 — VA Dependency and Indemnity Compensation (DIC) Rates 2027 — explainer — money-guides — published 2026-12-31
 - [x] va-pension-rates-2027 — VA Veterans Pension Rates 2027 (MAPR) — explainer — money-guides — published 2026-12-31
@@ -820,11 +820,11 @@ described neutrally from its own site: no score or rank, it is not in scores.jso
 - [x] school-meals-income-limits — Free and Reduced-Price School Meals: 2026-27 Income Limits — explainer — money-guides (planning) — published 2026-12-31 as school-meals-income-limits-2026-27.html
 - [x] liheap-energy-assistance — LIHEAP: How to Get Help Paying Heating and Cooling Bills — explainer — money-guides (budgeting) — published 2026-12-31
 - [x] lifeline-phone-internet-discount — Lifeline: The FCC Phone and Internet Discount — explainer — money-guides (budgeting) (FCC/USAC sources; check average-cell-phone-bill-2026.html and average-internet-bill-2026.html first) — published 2027-01-01
-- [ ] pell-grant-2026-27 — Pell Grant 2026-27: Maximum Award and Eligibility — explainer — money-guides (planning) (studentaid.gov may be unreachable; check fafsa-explained.html first)
-- [ ] military-pay-raise-2027 — Military Pay Raise 2027 — explainer — money-guides (planning) (DFAS pay tables; confirm the raise is final before claiming)
-- [ ] federal-employee-pay-raise-2027 — Federal Employee Pay Raise 2027 — explainer — money-guides (planning) (OPM pay tables; opm.gov refused shell downloads on 2026-12-31)
+- [x] pell-grant-2026-27 — Pell Grant 2026-27: Maximum Award and Eligibility — explainer — money-guides (planning) (studentaid.gov may be unreachable; check fafsa-explained.html first)
+- [ ] military-pay-raise-2027 — Military Pay Raise 2027 — explainer — money-guides (planning) (DFAS pay tables; confirm the raise is final before claiming) — deferred 2027-01-01: not final per Dec. 2026 sources (FY2027 NDAA not enacted; DFAS listed only 2026 tables as of Dec. 25); retry once DFAS posts 2027 tables
+- [ ] federal-employee-pay-raise-2027 — Federal Employee Pay Raise 2027 — explainer — money-guides (planning) (OPM pay tables; opm.gov refused shell downloads on 2026-12-31) — deferred 2027-01-01: no 2027 pay executive order found (President's alternative plan proposed a freeze with 3.8% for some law enforcement); retry once OPM posts 2027 tables
 - [ ] federal-poverty-level-2027 — 2027 Federal Poverty Guidelines — explainer — money-guides (planning) (HHS/Federal Register, usually published in mid-January; check federal-poverty-level-2026.html first)
 - [x] second-chance-checking — Second Chance Checking Accounts: How They Work — explainer — money-guides (budgeting) (CFPB/FDIC sources; check chexsystems-report.html first) — published 2027-01-01
 - [x] how-to-cash-a-check-without-a-bank-account — How to Cash a Check Without a Bank Account — how-to — money-guides (budgeting) (CFPB sources; check cashiers-check-vs-money-order.html first) — published 2027-01-01
-- [ ] ebt-card-skimming — EBT Card Skimming: Protecting and Replacing SNAP Benefits — explainer — money-guides (budgeting) (USDA sources; check card-skimming-scams.html and snap-benefits-2027.html first)
-- [ ] ssi-payment-amounts-2027 — SSI Payment Amounts 2027 — explainer — money-guides (planning) (SSA sources; check social-security-cola-2027.html and ssi-vs-ssdi.html first; may overlap)
+- [x] ebt-card-skimming — EBT Card Skimming: Protecting and Replacing SNAP Benefits — explainer — money-guides (budgeting) (USDA sources; check card-skimming-scams.html and snap-benefits-2027.html first)
+- [-] ssi-payment-amounts-2027 — SSI Payment Amounts 2027 — explainer — money-guides (planning) (SSA sources; check social-security-cola-2027.html and ssi-vs-ssdi.html first; may overlap) — skipped 2027-01-01: main query overlaps ssi-vs-ssdi.html ("2026 and 2027 Amounts" H2) and social-security-cola-2027.html (SSI federal payment rows)
