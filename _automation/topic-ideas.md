@@ -838,11 +838,11 @@ described neutrally from its own site: no score or rank, it is not in scores.jso
 - [x] irs-cp92-notice — IRS CP92 Notice: Your State Tax Refund Was Levied — explainer — money-guides (taxes) — published 2027-01-01
 - [x] irs-cp297-notice — IRS CP297 Notice: Business Intent to Levy Federal Payments — explainer — money-guides (taxes) — published 2027-01-01 (business FPLP notice; CP90 page covers individuals)
 - [x] irs-cp3219n-notice — IRS CP3219N: Notice of Deficiency for an Unfiled Return — explainer — money-guides (taxes) — published 2027-01-01
-- [ ] irs-cp2566r-notice — IRS CP2566R Notice: IRS Figured Your Tax After CP63 — explainer — money-guides (taxes) (IRS page exists; check irs-cp88-notice.html first)
-- [ ] irs-cp105-notice — IRS CP105 Notice: Math Error Created a Balance Due — explainer — money-guides (taxes) (IRS page exists; check irs-cp11-notice.html first; may overlap)
-- [ ] irs-cp115-notice — IRS CP115 Notice: Math Error Created an Overpayment — explainer — money-guides (taxes) (IRS page exists; check irs-cp12-notice.html first; may overlap)
-- [ ] irs-cp126-notice — IRS CP126 Notice: Return Changed for a Miscalculation — explainer — money-guides (taxes) (IRS page exists; check irs-cp11-notice.html and irs-cp12-notice.html first; may overlap)
-- [ ] irs-cp187-notice — IRS CP187 Notice: Unpaid Balance Needs Attention — explainer — money-guides (taxes) (IRS page exists; check irs-cp14-notice.html and irs-cp501-notice.html first; may overlap)
+- [x] irs-cp2566r-notice — IRS CP2566R Notice: IRS Figured Your Tax After CP63 — explainer — money-guides (taxes) — published 2027-01-01
+- [x] irs-cp105-notice — IRS CP105 Notice: Math Error Created a Balance Due — explainer — money-guides (taxes) — published 2027-01-01 (covers CP115 in its own section)
+- [-] irs-cp115-notice — IRS CP115 Notice: Math Error Created an Overpayment — explainer — money-guides (taxes) — skipped 2027-01-01: folded into irs-cp105-notice.html (same IRS correction, refund result; IRS CP115 page is too short for its own article)
+- [ ] irs-cp126-notice — IRS CP126 Notice: Return Changed for a Miscalculation — explainer — money-guides (taxes) (IRS page exists; check irs-cp11-notice.html and irs-cp12-notice.html first; may overlap) — deferred 2027-01-01: IRS CP126 page is only ~245 words (thin); left unclaimed
+- [x] irs-cp187-notice — IRS CP187 Notice: Unpaid Balance Needs Attention — explainer — money-guides (taxes) — published 2027-01-01
 - [ ] irs-letter-4464c — IRS Letter 4464C: Refund Held for Review — explainer — money-guides (taxes) (no IRS "Understanding" page found 2027-01-01; needs IRS/TAS primary source)
 - [ ] how-to-write-a-check — How to Write a Check, Step by Step — how-to — money-guides (budgeting) (CFPB/Fed sources; check how-to-cash-a-check-without-a-bank-account.html and check-washing-scam.html first)
 - [ ] how-to-get-a-voided-check — How to Get a Voided Check for Direct Deposit — how-to — money-guides (budgeting) (bank/CFPB sources; check routing-number-vs-account-number.html first)
