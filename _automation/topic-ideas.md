@@ -850,8 +850,8 @@ described neutrally from its own site: no score or rank, it is not in scores.jso
 - [x] form-w-2g-explained — Form W-2G: How Gambling Winnings Are Reported — explainer — money-guides (taxes) (IRS sources only; tax reporting, no gambling strategy; check lottery-winnings-taxes.html first) — published 2027-01-02
 - [x] backup-withholding-explained — Backup Withholding: Why 24% Was Withheld — explainer — money-guides (taxes) (IRS sources; check w9-form-explained.html first) — published 2027-01-02
 - [x] dividend-tax-rates-2027 — Qualified vs. Ordinary Dividends: 2027 Tax Rates — explainer — investing-guides (Rev. Proc. 2026-35; check capital-gains-tax-rates-2027.html and dividend-tax-rates-2026.html first; may overlap) — published 2027-01-02 (separate 2027 page, like capital-gains-tax-rates-2027)
-- [ ] how-to-pay-irs-direct-pay — How to Pay the IRS With Direct Pay — how-to — money-guides (taxes) (IRS sources; check paying-taxes-with-credit-card.html and irs-payment-plan.html first)
-- [ ] irs-online-account — How to Use Your IRS Online Account — how-to — money-guides (taxes) (IRS sources; check how-to-get-irs-tax-transcript.html first)
-- [ ] eftps-explained — EFTPS: Paying Federal Taxes Online for Free — explainer — money-guides (taxes) (IRS/Treasury sources; check estimated-tax-payments.html first)
+- [x] how-to-pay-irs-direct-pay — How to Pay the IRS With Direct Pay — how-to — money-guides (taxes) (IRS sources; check paying-taxes-with-credit-card.html and irs-payment-plan.html first) — published 2027-01-02
+- [x] irs-online-account — How to Use Your IRS Online Account — how-to — money-guides (taxes) (IRS sources; check how-to-get-irs-tax-transcript.html first) — published 2027-01-02
+- [x] eftps-explained — EFTPS: Paying Federal Taxes Online for Free — explainer — money-guides (taxes) (IRS/Treasury sources; check estimated-tax-payments.html first) — published 2027-01-02 (EFTPS closed to individual payments Nov. 2026; page is business-focused)
 - [ ] taxpayer-bill-of-rights — The Taxpayer Bill of Rights: Your 10 Rights — explainer — money-guides (taxes) (IRS/TAS sources; check taxpayer-advocate-service.html first)
 - [ ] low-income-taxpayer-clinics — Low Income Taxpayer Clinics: Free Help With IRS Problems — explainer — money-guides (taxes) (TAS/IRS Pub 4134; check taxpayer-advocate-service.html first)
