@@ -847,9 +847,9 @@ described neutrally from its own site: no score or rank, it is not in scores.jso
 - [x] how-to-write-a-check — How to Write a Check, Step by Step — how-to — money-guides (budgeting) (CFPB/Fed sources; check how-to-cash-a-check-without-a-bank-account.html and check-washing-scam.html first)
 - [x] how-to-get-a-voided-check — How to Get a Voided Check for Direct Deposit — how-to — money-guides (budgeting) (bank/CFPB sources; check routing-number-vs-account-number.html first)
 - [x] secured-vs-unsecured-loans — Secured vs. Unsecured Loans: Key Differences — explainer — money-guides (credit) (CFPB sources; check personal-loan-explained.html and what-is-a-credit-builder-loan.html first)
-- [ ] form-w-2g-explained — Form W-2G: How Gambling Winnings Are Reported — explainer — money-guides (taxes) (IRS sources only; tax reporting, no gambling strategy; check lottery-winnings-taxes.html first)
-- [ ] backup-withholding-explained — Backup Withholding: Why 24% Was Withheld — explainer — money-guides (taxes) (IRS sources; check w9-form-explained.html first)
-- [ ] dividend-tax-rates-2027 — Qualified vs. Ordinary Dividends: 2027 Tax Rates — explainer — investing-guides (Rev. Proc. 2026-35; check capital-gains-tax-rates-2027.html and dividend-tax-rates-2026.html first; may overlap)
+- [x] form-w-2g-explained — Form W-2G: How Gambling Winnings Are Reported — explainer — money-guides (taxes) (IRS sources only; tax reporting, no gambling strategy; check lottery-winnings-taxes.html first) — published 2027-01-02
+- [x] backup-withholding-explained — Backup Withholding: Why 24% Was Withheld — explainer — money-guides (taxes) (IRS sources; check w9-form-explained.html first) — published 2027-01-02
+- [x] dividend-tax-rates-2027 — Qualified vs. Ordinary Dividends: 2027 Tax Rates — explainer — investing-guides (Rev. Proc. 2026-35; check capital-gains-tax-rates-2027.html and dividend-tax-rates-2026.html first; may overlap) — published 2027-01-02 (separate 2027 page, like capital-gains-tax-rates-2027)
 - [ ] how-to-pay-irs-direct-pay — How to Pay the IRS With Direct Pay — how-to — money-guides (taxes) (IRS sources; check paying-taxes-with-credit-card.html and irs-payment-plan.html first)
 - [ ] irs-online-account — How to Use Your IRS Online Account — how-to — money-guides (taxes) (IRS sources; check how-to-get-irs-tax-transcript.html first)
 - [ ] eftps-explained — EFTPS: Paying Federal Taxes Online for Free — explainer — money-guides (taxes) (IRS/Treasury sources; check estimated-tax-payments.html first)
